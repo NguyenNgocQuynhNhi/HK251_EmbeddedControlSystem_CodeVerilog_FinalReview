@@ -24,9 +24,9 @@ VECTOR("C:/Users/SigmaWolf/Documents/HCMUT/HK251/HthongDkhienNhung/FinalExamRevi
 {
 	ZOOM{
 		ZBEGIN = 0;
-		ZEND = 976512;
+		ZEND = 488256;
 		NUMERATOR = 829;
-		DENOMINATOR = 976512;
+		DENOMINATOR = 488256;
 		TOP_INDEX = 0;
 	}
 	CLOCK{

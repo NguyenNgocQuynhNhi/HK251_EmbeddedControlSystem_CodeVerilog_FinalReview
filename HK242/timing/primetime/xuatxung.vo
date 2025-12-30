@@ -16,7 +16,7 @@
 // PROGRAM "Quartus II"
 // VERSION "Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition"
 
-// DATE "12/30/2025 21:06:12"
+// DATE "12/30/2025 21:30:20"
 
 // 
 // Device: Altera EPM1270T144C5 Package TQFP144
@@ -30,56 +30,56 @@
 
 module xuatxung (
 	clk,
+	PulseIn,
 	T1,
 	T2,
-	PulseIn,
 	PulseOut,
 	countT1,
 	countT2);
 input 	clk;
+input 	PulseIn;
 input 	[7:0] T1;
 input 	[7:0] T2;
-input 	PulseIn;
 output 	PulseOut;
 output 	[7:0] countT1;
 output 	[7:0] countT2;
 
 // Design Ports Information
-// T1[0]	=>  Location: PIN_138,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// T1[1]	=>  Location: PIN_45,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// PulseIn	=>  Location: PIN_142,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// T1[2]	=>  Location: PIN_134,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// T1[3]	=>  Location: PIN_119,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// T1[4]	=>  Location: PIN_129,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// T1[5]	=>  Location: PIN_62,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// T1[6]	=>  Location: PIN_121,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// T1[7]	=>  Location: PIN_103,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// T2[0]	=>  Location: PIN_113,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// T2[1]	=>  Location: PIN_131,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// T2[2]	=>  Location: PIN_133,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// T2[3]	=>  Location: PIN_139,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// T2[4]	=>  Location: PIN_141,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// T2[5]	=>  Location: PIN_123,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// T2[6]	=>  Location: PIN_22,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// T2[7]	=>  Location: PIN_140,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
 // clk	=>  Location: PIN_18,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-// PulseOut	=>  Location: PIN_3,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT1[0]	=>  Location: PIN_44,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT1[1]	=>  Location: PIN_30,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT1[2]	=>  Location: PIN_2,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT1[3]	=>  Location: PIN_23,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT1[4]	=>  Location: PIN_6,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT1[5]	=>  Location: PIN_16,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT1[6]	=>  Location: PIN_13,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT1[7]	=>  Location: PIN_21,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT2[0]	=>  Location: PIN_7,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT2[1]	=>  Location: PIN_137,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT2[2]	=>  Location: PIN_4,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT2[3]	=>  Location: PIN_40,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT2[4]	=>  Location: PIN_12,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT2[5]	=>  Location: PIN_5,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT2[6]	=>  Location: PIN_14,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
-// countT2[7]	=>  Location: PIN_8,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// PulseIn	=>  Location: PIN_140,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T2[7]	=>  Location: PIN_58,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T1[7]	=>  Location: PIN_102,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T2[6]	=>  Location: PIN_113,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T1[6]	=>  Location: PIN_112,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T2[5]	=>  Location: PIN_21,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T1[5]	=>  Location: PIN_57,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T2[4]	=>  Location: PIN_119,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T1[4]	=>  Location: PIN_117,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T2[3]	=>  Location: PIN_118,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T1[3]	=>  Location: PIN_130,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T2[2]	=>  Location: PIN_120,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T1[2]	=>  Location: PIN_125,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T2[1]	=>  Location: PIN_122,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T1[1]	=>  Location: PIN_107,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T2[0]	=>  Location: PIN_121,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// T1[0]	=>  Location: PIN_111,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// PulseOut	=>  Location: PIN_4,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT1[0]	=>  Location: PIN_42,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT1[1]	=>  Location: PIN_48,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT1[2]	=>  Location: PIN_3,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT1[3]	=>  Location: PIN_95,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT1[4]	=>  Location: PIN_15,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT1[5]	=>  Location: PIN_28,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT1[6]	=>  Location: PIN_22,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT1[7]	=>  Location: PIN_8,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT2[0]	=>  Location: PIN_14,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT2[1]	=>  Location: PIN_139,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT2[2]	=>  Location: PIN_12,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT2[3]	=>  Location: PIN_80,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT2[4]	=>  Location: PIN_20,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT2[5]	=>  Location: PIN_7,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT2[6]	=>  Location: PIN_30,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// countT2[7]	=>  Location: PIN_16,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 
 wire gnd;
 wire vcc;
@@ -94,116 +94,181 @@ assign unknown = 1'b0;
 initial $sdf_annotate("xuatxung_v.sdo");
 // synopsys translate_on
 
+wire \prePulseIn~regout ;
+wire \LessThan1~5 ;
+wire \LessThan0~5 ;
+wire \LessThan1~10 ;
+wire \LessThan0~10 ;
+wire \LessThan1~15 ;
+wire \LessThan0~15 ;
+wire \LessThan1~20 ;
+wire \LessThan0~20 ;
+wire \LessThan1~25 ;
+wire \LessThan0~25 ;
+wire \LessThan1~30 ;
+wire \LessThan0~30 ;
+wire \LessThan1~35 ;
+wire \LessThan0~35 ;
 wire \clk~combout ;
-wire \T2[1]~combout ;
-wire \T2[0]~combout ;
-wire \PulseIn~combout ;
-wire \Add0~9_combout ;
-wire \Add0~11 ;
-wire \Add0~11COUT1_59 ;
-wire \Add0~3_combout ;
-wire \Add0~8_combout ;
+wire \T1[4]~combout ;
+wire \T1[3]~combout ;
+wire \T1[2]~combout ;
 wire \T1[1]~combout ;
 wire \T1[0]~combout ;
-wire \Equal1~0_combout ;
-wire \T1[2]~combout ;
-wire \T1[3]~combout ;
-wire \Equal1~1_combout ;
-wire \T1[5]~combout ;
-wire \T1[4]~combout ;
-wire \countT1[5]~reg0_regout ;
-wire \Add0~27_combout ;
-wire \Add0~32_combout ;
-wire \Equal1~2_combout ;
-wire \T1[6]~combout ;
+wire \Add0~42 ;
+wire \Add0~42COUT1_54 ;
+wire \Add0~37 ;
+wire \Add0~37COUT1_56 ;
+wire \Add0~32 ;
+wire \Add0~32COUT1_58 ;
+wire \Add0~27 ;
+wire \Add0~27COUT1_60 ;
+wire \Add0~22 ;
 wire \T1[7]~combout ;
-wire \countT1[7]~reg0_regout ;
-wire \Add0~29 ;
-wire \Add0~29COUT1_67 ;
-wire \Add0~47 ;
-wire \Add0~47COUT1_69 ;
-wire \Add0~39_combout ;
-wire \Add0~44_combout ;
-wire \Equal1~3_combout ;
-wire \Equal1~4_combout ;
-wire \countT1[1]~reg0_regout ;
-wire \Add0~5 ;
-wire \Add0~5COUT1_61 ;
-wire \Add0~21_combout ;
-wire \Add0~26_combout ;
-wire \countT1[2]~reg0_regout ;
-wire \Add0~23 ;
-wire \Add0~23COUT1_63 ;
-wire \Add0~15_combout ;
-wire \Add0~20_combout ;
-wire \countT1[3]~reg0_regout ;
+wire \T1[6]~combout ;
+wire \T1[5]~combout ;
 wire \Add0~17 ;
-wire \Add0~17COUT1_65 ;
-wire \Add0~33_combout ;
-wire \Add0~38_combout ;
-wire \countT1[4]~reg0_regout ;
-wire \Add0~35 ;
-wire \Add0~45_combout ;
-wire \Add0~50_combout ;
-wire \countT1[6]~reg0_regout ;
-wire \Add0~1_combout ;
-wire \Add0~0 ;
-wire \Add0~2_combout ;
-wire \Add0~14_combout ;
-wire \countT1[0]~reg0_regout ;
-wire \prePulseIn~regout ;
-wire \Equal0~0_combout ;
-wire \countT2[0]~reg0_regout ;
-wire \Add1~9_combout ;
-wire \Add1~11 ;
-wire \Add1~11COUT1_59 ;
-wire \Add1~3_combout ;
-wire \Add1~8_combout ;
-wire \countT2[1]~reg0_regout ;
-wire \Add1~5 ;
-wire \Add1~5COUT1_61 ;
-wire \Add1~21_combout ;
-wire \Add1~26_combout ;
-wire \countT2[2]~reg0_regout ;
-wire \Add1~23 ;
-wire \Add1~23COUT1_63 ;
-wire \Add1~15_combout ;
-wire \Add1~20_combout ;
-wire \countT2[3]~reg0_regout ;
-wire \Add1~17 ;
-wire \Add1~17COUT1_65 ;
-wire \Add1~33_combout ;
-wire \Add1~38_combout ;
-wire \countT2[4]~reg0_regout ;
-wire \Add1~35 ;
-wire \Add1~27_combout ;
-wire \Add1~32_combout ;
-wire \countT2[5]~reg0_regout ;
-wire \Add1~29 ;
-wire \Add1~29COUT1_67 ;
-wire \Add1~45_combout ;
-wire \Add1~50_combout ;
-wire \countT2[6]~reg0_regout ;
-wire \Add1~47 ;
-wire \Add1~47COUT1_69 ;
-wire \Add1~39_combout ;
-wire \Add1~44_combout ;
-wire \countT2[7]~reg0_regout ;
-wire \Add1~1_combout ;
-wire \Add1~0_combout ;
-wire \Add1~2_combout ;
-wire \Add1~14_combout ;
-wire \Equal2~0_combout ;
-wire \T2[7]~combout ;
-wire \T2[6]~combout ;
-wire \Equal2~3_combout ;
+wire \Add0~17COUT1_62 ;
+wire \Add0~12 ;
+wire \Add0~12COUT1_64 ;
+wire \Add0~7 ;
+wire \Add0~7COUT1_66 ;
+wire \Add0~0_combout ;
+wire \T2[4]~combout ;
 wire \T2[3]~combout ;
 wire \T2[2]~combout ;
-wire \Equal2~1_combout ;
-wire \T2[4]~combout ;
+wire \T2[1]~combout ;
+wire \T2[0]~combout ;
+wire \Add2~42 ;
+wire \Add2~42COUT1_54 ;
+wire \Add2~37 ;
+wire \Add2~37COUT1_56 ;
+wire \Add2~32 ;
+wire \Add2~32COUT1_58 ;
+wire \Add2~27 ;
+wire \Add2~27COUT1_60 ;
+wire \Add2~22 ;
+wire \T2[7]~combout ;
+wire \T2[6]~combout ;
 wire \T2[5]~combout ;
-wire \Equal2~2_combout ;
-wire \Equal2~4_combout ;
+wire \Add2~17 ;
+wire \Add2~17COUT1_62 ;
+wire \Add2~12 ;
+wire \Add2~12COUT1_64 ;
+wire \Add2~7 ;
+wire \Add2~7COUT1_66 ;
+wire \Add2~0_combout ;
+wire \Selector0~0_combout ;
+wire \Add3~0_combout ;
+wire \countT2[0]~reg0_regout ;
+wire \Add3~2 ;
+wire \Add3~2COUT1_48 ;
+wire \Add3~5_combout ;
+wire \countT2[1]~reg0_regout ;
+wire \Add3~7 ;
+wire \Add3~7COUT1_50 ;
+wire \Add3~10_combout ;
+wire \countT2[2]~reg0_regout ;
+wire \Add3~12 ;
+wire \Add3~12COUT1_52 ;
+wire \Add3~15_combout ;
+wire \countT2[3]~reg0_regout ;
+wire \Add3~17 ;
+wire \Add3~17COUT1_54 ;
+wire \Add3~20_combout ;
+wire \countT2[4]~reg0_regout ;
+wire \Add3~22 ;
+wire \Add3~25_combout ;
+wire \countT2[5]~reg0_regout ;
+wire \Add3~27 ;
+wire \Add3~27COUT1_56 ;
+wire \Add3~30_combout ;
+wire \countT2[6]~reg0_regout ;
+wire \Add3~32 ;
+wire \Add3~32COUT1_58 ;
+wire \Add3~35_combout ;
+wire \countT2[7]~reg0_regout ;
+wire \Add2~5_combout ;
+wire \Add2~20_combout ;
+wire \Add2~25_combout ;
+wire \Add2~30_combout ;
+wire \Add2~35_combout ;
+wire \Add2~40_combout ;
+wire \LessThan1~37_cout0 ;
+wire \LessThan1~37COUT1_48 ;
+wire \LessThan1~32_cout0 ;
+wire \LessThan1~32COUT1_50 ;
+wire \LessThan1~27_cout0 ;
+wire \LessThan1~27COUT1_52 ;
+wire \LessThan1~22_cout0 ;
+wire \LessThan1~22COUT1_54 ;
+wire \LessThan1~17_cout ;
+wire \Add2~10_combout ;
+wire \Add2~15_combout ;
+wire \LessThan1~12_cout0 ;
+wire \LessThan1~12COUT1_56 ;
+wire \LessThan1~7_cout0 ;
+wire \LessThan1~7COUT1_58 ;
+wire \LessThan1~0_combout ;
+wire \Selector17~2_combout ;
+wire \PulseIn~combout ;
+wire \state.00~regout ;
+wire \Selector17~1 ;
+wire \state.10~regout ;
+wire \Add1~0_combout ;
+wire \Add1~5_combout ;
+wire \countT1[0]~reg0_regout ;
+wire \Add1~2 ;
+wire \Add1~2COUT1_49 ;
+wire \Add1~6_combout ;
+wire \countT1[1]~reg0_regout ;
+wire \Add1~8 ;
+wire \Add1~8COUT1_51 ;
+wire \Add1~11_combout ;
+wire \countT1[2]~reg0_regout ;
+wire \Add1~13 ;
+wire \Add1~13COUT1_53 ;
+wire \Add1~16_combout ;
+wire \countT1[3]~reg0_regout ;
+wire \Add1~18 ;
+wire \Add1~18COUT1_55 ;
+wire \Add1~21_combout ;
+wire \countT1[4]~reg0_regout ;
+wire \Add1~23 ;
+wire \Add1~26_combout ;
+wire \countT1[5]~reg0_regout ;
+wire \Add1~28 ;
+wire \Add1~28COUT1_57 ;
+wire \Add1~31_combout ;
+wire \countT1[6]~reg0_regout ;
+wire \Add1~33 ;
+wire \Add1~33COUT1_59 ;
+wire \Add1~36_combout ;
+wire \countT1[7]~reg0_regout ;
+wire \Add0~5_combout ;
+wire \Add0~20_combout ;
+wire \Add0~25_combout ;
+wire \Add0~30_combout ;
+wire \Add0~35_combout ;
+wire \Add0~40_combout ;
+wire \LessThan0~37_cout0 ;
+wire \LessThan0~37COUT1_48 ;
+wire \LessThan0~32_cout0 ;
+wire \LessThan0~32COUT1_50 ;
+wire \LessThan0~27_cout0 ;
+wire \LessThan0~27COUT1_52 ;
+wire \LessThan0~22_cout0 ;
+wire \LessThan0~22COUT1_54 ;
+wire \LessThan0~17_cout ;
+wire \Add0~10_combout ;
+wire \Add0~15_combout ;
+wire \LessThan0~12_cout0 ;
+wire \LessThan0~12COUT1_56 ;
+wire \LessThan0~7_cout0 ;
+wire \LessThan0~7COUT1_58 ;
+wire \LessThan0~0_combout ;
+wire \Selector17~0_combout ;
+wire \state.01~regout ;
 wire \PulseOut~reg0_regout ;
 
 
@@ -218,7 +283,485 @@ maxii_io \clk~I (
 // defparam \clk~I .operation_mode = "input";
 // synopsys translate_on
 
-// Location: PIN_131,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// Location: PIN_117,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \T1[4]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.modesel(8'b00000001),
+	.combout(\T1[4]~combout ),
+	.padio(T1[4]));
+// synopsys translate_off
+// defparam \T1[4]~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_130,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \T1[3]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.modesel(8'b00000001),
+	.combout(\T1[3]~combout ),
+	.padio(T1[3]));
+// synopsys translate_off
+// defparam \T1[3]~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_125,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \T1[2]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.modesel(8'b00000001),
+	.combout(\T1[2]~combout ),
+	.padio(T1[2]));
+// synopsys translate_off
+// defparam \T1[2]~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_107,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \T1[1]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.modesel(8'b00000001),
+	.combout(\T1[1]~combout ),
+	.padio(T1[1]));
+// synopsys translate_off
+// defparam \T1[1]~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_111,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \T1[0]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.modesel(8'b00000001),
+	.combout(\T1[0]~combout ),
+	.padio(T1[0]));
+// synopsys translate_off
+// defparam \T1[0]~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X8_Y8_N0
+maxii_lcell \Add0~40 (
+// Equation(s):
+// \Add0~40_combout  = ((!\T1[0]~combout ))
+// \Add0~42  = CARRY(((\T1[0]~combout )))
+// \Add0~42COUT1_54  = CARRY(((\T1[0]~combout )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\T1[0]~combout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001001010110),
+	.combout(\Add0~40_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add0~42 ),
+	.cout1(\Add0~42COUT1_54 ),
+	.pathsel(11'b00100000010));
+// synopsys translate_off
+// defparam \Add0~40 .lut_mask = "33cc";
+// defparam \Add0~40 .operation_mode = "arithmetic";
+// defparam \Add0~40 .output_mode = "comb_only";
+// defparam \Add0~40 .register_cascade_mode = "off";
+// defparam \Add0~40 .sum_lutc_input = "datac";
+// defparam \Add0~40 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y8_N1
+maxii_lcell \Add0~35 (
+// Equation(s):
+// \Add0~35_combout  = \T1[1]~combout  $ ((((!\Add0~42 ))))
+// \Add0~37  = CARRY((!\T1[1]~combout  & ((!\Add0~42 ))))
+// \Add0~37COUT1_56  = CARRY((!\T1[1]~combout  & ((!\Add0~42COUT1_54 ))))
+
+	.clk(gnd),
+	.dataa(\T1[1]~combout ),
+	.datab(vcc),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\Add0~42 ),
+	.cin1(\Add0~42COUT1_54 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add0~35_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add0~37 ),
+	.cout1(\Add0~37COUT1_56 ),
+	.pathsel(11'b01010010001));
+// synopsys translate_off
+// defparam \Add0~35 .cin0_used = "true";
+// defparam \Add0~35 .cin1_used = "true";
+// defparam \Add0~35 .lut_mask = "a505";
+// defparam \Add0~35 .operation_mode = "arithmetic";
+// defparam \Add0~35 .output_mode = "comb_only";
+// defparam \Add0~35 .register_cascade_mode = "off";
+// defparam \Add0~35 .sum_lutc_input = "cin";
+// defparam \Add0~35 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y8_N2
+maxii_lcell \Add0~30 (
+// Equation(s):
+// \Add0~30_combout  = (\T1[2]~combout  $ ((\Add0~37 )))
+// \Add0~32  = CARRY(((\T1[2]~combout ) # (!\Add0~37 )))
+// \Add0~32COUT1_58  = CARRY(((\T1[2]~combout ) # (!\Add0~37COUT1_56 )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\T1[2]~combout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\Add0~37 ),
+	.cin1(\Add0~37COUT1_56 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add0~30_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add0~32 ),
+	.cout1(\Add0~32COUT1_58 ),
+	.pathsel(11'b01100010010));
+// synopsys translate_off
+// defparam \Add0~30 .cin0_used = "true";
+// defparam \Add0~30 .cin1_used = "true";
+// defparam \Add0~30 .lut_mask = "3ccf";
+// defparam \Add0~30 .operation_mode = "arithmetic";
+// defparam \Add0~30 .output_mode = "comb_only";
+// defparam \Add0~30 .register_cascade_mode = "off";
+// defparam \Add0~30 .sum_lutc_input = "cin";
+// defparam \Add0~30 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y8_N3
+maxii_lcell \Add0~25 (
+// Equation(s):
+// \Add0~25_combout  = \T1[3]~combout  $ ((((!\Add0~32 ))))
+// \Add0~27  = CARRY((!\T1[3]~combout  & ((!\Add0~32 ))))
+// \Add0~27COUT1_60  = CARRY((!\T1[3]~combout  & ((!\Add0~32COUT1_58 ))))
+
+	.clk(gnd),
+	.dataa(\T1[3]~combout ),
+	.datab(vcc),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\Add0~32 ),
+	.cin1(\Add0~32COUT1_58 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add0~25_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add0~27 ),
+	.cout1(\Add0~27COUT1_60 ),
+	.pathsel(11'b01010010001));
+// synopsys translate_off
+// defparam \Add0~25 .cin0_used = "true";
+// defparam \Add0~25 .cin1_used = "true";
+// defparam \Add0~25 .lut_mask = "a505";
+// defparam \Add0~25 .operation_mode = "arithmetic";
+// defparam \Add0~25 .output_mode = "comb_only";
+// defparam \Add0~25 .register_cascade_mode = "off";
+// defparam \Add0~25 .sum_lutc_input = "cin";
+// defparam \Add0~25 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y8_N4
+maxii_lcell \Add0~20 (
+// Equation(s):
+// \Add0~20_combout  = (\T1[4]~combout  $ ((\Add0~27 )))
+// \Add0~22  = CARRY(((\T1[4]~combout ) # (!\Add0~27COUT1_60 )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\T1[4]~combout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\Add0~27 ),
+	.cin1(\Add0~27COUT1_60 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add0~20_combout ),
+	.regout(),
+	.cout(\Add0~22 ),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b01100010010));
+// synopsys translate_off
+// defparam \Add0~20 .cin0_used = "true";
+// defparam \Add0~20 .cin1_used = "true";
+// defparam \Add0~20 .lut_mask = "3ccf";
+// defparam \Add0~20 .operation_mode = "arithmetic";
+// defparam \Add0~20 .output_mode = "comb_only";
+// defparam \Add0~20 .register_cascade_mode = "off";
+// defparam \Add0~20 .sum_lutc_input = "cin";
+// defparam \Add0~20 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_102,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \T1[7]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.modesel(8'b00000001),
+	.combout(\T1[7]~combout ),
+	.padio(T1[7]));
+// synopsys translate_off
+// defparam \T1[7]~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_112,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \T1[6]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.modesel(8'b00000001),
+	.combout(\T1[6]~combout ),
+	.padio(T1[6]));
+// synopsys translate_off
+// defparam \T1[6]~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_57,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \T1[5]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.modesel(8'b00000001),
+	.combout(\T1[5]~combout ),
+	.padio(T1[5]));
+// synopsys translate_off
+// defparam \T1[5]~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X8_Y8_N5
+maxii_lcell \Add0~15 (
+// Equation(s):
+// \Add0~15_combout  = \T1[5]~combout  $ ((((!\Add0~22 ))))
+// \Add0~17  = CARRY((!\T1[5]~combout  & ((!\Add0~22 ))))
+// \Add0~17COUT1_62  = CARRY((!\T1[5]~combout  & ((!\Add0~22 ))))
+
+	.clk(gnd),
+	.dataa(\T1[5]~combout ),
+	.datab(vcc),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(\Add0~22 ),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add0~15_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add0~17 ),
+	.cout1(\Add0~17COUT1_62 ),
+	.pathsel(11'b01010010001));
+// synopsys translate_off
+// defparam \Add0~15 .cin_used = "true";
+// defparam \Add0~15 .lut_mask = "a505";
+// defparam \Add0~15 .operation_mode = "arithmetic";
+// defparam \Add0~15 .output_mode = "comb_only";
+// defparam \Add0~15 .register_cascade_mode = "off";
+// defparam \Add0~15 .sum_lutc_input = "cin";
+// defparam \Add0~15 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y8_N6
+maxii_lcell \Add0~10 (
+// Equation(s):
+// \Add0~10_combout  = (\T1[6]~combout  $ (((!\Add0~22  & \Add0~17 ) # (\Add0~22  & \Add0~17COUT1_62 ))))
+// \Add0~12  = CARRY(((\T1[6]~combout ) # (!\Add0~17 )))
+// \Add0~12COUT1_64  = CARRY(((\T1[6]~combout ) # (!\Add0~17COUT1_62 )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\T1[6]~combout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(\Add0~22 ),
+	.cin0(\Add0~17 ),
+	.cin1(\Add0~17COUT1_62 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add0~10_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add0~12 ),
+	.cout1(\Add0~12COUT1_64 ),
+	.pathsel(11'b01100010010));
+// synopsys translate_off
+// defparam \Add0~10 .cin0_used = "true";
+// defparam \Add0~10 .cin1_used = "true";
+// defparam \Add0~10 .cin_used = "true";
+// defparam \Add0~10 .lut_mask = "3ccf";
+// defparam \Add0~10 .operation_mode = "arithmetic";
+// defparam \Add0~10 .output_mode = "comb_only";
+// defparam \Add0~10 .register_cascade_mode = "off";
+// defparam \Add0~10 .sum_lutc_input = "cin";
+// defparam \Add0~10 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y8_N7
+maxii_lcell \Add0~5 (
+// Equation(s):
+// \Add0~5_combout  = (\T1[7]~combout  $ ((!(!\Add0~22  & \Add0~12 ) # (\Add0~22  & \Add0~12COUT1_64 ))))
+// \Add0~7  = CARRY(((!\T1[7]~combout  & !\Add0~12 )))
+// \Add0~7COUT1_66  = CARRY(((!\T1[7]~combout  & !\Add0~12COUT1_64 )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\T1[7]~combout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(\Add0~22 ),
+	.cin0(\Add0~12 ),
+	.cin1(\Add0~12COUT1_64 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add0~5_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add0~7 ),
+	.cout1(\Add0~7COUT1_66 ),
+	.pathsel(11'b01100010010));
+// synopsys translate_off
+// defparam \Add0~5 .cin0_used = "true";
+// defparam \Add0~5 .cin1_used = "true";
+// defparam \Add0~5 .cin_used = "true";
+// defparam \Add0~5 .lut_mask = "c303";
+// defparam \Add0~5 .operation_mode = "arithmetic";
+// defparam \Add0~5 .output_mode = "comb_only";
+// defparam \Add0~5 .register_cascade_mode = "off";
+// defparam \Add0~5 .sum_lutc_input = "cin";
+// defparam \Add0~5 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y8_N8
+maxii_lcell \Add0~0 (
+// Equation(s):
+// \Add0~0_combout  = (((!(!\Add0~22  & \Add0~7 ) # (\Add0~22  & \Add0~7COUT1_66 ))))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(\Add0~22 ),
+	.cin0(\Add0~7 ),
+	.cin1(\Add0~7COUT1_66 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010101),
+	.combout(\Add0~0_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000010000));
+// synopsys translate_off
+// defparam \Add0~0 .cin0_used = "true";
+// defparam \Add0~0 .cin1_used = "true";
+// defparam \Add0~0 .cin_used = "true";
+// defparam \Add0~0 .lut_mask = "0f0f";
+// defparam \Add0~0 .operation_mode = "normal";
+// defparam \Add0~0 .output_mode = "comb_only";
+// defparam \Add0~0 .register_cascade_mode = "off";
+// defparam \Add0~0 .sum_lutc_input = "cin";
+// defparam \Add0~0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_119,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \T2[4]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.modesel(8'b00000001),
+	.combout(\T2[4]~combout ),
+	.padio(T2[4]));
+// synopsys translate_off
+// defparam \T2[4]~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_118,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \T2[3]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.modesel(8'b00000001),
+	.combout(\T2[3]~combout ),
+	.padio(T2[3]));
+// synopsys translate_off
+// defparam \T2[3]~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_120,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \T2[2]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.modesel(8'b00000001),
+	.combout(\T2[2]~combout ),
+	.padio(T2[2]));
+// synopsys translate_off
+// defparam \T2[2]~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_122,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
 maxii_io \T2[1]~I (
 	.datain(gnd),
 	.oe(gnd),
@@ -229,7 +772,7 @@ maxii_io \T2[1]~I (
 // defparam \T2[1]~I .operation_mode = "input";
 // synopsys translate_on
 
-// Location: PIN_113,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// Location: PIN_121,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
 maxii_io \T2[0]~I (
 	.datain(gnd),
 	.oe(gnd),
@@ -240,26 +783,15 @@ maxii_io \T2[0]~I (
 // defparam \T2[0]~I .operation_mode = "input";
 // synopsys translate_on
 
-// Location: PIN_142,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-maxii_io \PulseIn~I (
-	.datain(gnd),
-	.oe(gnd),
-	.modesel(8'b00000001),
-	.combout(\PulseIn~combout ),
-	.padio(PulseIn));
-// synopsys translate_off
-// defparam \PulseIn~I .operation_mode = "input";
-// synopsys translate_on
-
-// Location: LC_X4_Y7_N0
-maxii_lcell \Add0~9 (
+// Location: LC_X9_Y7_N0
+maxii_lcell \Add2~40 (
 // Equation(s):
-// \Add0~9_combout  = (!\countT1[0]~reg0_regout )
-// \Add0~11  = CARRY((\countT1[0]~reg0_regout ))
-// \Add0~11COUT1_59  = CARRY((\countT1[0]~reg0_regout ))
+// \Add2~40_combout  = (!\T2[0]~combout )
+// \Add2~42  = CARRY((\T2[0]~combout ))
+// \Add2~42COUT1_54  = CARRY((\T2[0]~combout ))
 
 	.clk(gnd),
-	.dataa(\countT1[0]~reg0_regout ),
+	.dataa(\T2[0]~combout ),
 	.datab(vcc),
 	.datac(vcc),
 	.datad(vcc),
@@ -274,31 +806,31 @@ maxii_lcell \Add0~9 (
 	.inverta(gnd),
 	.regcascin(gnd),
 	.modesel(13'b1001001010110),
-	.combout(\Add0~9_combout ),
+	.combout(\Add2~40_combout ),
 	.regout(),
 	.cout(),
-	.cout0(\Add0~11 ),
-	.cout1(\Add0~11COUT1_59 ),
+	.cout0(\Add2~42 ),
+	.cout1(\Add2~42COUT1_54 ),
 	.pathsel(11'b00010000001));
 // synopsys translate_off
-// defparam \Add0~9 .lut_mask = "55aa";
-// defparam \Add0~9 .operation_mode = "arithmetic";
-// defparam \Add0~9 .output_mode = "comb_only";
-// defparam \Add0~9 .register_cascade_mode = "off";
-// defparam \Add0~9 .sum_lutc_input = "datac";
-// defparam \Add0~9 .synch_mode = "off";
+// defparam \Add2~40 .lut_mask = "55aa";
+// defparam \Add2~40 .operation_mode = "arithmetic";
+// defparam \Add2~40 .output_mode = "comb_only";
+// defparam \Add2~40 .register_cascade_mode = "off";
+// defparam \Add2~40 .sum_lutc_input = "datac";
+// defparam \Add2~40 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X4_Y7_N1
-maxii_lcell \Add0~3 (
+// Location: LC_X9_Y7_N1
+maxii_lcell \Add2~35 (
 // Equation(s):
-// \Add0~3_combout  = \countT1[1]~reg0_regout  $ ((((\Add0~11 ))))
-// \Add0~5  = CARRY(((!\Add0~11 )) # (!\countT1[1]~reg0_regout ))
-// \Add0~5COUT1_61  = CARRY(((!\Add0~11COUT1_59 )) # (!\countT1[1]~reg0_regout ))
+// \Add2~35_combout  = (\T2[1]~combout  $ ((!\Add2~42 )))
+// \Add2~37  = CARRY(((!\T2[1]~combout  & !\Add2~42 )))
+// \Add2~37COUT1_56  = CARRY(((!\T2[1]~combout  & !\Add2~42COUT1_54 )))
 
 	.clk(gnd),
-	.dataa(\countT1[1]~reg0_regout ),
-	.datab(vcc),
+	.dataa(vcc),
+	.datab(\T2[1]~combout ),
 	.datac(vcc),
 	.datad(vcc),
 	.aclr(gnd),
@@ -307,247 +839,269 @@ maxii_lcell \Add0~3 (
 	.sload(gnd),
 	.ena(vcc),
 	.cin(gnd),
-	.cin0(\Add0~11 ),
-	.cin1(\Add0~11COUT1_59 ),
+	.cin0(\Add2~42 ),
+	.cin1(\Add2~42COUT1_54 ),
 	.inverta(gnd),
 	.regcascin(gnd),
 	.modesel(13'b1001010010110),
-	.combout(\Add0~3_combout ),
+	.combout(\Add2~35_combout ),
 	.regout(),
 	.cout(),
-	.cout0(\Add0~5 ),
-	.cout1(\Add0~5COUT1_61 ),
-	.pathsel(11'b01010010001));
+	.cout0(\Add2~37 ),
+	.cout1(\Add2~37COUT1_56 ),
+	.pathsel(11'b01100010010));
 // synopsys translate_off
-// defparam \Add0~3 .cin0_used = "true";
-// defparam \Add0~3 .cin1_used = "true";
-// defparam \Add0~3 .lut_mask = "5a5f";
-// defparam \Add0~3 .operation_mode = "arithmetic";
-// defparam \Add0~3 .output_mode = "comb_only";
-// defparam \Add0~3 .register_cascade_mode = "off";
-// defparam \Add0~3 .sum_lutc_input = "cin";
-// defparam \Add0~3 .synch_mode = "off";
+// defparam \Add2~35 .cin0_used = "true";
+// defparam \Add2~35 .cin1_used = "true";
+// defparam \Add2~35 .lut_mask = "c303";
+// defparam \Add2~35 .operation_mode = "arithmetic";
+// defparam \Add2~35 .output_mode = "comb_only";
+// defparam \Add2~35 .register_cascade_mode = "off";
+// defparam \Add2~35 .sum_lutc_input = "cin";
+// defparam \Add2~35 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X4_Y8_N0
-maxii_lcell \Add0~8 (
+// Location: LC_X9_Y7_N2
+maxii_lcell \Add2~30 (
 // Equation(s):
-// \Add0~8_combout  = (\Add0~2_combout ) # ((\Equal0~0_combout  & ((\Add0~3_combout ))) # (!\Equal0~0_combout  & (\countT1[1]~reg0_regout )))
+// \Add2~30_combout  = (\T2[2]~combout  $ ((\Add2~37 )))
+// \Add2~32  = CARRY(((\T2[2]~combout ) # (!\Add2~37 )))
+// \Add2~32COUT1_58  = CARRY(((\T2[2]~combout ) # (!\Add2~37COUT1_56 )))
 
 	.clk(gnd),
-	.dataa(\Equal0~0_combout ),
-	.datab(\countT1[1]~reg0_regout ),
-	.datac(\Add0~3_combout ),
-	.datad(\Add0~2_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add0~8_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add0~8 .lut_mask = "ffe4";
-// defparam \Add0~8 .operation_mode = "normal";
-// defparam \Add0~8 .output_mode = "comb_only";
-// defparam \Add0~8 .register_cascade_mode = "off";
-// defparam \Add0~8 .sum_lutc_input = "datac";
-// defparam \Add0~8 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: PIN_45,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-maxii_io \T1[1]~I (
-	.datain(gnd),
-	.oe(gnd),
-	.modesel(8'b00000001),
-	.combout(\T1[1]~combout ),
-	.padio(T1[1]));
-// synopsys translate_off
-// defparam \T1[1]~I .operation_mode = "input";
-// synopsys translate_on
-
-// Location: PIN_138,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-maxii_io \T1[0]~I (
-	.datain(gnd),
-	.oe(gnd),
-	.modesel(8'b00000001),
-	.combout(\T1[0]~combout ),
-	.padio(T1[0]));
-// synopsys translate_off
-// defparam \T1[0]~I .operation_mode = "input";
-// synopsys translate_on
-
-// Location: LC_X5_Y8_N3
-maxii_lcell \Equal1~0 (
-// Equation(s):
-// \Equal1~0_combout  = (\Add0~8_combout  & (\T1[1]~combout  & (\T1[0]~combout  $ (!\Add0~14_combout )))) # (!\Add0~8_combout  & (!\T1[1]~combout  & (\T1[0]~combout  $ (!\Add0~14_combout ))))
-
-	.clk(gnd),
-	.dataa(\Add0~8_combout ),
-	.datab(\T1[1]~combout ),
-	.datac(\T1[0]~combout ),
-	.datad(\Add0~14_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Equal1~0_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Equal1~0 .lut_mask = "9009";
-// defparam \Equal1~0 .operation_mode = "normal";
-// defparam \Equal1~0 .output_mode = "comb_only";
-// defparam \Equal1~0 .register_cascade_mode = "off";
-// defparam \Equal1~0 .sum_lutc_input = "datac";
-// defparam \Equal1~0 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: PIN_134,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-maxii_io \T1[2]~I (
-	.datain(gnd),
-	.oe(gnd),
-	.modesel(8'b00000001),
-	.combout(\T1[2]~combout ),
-	.padio(T1[2]));
-// synopsys translate_off
-// defparam \T1[2]~I .operation_mode = "input";
-// synopsys translate_on
-
-// Location: PIN_119,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-maxii_io \T1[3]~I (
-	.datain(gnd),
-	.oe(gnd),
-	.modesel(8'b00000001),
-	.combout(\T1[3]~combout ),
-	.padio(T1[3]));
-// synopsys translate_off
-// defparam \T1[3]~I .operation_mode = "input";
-// synopsys translate_on
-
-// Location: LC_X5_Y8_N0
-maxii_lcell \Equal1~1 (
-// Equation(s):
-// \Equal1~1_combout  = (\T1[2]~combout  & (\Add0~26_combout  & (\T1[3]~combout  $ (!\Add0~20_combout )))) # (!\T1[2]~combout  & (!\Add0~26_combout  & (\T1[3]~combout  $ (!\Add0~20_combout ))))
-
-	.clk(gnd),
-	.dataa(\T1[2]~combout ),
-	.datab(\T1[3]~combout ),
-	.datac(\Add0~26_combout ),
-	.datad(\Add0~20_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Equal1~1_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Equal1~1 .lut_mask = "8421";
-// defparam \Equal1~1 .operation_mode = "normal";
-// defparam \Equal1~1 .output_mode = "comb_only";
-// defparam \Equal1~1 .register_cascade_mode = "off";
-// defparam \Equal1~1 .sum_lutc_input = "datac";
-// defparam \Equal1~1 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: PIN_62,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-maxii_io \T1[5]~I (
-	.datain(gnd),
-	.oe(gnd),
-	.modesel(8'b00000001),
-	.combout(\T1[5]~combout ),
-	.padio(T1[5]));
-// synopsys translate_off
-// defparam \T1[5]~I .operation_mode = "input";
-// synopsys translate_on
-
-// Location: PIN_129,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-maxii_io \T1[4]~I (
-	.datain(gnd),
-	.oe(gnd),
-	.modesel(8'b00000001),
-	.combout(\T1[4]~combout ),
-	.padio(T1[4]));
-// synopsys translate_off
-// defparam \T1[4]~I .operation_mode = "input";
-// synopsys translate_on
-
-// Location: LC_X1_Y9_N2
-maxii_lcell \countT1[5]~reg0 (
-// Equation(s):
-// \countT1[5]~reg0_regout  = DFFEAS((((\Add0~32_combout  & !\Equal1~4_combout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
-
-	.clk(\clk~combout ),
 	.dataa(vcc),
-	.datab(vcc),
-	.datac(\Add0~32_combout ),
-	.datad(\Equal1~4_combout ),
+	.datab(\T2[2]~combout ),
+	.datac(vcc),
+	.datad(vcc),
 	.aclr(gnd),
 	.aload(gnd),
 	.sclr(gnd),
 	.sload(gnd),
 	.ena(vcc),
 	.cin(gnd),
+	.cin0(\Add2~37 ),
+	.cin1(\Add2~37COUT1_56 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add2~30_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add2~32 ),
+	.cout1(\Add2~32COUT1_58 ),
+	.pathsel(11'b01100010010));
+// synopsys translate_off
+// defparam \Add2~30 .cin0_used = "true";
+// defparam \Add2~30 .cin1_used = "true";
+// defparam \Add2~30 .lut_mask = "3ccf";
+// defparam \Add2~30 .operation_mode = "arithmetic";
+// defparam \Add2~30 .output_mode = "comb_only";
+// defparam \Add2~30 .register_cascade_mode = "off";
+// defparam \Add2~30 .sum_lutc_input = "cin";
+// defparam \Add2~30 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X9_Y7_N3
+maxii_lcell \Add2~25 (
+// Equation(s):
+// \Add2~25_combout  = (\T2[3]~combout  $ ((!\Add2~32 )))
+// \Add2~27  = CARRY(((!\T2[3]~combout  & !\Add2~32 )))
+// \Add2~27COUT1_60  = CARRY(((!\T2[3]~combout  & !\Add2~32COUT1_58 )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\T2[3]~combout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\Add2~32 ),
+	.cin1(\Add2~32COUT1_58 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add2~25_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add2~27 ),
+	.cout1(\Add2~27COUT1_60 ),
+	.pathsel(11'b01100010010));
+// synopsys translate_off
+// defparam \Add2~25 .cin0_used = "true";
+// defparam \Add2~25 .cin1_used = "true";
+// defparam \Add2~25 .lut_mask = "c303";
+// defparam \Add2~25 .operation_mode = "arithmetic";
+// defparam \Add2~25 .output_mode = "comb_only";
+// defparam \Add2~25 .register_cascade_mode = "off";
+// defparam \Add2~25 .sum_lutc_input = "cin";
+// defparam \Add2~25 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X9_Y7_N4
+maxii_lcell \Add2~20 (
+// Equation(s):
+// \Add2~20_combout  = (\T2[4]~combout  $ ((\Add2~27 )))
+// \Add2~22  = CARRY(((\T2[4]~combout ) # (!\Add2~27COUT1_60 )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\T2[4]~combout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\Add2~27 ),
+	.cin1(\Add2~27COUT1_60 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add2~20_combout ),
+	.regout(),
+	.cout(\Add2~22 ),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b01100010010));
+// synopsys translate_off
+// defparam \Add2~20 .cin0_used = "true";
+// defparam \Add2~20 .cin1_used = "true";
+// defparam \Add2~20 .lut_mask = "3ccf";
+// defparam \Add2~20 .operation_mode = "arithmetic";
+// defparam \Add2~20 .output_mode = "comb_only";
+// defparam \Add2~20 .register_cascade_mode = "off";
+// defparam \Add2~20 .sum_lutc_input = "cin";
+// defparam \Add2~20 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_58,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \T2[7]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.modesel(8'b00000001),
+	.combout(\T2[7]~combout ),
+	.padio(T2[7]));
+// synopsys translate_off
+// defparam \T2[7]~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_113,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \T2[6]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.modesel(8'b00000001),
+	.combout(\T2[6]~combout ),
+	.padio(T2[6]));
+// synopsys translate_off
+// defparam \T2[6]~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: PIN_21,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \T2[5]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.modesel(8'b00000001),
+	.combout(\T2[5]~combout ),
+	.padio(T2[5]));
+// synopsys translate_off
+// defparam \T2[5]~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X9_Y7_N5
+maxii_lcell \Add2~15 (
+// Equation(s):
+// \Add2~15_combout  = (\T2[5]~combout  $ ((!\Add2~22 )))
+// \Add2~17  = CARRY(((!\T2[5]~combout  & !\Add2~22 )))
+// \Add2~17COUT1_62  = CARRY(((!\T2[5]~combout  & !\Add2~22 )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\T2[5]~combout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(\Add2~22 ),
 	.cin0(gnd),
 	.cin1(vcc),
 	.inverta(gnd),
 	.regcascin(gnd),
-	.modesel(13'b1100001010101),
-	.combout(),
-	.regout(\countT1[5]~reg0_regout ),
+	.modesel(13'b1001010010110),
+	.combout(\Add2~15_combout ),
+	.regout(),
 	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001100));
+	.cout0(\Add2~17 ),
+	.cout1(\Add2~17COUT1_62 ),
+	.pathsel(11'b01100010010));
 // synopsys translate_off
-// defparam \countT1[5]~reg0 .lut_mask = "00f0";
-// defparam \countT1[5]~reg0 .operation_mode = "normal";
-// defparam \countT1[5]~reg0 .output_mode = "reg_only";
-// defparam \countT1[5]~reg0 .register_cascade_mode = "off";
-// defparam \countT1[5]~reg0 .sum_lutc_input = "datac";
-// defparam \countT1[5]~reg0 .synch_mode = "off";
+// defparam \Add2~15 .cin_used = "true";
+// defparam \Add2~15 .lut_mask = "c303";
+// defparam \Add2~15 .operation_mode = "arithmetic";
+// defparam \Add2~15 .output_mode = "comb_only";
+// defparam \Add2~15 .register_cascade_mode = "off";
+// defparam \Add2~15 .sum_lutc_input = "cin";
+// defparam \Add2~15 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X4_Y7_N5
-maxii_lcell \Add0~27 (
+// Location: LC_X9_Y7_N6
+maxii_lcell \Add2~10 (
 // Equation(s):
-// \Add0~27_combout  = \countT1[5]~reg0_regout  $ ((((\Add0~35 ))))
-// \Add0~29  = CARRY(((!\Add0~35 )) # (!\countT1[5]~reg0_regout ))
-// \Add0~29COUT1_67  = CARRY(((!\Add0~35 )) # (!\countT1[5]~reg0_regout ))
+// \Add2~10_combout  = (\T2[6]~combout  $ (((!\Add2~22  & \Add2~17 ) # (\Add2~22  & \Add2~17COUT1_62 ))))
+// \Add2~12  = CARRY(((\T2[6]~combout ) # (!\Add2~17 )))
+// \Add2~12COUT1_64  = CARRY(((\T2[6]~combout ) # (!\Add2~17COUT1_62 )))
 
 	.clk(gnd),
-	.dataa(\countT1[5]~reg0_regout ),
+	.dataa(vcc),
+	.datab(\T2[6]~combout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(\Add2~22 ),
+	.cin0(\Add2~17 ),
+	.cin1(\Add2~17COUT1_62 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add2~10_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add2~12 ),
+	.cout1(\Add2~12COUT1_64 ),
+	.pathsel(11'b01100010010));
+// synopsys translate_off
+// defparam \Add2~10 .cin0_used = "true";
+// defparam \Add2~10 .cin1_used = "true";
+// defparam \Add2~10 .cin_used = "true";
+// defparam \Add2~10 .lut_mask = "3ccf";
+// defparam \Add2~10 .operation_mode = "arithmetic";
+// defparam \Add2~10 .output_mode = "comb_only";
+// defparam \Add2~10 .register_cascade_mode = "off";
+// defparam \Add2~10 .sum_lutc_input = "cin";
+// defparam \Add2~10 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X9_Y7_N7
+maxii_lcell \Add2~5 (
+// Equation(s):
+// \Add2~5_combout  = \T2[7]~combout  $ ((((!(!\Add2~22  & \Add2~12 ) # (\Add2~22  & \Add2~12COUT1_64 )))))
+// \Add2~7  = CARRY((!\T2[7]~combout  & ((!\Add2~12 ))))
+// \Add2~7COUT1_66  = CARRY((!\T2[7]~combout  & ((!\Add2~12COUT1_64 ))))
+
+	.clk(gnd),
+	.dataa(\T2[7]~combout ),
 	.datab(vcc),
 	.datac(vcc),
 	.datad(vcc),
@@ -556,167 +1110,37 @@ maxii_lcell \Add0~27 (
 	.sclr(gnd),
 	.sload(gnd),
 	.ena(vcc),
-	.cin(\Add0~35 ),
-	.cin0(gnd),
-	.cin1(vcc),
+	.cin(\Add2~22 ),
+	.cin0(\Add2~12 ),
+	.cin1(\Add2~12COUT1_64 ),
 	.inverta(gnd),
 	.regcascin(gnd),
 	.modesel(13'b1001010010110),
-	.combout(\Add0~27_combout ),
+	.combout(\Add2~5_combout ),
 	.regout(),
 	.cout(),
-	.cout0(\Add0~29 ),
-	.cout1(\Add0~29COUT1_67 ),
+	.cout0(\Add2~7 ),
+	.cout1(\Add2~7COUT1_66 ),
 	.pathsel(11'b01010010001));
 // synopsys translate_off
-// defparam \Add0~27 .cin_used = "true";
-// defparam \Add0~27 .lut_mask = "5a5f";
-// defparam \Add0~27 .operation_mode = "arithmetic";
-// defparam \Add0~27 .output_mode = "comb_only";
-// defparam \Add0~27 .register_cascade_mode = "off";
-// defparam \Add0~27 .sum_lutc_input = "cin";
-// defparam \Add0~27 .synch_mode = "off";
+// defparam \Add2~5 .cin0_used = "true";
+// defparam \Add2~5 .cin1_used = "true";
+// defparam \Add2~5 .cin_used = "true";
+// defparam \Add2~5 .lut_mask = "a505";
+// defparam \Add2~5 .operation_mode = "arithmetic";
+// defparam \Add2~5 .output_mode = "comb_only";
+// defparam \Add2~5 .register_cascade_mode = "off";
+// defparam \Add2~5 .sum_lutc_input = "cin";
+// defparam \Add2~5 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X4_Y8_N5
-maxii_lcell \Add0~32 (
+// Location: LC_X9_Y7_N8
+maxii_lcell \Add2~0 (
 // Equation(s):
-// \Add0~32_combout  = (\Add0~2_combout ) # ((\Equal0~0_combout  & ((\Add0~27_combout ))) # (!\Equal0~0_combout  & (\countT1[5]~reg0_regout )))
+// \Add2~0_combout  = (((!(!\Add2~22  & \Add2~7 ) # (\Add2~22  & \Add2~7COUT1_66 ))))
 
 	.clk(gnd),
-	.dataa(\Equal0~0_combout ),
-	.datab(\Add0~2_combout ),
-	.datac(\countT1[5]~reg0_regout ),
-	.datad(\Add0~27_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add0~32_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add0~32 .lut_mask = "fedc";
-// defparam \Add0~32 .operation_mode = "normal";
-// defparam \Add0~32 .output_mode = "comb_only";
-// defparam \Add0~32 .register_cascade_mode = "off";
-// defparam \Add0~32 .sum_lutc_input = "datac";
-// defparam \Add0~32 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X5_Y8_N5
-maxii_lcell \Equal1~2 (
-// Equation(s):
-// \Equal1~2_combout  = (\T1[5]~combout  & (\Add0~32_combout  & (\T1[4]~combout  $ (!\Add0~38_combout )))) # (!\T1[5]~combout  & (!\Add0~32_combout  & (\T1[4]~combout  $ (!\Add0~38_combout ))))
-
-	.clk(gnd),
-	.dataa(\T1[5]~combout ),
-	.datab(\T1[4]~combout ),
-	.datac(\Add0~38_combout ),
-	.datad(\Add0~32_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Equal1~2_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Equal1~2 .lut_mask = "8241";
-// defparam \Equal1~2 .operation_mode = "normal";
-// defparam \Equal1~2 .output_mode = "comb_only";
-// defparam \Equal1~2 .register_cascade_mode = "off";
-// defparam \Equal1~2 .sum_lutc_input = "datac";
-// defparam \Equal1~2 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: PIN_121,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-maxii_io \T1[6]~I (
-	.datain(gnd),
-	.oe(gnd),
-	.modesel(8'b00000001),
-	.combout(\T1[6]~combout ),
-	.padio(T1[6]));
-// synopsys translate_off
-// defparam \T1[6]~I .operation_mode = "input";
-// synopsys translate_on
-
-// Location: PIN_103,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-maxii_io \T1[7]~I (
-	.datain(gnd),
-	.oe(gnd),
-	.modesel(8'b00000001),
-	.combout(\T1[7]~combout ),
-	.padio(T1[7]));
-// synopsys translate_off
-// defparam \T1[7]~I .operation_mode = "input";
-// synopsys translate_on
-
-// Location: LC_X5_Y8_N4
-maxii_lcell \countT1[7]~reg0 (
-// Equation(s):
-// \countT1[7]~reg0_regout  = DFFEAS((((\Add0~44_combout  & !\Equal1~4_combout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
-
-	.clk(\clk~combout ),
 	.dataa(vcc),
-	.datab(vcc),
-	.datac(\Add0~44_combout ),
-	.datad(\Equal1~4_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1100001010101),
-	.combout(),
-	.regout(\countT1[7]~reg0_regout ),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001100));
-// synopsys translate_off
-// defparam \countT1[7]~reg0 .lut_mask = "00f0";
-// defparam \countT1[7]~reg0 .operation_mode = "normal";
-// defparam \countT1[7]~reg0 .output_mode = "reg_only";
-// defparam \countT1[7]~reg0 .register_cascade_mode = "off";
-// defparam \countT1[7]~reg0 .sum_lutc_input = "datac";
-// defparam \countT1[7]~reg0 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y7_N6
-maxii_lcell \Add0~45 (
-// Equation(s):
-// \Add0~45_combout  = \countT1[6]~reg0_regout  $ ((((!(!\Add0~35  & \Add0~29 ) # (\Add0~35  & \Add0~29COUT1_67 )))))
-// \Add0~47  = CARRY((\countT1[6]~reg0_regout  & ((!\Add0~29 ))))
-// \Add0~47COUT1_69  = CARRY((\countT1[6]~reg0_regout  & ((!\Add0~29COUT1_67 ))))
-
-	.clk(gnd),
-	.dataa(\countT1[6]~reg0_regout ),
 	.datab(vcc),
 	.datac(vcc),
 	.datad(vcc),
@@ -725,263 +1149,40 @@ maxii_lcell \Add0~45 (
 	.sclr(gnd),
 	.sload(gnd),
 	.ena(vcc),
-	.cin(\Add0~35 ),
-	.cin0(\Add0~29 ),
-	.cin1(\Add0~29COUT1_67 ),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001010010110),
-	.combout(\Add0~45_combout ),
-	.regout(),
-	.cout(),
-	.cout0(\Add0~47 ),
-	.cout1(\Add0~47COUT1_69 ),
-	.pathsel(11'b01010010001));
-// synopsys translate_off
-// defparam \Add0~45 .cin0_used = "true";
-// defparam \Add0~45 .cin1_used = "true";
-// defparam \Add0~45 .cin_used = "true";
-// defparam \Add0~45 .lut_mask = "a50a";
-// defparam \Add0~45 .operation_mode = "arithmetic";
-// defparam \Add0~45 .output_mode = "comb_only";
-// defparam \Add0~45 .register_cascade_mode = "off";
-// defparam \Add0~45 .sum_lutc_input = "cin";
-// defparam \Add0~45 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y7_N7
-maxii_lcell \Add0~39 (
-// Equation(s):
-// \Add0~39_combout  = (((!\Add0~35  & \Add0~47 ) # (\Add0~35  & \Add0~47COUT1_69 ) $ (\countT1[7]~reg0_regout )))
-
-	.clk(gnd),
-	.dataa(vcc),
-	.datab(vcc),
-	.datac(vcc),
-	.datad(\countT1[7]~reg0_regout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(\Add0~35 ),
-	.cin0(\Add0~47 ),
-	.cin1(\Add0~47COUT1_69 ),
+	.cin(\Add2~22 ),
+	.cin0(\Add2~7 ),
+	.cin1(\Add2~7COUT1_66 ),
 	.inverta(gnd),
 	.regcascin(gnd),
 	.modesel(13'b1001010010101),
-	.combout(\Add0~39_combout ),
+	.combout(\Add2~0_combout ),
 	.regout(),
 	.cout(),
 	.cout0(),
 	.cout1(),
-	.pathsel(11'b00000011000));
+	.pathsel(11'b00000010000));
 // synopsys translate_off
-// defparam \Add0~39 .cin0_used = "true";
-// defparam \Add0~39 .cin1_used = "true";
-// defparam \Add0~39 .cin_used = "true";
-// defparam \Add0~39 .lut_mask = "0ff0";
-// defparam \Add0~39 .operation_mode = "normal";
-// defparam \Add0~39 .output_mode = "comb_only";
-// defparam \Add0~39 .register_cascade_mode = "off";
-// defparam \Add0~39 .sum_lutc_input = "cin";
-// defparam \Add0~39 .synch_mode = "off";
+// defparam \Add2~0 .cin0_used = "true";
+// defparam \Add2~0 .cin1_used = "true";
+// defparam \Add2~0 .cin_used = "true";
+// defparam \Add2~0 .lut_mask = "0f0f";
+// defparam \Add2~0 .operation_mode = "normal";
+// defparam \Add2~0 .output_mode = "comb_only";
+// defparam \Add2~0 .register_cascade_mode = "off";
+// defparam \Add2~0 .sum_lutc_input = "cin";
+// defparam \Add2~0 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X4_Y7_N9
-maxii_lcell \Add0~44 (
+// Location: LC_X4_Y8_N0
+maxii_lcell \Selector0~0 (
 // Equation(s):
-// \Add0~44_combout  = (\Add0~2_combout ) # ((\Equal0~0_combout  & ((\Add0~39_combout ))) # (!\Equal0~0_combout  & (\countT1[7]~reg0_regout )))
+// \Selector0~0_combout  = (\state.10~regout  & (((\LessThan1~0_combout )) # (!\Add2~0_combout )))
 
 	.clk(gnd),
-	.dataa(\countT1[7]~reg0_regout ),
-	.datab(\Equal0~0_combout ),
-	.datac(\Add0~39_combout ),
-	.datad(\Add0~2_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add0~44_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add0~44 .lut_mask = "ffe2";
-// defparam \Add0~44 .operation_mode = "normal";
-// defparam \Add0~44 .output_mode = "comb_only";
-// defparam \Add0~44 .register_cascade_mode = "off";
-// defparam \Add0~44 .sum_lutc_input = "datac";
-// defparam \Add0~44 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X5_Y8_N7
-maxii_lcell \Equal1~3 (
-// Equation(s):
-// \Equal1~3_combout  = (\T1[6]~combout  & (\Add0~50_combout  & (\T1[7]~combout  $ (!\Add0~44_combout )))) # (!\T1[6]~combout  & (!\Add0~50_combout  & (\T1[7]~combout  $ (!\Add0~44_combout ))))
-
-	.clk(gnd),
-	.dataa(\T1[6]~combout ),
-	.datab(\T1[7]~combout ),
-	.datac(\Add0~44_combout ),
-	.datad(\Add0~50_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Equal1~3_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Equal1~3 .lut_mask = "8241";
-// defparam \Equal1~3 .operation_mode = "normal";
-// defparam \Equal1~3 .output_mode = "comb_only";
-// defparam \Equal1~3 .register_cascade_mode = "off";
-// defparam \Equal1~3 .sum_lutc_input = "datac";
-// defparam \Equal1~3 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X5_Y8_N8
-maxii_lcell \Equal1~4 (
-// Equation(s):
-// \Equal1~4_combout  = (\Equal1~0_combout  & (\Equal1~1_combout  & (\Equal1~2_combout  & \Equal1~3_combout )))
-
-	.clk(gnd),
-	.dataa(\Equal1~0_combout ),
-	.datab(\Equal1~1_combout ),
-	.datac(\Equal1~2_combout ),
-	.datad(\Equal1~3_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Equal1~4_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Equal1~4 .lut_mask = "8000";
-// defparam \Equal1~4 .operation_mode = "normal";
-// defparam \Equal1~4 .output_mode = "comb_only";
-// defparam \Equal1~4 .register_cascade_mode = "off";
-// defparam \Equal1~4 .sum_lutc_input = "datac";
-// defparam \Equal1~4 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X1_Y9_N8
-maxii_lcell \countT1[1]~reg0 (
-// Equation(s):
-// \countT1[1]~reg0_regout  = DFFEAS((((\Add0~8_combout  & !\Equal1~4_combout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
-
-	.clk(\clk~combout ),
-	.dataa(vcc),
-	.datab(vcc),
-	.datac(\Add0~8_combout ),
-	.datad(\Equal1~4_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1100001010101),
-	.combout(),
-	.regout(\countT1[1]~reg0_regout ),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001100));
-// synopsys translate_off
-// defparam \countT1[1]~reg0 .lut_mask = "00f0";
-// defparam \countT1[1]~reg0 .operation_mode = "normal";
-// defparam \countT1[1]~reg0 .output_mode = "reg_only";
-// defparam \countT1[1]~reg0 .register_cascade_mode = "off";
-// defparam \countT1[1]~reg0 .sum_lutc_input = "datac";
-// defparam \countT1[1]~reg0 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y7_N2
-maxii_lcell \Add0~21 (
-// Equation(s):
-// \Add0~21_combout  = \countT1[2]~reg0_regout  $ ((((!\Add0~5 ))))
-// \Add0~23  = CARRY((\countT1[2]~reg0_regout  & ((!\Add0~5 ))))
-// \Add0~23COUT1_63  = CARRY((\countT1[2]~reg0_regout  & ((!\Add0~5COUT1_61 ))))
-
-	.clk(gnd),
-	.dataa(\countT1[2]~reg0_regout ),
-	.datab(vcc),
+	.dataa(\Add2~0_combout ),
+	.datab(\state.10~regout ),
 	.datac(vcc),
-	.datad(vcc),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(\Add0~5 ),
-	.cin1(\Add0~5COUT1_61 ),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001010010110),
-	.combout(\Add0~21_combout ),
-	.regout(),
-	.cout(),
-	.cout0(\Add0~23 ),
-	.cout1(\Add0~23COUT1_63 ),
-	.pathsel(11'b01010010001));
-// synopsys translate_off
-// defparam \Add0~21 .cin0_used = "true";
-// defparam \Add0~21 .cin1_used = "true";
-// defparam \Add0~21 .lut_mask = "a50a";
-// defparam \Add0~21 .operation_mode = "arithmetic";
-// defparam \Add0~21 .output_mode = "comb_only";
-// defparam \Add0~21 .register_cascade_mode = "off";
-// defparam \Add0~21 .sum_lutc_input = "cin";
-// defparam \Add0~21 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y8_N8
-maxii_lcell \Add0~26 (
-// Equation(s):
-// \Add0~26_combout  = (\Add0~2_combout ) # ((\Equal0~0_combout  & ((\Add0~21_combout ))) # (!\Equal0~0_combout  & (\countT1[2]~reg0_regout )))
-
-	.clk(gnd),
-	.dataa(\Equal0~0_combout ),
-	.datab(\Add0~2_combout ),
-	.datac(\countT1[2]~reg0_regout ),
-	.datad(\Add0~21_combout ),
+	.datad(\LessThan1~0_combout ),
 	.aclr(gnd),
 	.aload(gnd),
 	.sclr(gnd),
@@ -993,611 +1194,27 @@ maxii_lcell \Add0~26 (
 	.inverta(gnd),
 	.regcascin(gnd),
 	.modesel(13'b1001001010101),
-	.combout(\Add0~26_combout ),
+	.combout(\Selector0~0_combout ),
 	.regout(),
 	.cout(),
 	.cout0(),
 	.cout1(),
-	.pathsel(11'b00000001111));
+	.pathsel(11'b00000001011));
 // synopsys translate_off
-// defparam \Add0~26 .lut_mask = "fedc";
-// defparam \Add0~26 .operation_mode = "normal";
-// defparam \Add0~26 .output_mode = "comb_only";
-// defparam \Add0~26 .register_cascade_mode = "off";
-// defparam \Add0~26 .sum_lutc_input = "datac";
-// defparam \Add0~26 .synch_mode = "off";
+// defparam \Selector0~0 .lut_mask = "cc44";
+// defparam \Selector0~0 .operation_mode = "normal";
+// defparam \Selector0~0 .output_mode = "comb_only";
+// defparam \Selector0~0 .register_cascade_mode = "off";
+// defparam \Selector0~0 .sum_lutc_input = "datac";
+// defparam \Selector0~0 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X5_Y8_N2
-maxii_lcell \countT1[2]~reg0 (
+// Location: LC_X5_Y7_N0
+maxii_lcell \Add3~0 (
 // Equation(s):
-// \countT1[2]~reg0_regout  = DFFEAS((((\Add0~26_combout  & !\Equal1~4_combout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
-
-	.clk(\clk~combout ),
-	.dataa(vcc),
-	.datab(vcc),
-	.datac(\Add0~26_combout ),
-	.datad(\Equal1~4_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1100001010101),
-	.combout(),
-	.regout(\countT1[2]~reg0_regout ),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001100));
-// synopsys translate_off
-// defparam \countT1[2]~reg0 .lut_mask = "00f0";
-// defparam \countT1[2]~reg0 .operation_mode = "normal";
-// defparam \countT1[2]~reg0 .output_mode = "reg_only";
-// defparam \countT1[2]~reg0 .register_cascade_mode = "off";
-// defparam \countT1[2]~reg0 .sum_lutc_input = "datac";
-// defparam \countT1[2]~reg0 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y7_N3
-maxii_lcell \Add0~15 (
-// Equation(s):
-// \Add0~15_combout  = (\countT1[3]~reg0_regout  $ ((\Add0~23 )))
-// \Add0~17  = CARRY(((!\Add0~23 ) # (!\countT1[3]~reg0_regout )))
-// \Add0~17COUT1_65  = CARRY(((!\Add0~23COUT1_63 ) # (!\countT1[3]~reg0_regout )))
-
-	.clk(gnd),
-	.dataa(vcc),
-	.datab(\countT1[3]~reg0_regout ),
-	.datac(vcc),
-	.datad(vcc),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(\Add0~23 ),
-	.cin1(\Add0~23COUT1_63 ),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001010010110),
-	.combout(\Add0~15_combout ),
-	.regout(),
-	.cout(),
-	.cout0(\Add0~17 ),
-	.cout1(\Add0~17COUT1_65 ),
-	.pathsel(11'b01100010010));
-// synopsys translate_off
-// defparam \Add0~15 .cin0_used = "true";
-// defparam \Add0~15 .cin1_used = "true";
-// defparam \Add0~15 .lut_mask = "3c3f";
-// defparam \Add0~15 .operation_mode = "arithmetic";
-// defparam \Add0~15 .output_mode = "comb_only";
-// defparam \Add0~15 .register_cascade_mode = "off";
-// defparam \Add0~15 .sum_lutc_input = "cin";
-// defparam \Add0~15 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y8_N7
-maxii_lcell \Add0~20 (
-// Equation(s):
-// \Add0~20_combout  = (\Add0~2_combout ) # ((\Equal0~0_combout  & ((\Add0~15_combout ))) # (!\Equal0~0_combout  & (\countT1[3]~reg0_regout )))
-
-	.clk(gnd),
-	.dataa(\countT1[3]~reg0_regout ),
-	.datab(\Add0~2_combout ),
-	.datac(\Add0~15_combout ),
-	.datad(\Equal0~0_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add0~20_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add0~20 .lut_mask = "fcee";
-// defparam \Add0~20 .operation_mode = "normal";
-// defparam \Add0~20 .output_mode = "comb_only";
-// defparam \Add0~20 .register_cascade_mode = "off";
-// defparam \Add0~20 .sum_lutc_input = "datac";
-// defparam \Add0~20 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X5_Y8_N9
-maxii_lcell \countT1[3]~reg0 (
-// Equation(s):
-// \countT1[3]~reg0_regout  = DFFEAS((((\Add0~20_combout  & !\Equal1~4_combout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
-
-	.clk(\clk~combout ),
-	.dataa(vcc),
-	.datab(vcc),
-	.datac(\Add0~20_combout ),
-	.datad(\Equal1~4_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1100001010101),
-	.combout(),
-	.regout(\countT1[3]~reg0_regout ),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001100));
-// synopsys translate_off
-// defparam \countT1[3]~reg0 .lut_mask = "00f0";
-// defparam \countT1[3]~reg0 .operation_mode = "normal";
-// defparam \countT1[3]~reg0 .output_mode = "reg_only";
-// defparam \countT1[3]~reg0 .register_cascade_mode = "off";
-// defparam \countT1[3]~reg0 .sum_lutc_input = "datac";
-// defparam \countT1[3]~reg0 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y7_N4
-maxii_lcell \Add0~33 (
-// Equation(s):
-// \Add0~33_combout  = (\countT1[4]~reg0_regout  $ ((!\Add0~17 )))
-// \Add0~35  = CARRY(((\countT1[4]~reg0_regout  & !\Add0~17COUT1_65 )))
-
-	.clk(gnd),
-	.dataa(vcc),
-	.datab(\countT1[4]~reg0_regout ),
-	.datac(vcc),
-	.datad(vcc),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(\Add0~17 ),
-	.cin1(\Add0~17COUT1_65 ),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001010010110),
-	.combout(\Add0~33_combout ),
-	.regout(),
-	.cout(\Add0~35 ),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b01100010010));
-// synopsys translate_off
-// defparam \Add0~33 .cin0_used = "true";
-// defparam \Add0~33 .cin1_used = "true";
-// defparam \Add0~33 .lut_mask = "c30c";
-// defparam \Add0~33 .operation_mode = "arithmetic";
-// defparam \Add0~33 .output_mode = "comb_only";
-// defparam \Add0~33 .register_cascade_mode = "off";
-// defparam \Add0~33 .sum_lutc_input = "cin";
-// defparam \Add0~33 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y8_N1
-maxii_lcell \Add0~38 (
-// Equation(s):
-// \Add0~38_combout  = (\Add0~2_combout ) # ((\Equal0~0_combout  & ((\Add0~33_combout ))) # (!\Equal0~0_combout  & (\countT1[4]~reg0_regout )))
-
-	.clk(gnd),
-	.dataa(\Equal0~0_combout ),
-	.datab(\Add0~2_combout ),
-	.datac(\countT1[4]~reg0_regout ),
-	.datad(\Add0~33_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add0~38_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add0~38 .lut_mask = "fedc";
-// defparam \Add0~38 .operation_mode = "normal";
-// defparam \Add0~38 .output_mode = "comb_only";
-// defparam \Add0~38 .register_cascade_mode = "off";
-// defparam \Add0~38 .sum_lutc_input = "datac";
-// defparam \Add0~38 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X1_Y9_N5
-maxii_lcell \countT1[4]~reg0 (
-// Equation(s):
-// \countT1[4]~reg0_regout  = DFFEAS((((\Add0~38_combout  & !\Equal1~4_combout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
-
-	.clk(\clk~combout ),
-	.dataa(vcc),
-	.datab(vcc),
-	.datac(\Add0~38_combout ),
-	.datad(\Equal1~4_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1100001010101),
-	.combout(),
-	.regout(\countT1[4]~reg0_regout ),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001100));
-// synopsys translate_off
-// defparam \countT1[4]~reg0 .lut_mask = "00f0";
-// defparam \countT1[4]~reg0 .operation_mode = "normal";
-// defparam \countT1[4]~reg0 .output_mode = "reg_only";
-// defparam \countT1[4]~reg0 .register_cascade_mode = "off";
-// defparam \countT1[4]~reg0 .sum_lutc_input = "datac";
-// defparam \countT1[4]~reg0 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X5_Y8_N6
-maxii_lcell \Add0~50 (
-// Equation(s):
-// \Add0~50_combout  = (\Add0~2_combout ) # ((\Equal0~0_combout  & ((\Add0~45_combout ))) # (!\Equal0~0_combout  & (\countT1[6]~reg0_regout )))
-
-	.clk(gnd),
-	.dataa(\countT1[6]~reg0_regout ),
-	.datab(\Add0~2_combout ),
-	.datac(\Add0~45_combout ),
-	.datad(\Equal0~0_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add0~50_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add0~50 .lut_mask = "fcee";
-// defparam \Add0~50 .operation_mode = "normal";
-// defparam \Add0~50 .output_mode = "comb_only";
-// defparam \Add0~50 .register_cascade_mode = "off";
-// defparam \Add0~50 .sum_lutc_input = "datac";
-// defparam \Add0~50 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X5_Y8_N1
-maxii_lcell \countT1[6]~reg0 (
-// Equation(s):
-// \countT1[6]~reg0_regout  = DFFEAS((((\Add0~50_combout  & !\Equal1~4_combout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
-
-	.clk(\clk~combout ),
-	.dataa(vcc),
-	.datab(vcc),
-	.datac(\Add0~50_combout ),
-	.datad(\Equal1~4_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1100001010101),
-	.combout(),
-	.regout(\countT1[6]~reg0_regout ),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001100));
-// synopsys translate_off
-// defparam \countT1[6]~reg0 .lut_mask = "00f0";
-// defparam \countT1[6]~reg0 .operation_mode = "normal";
-// defparam \countT1[6]~reg0 .output_mode = "reg_only";
-// defparam \countT1[6]~reg0 .register_cascade_mode = "off";
-// defparam \countT1[6]~reg0 .sum_lutc_input = "datac";
-// defparam \countT1[6]~reg0 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y8_N4
-maxii_lcell \Add0~1 (
-// Equation(s):
-// \Add0~1_combout  = (\countT1[3]~reg0_regout  & (\countT1[5]~reg0_regout  & (\countT1[2]~reg0_regout  & \countT1[4]~reg0_regout )))
-
-	.clk(gnd),
-	.dataa(\countT1[3]~reg0_regout ),
-	.datab(\countT1[5]~reg0_regout ),
-	.datac(\countT1[2]~reg0_regout ),
-	.datad(\countT1[4]~reg0_regout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add0~1_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add0~1 .lut_mask = "8000";
-// defparam \Add0~1 .operation_mode = "normal";
-// defparam \Add0~1 .output_mode = "comb_only";
-// defparam \Add0~1 .register_cascade_mode = "off";
-// defparam \Add0~1 .sum_lutc_input = "datac";
-// defparam \Add0~1 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y8_N2
-maxii_lcell prePulseIn(
-// Equation(s):
-// \Add0~0  = (\countT1[0]~reg0_regout  & (\PulseIn~combout  & (!prePulseIn & \countT1[1]~reg0_regout )))
-// \prePulseIn~regout  = DFFEAS(\Add0~0 , GLOBAL(\clk~combout ), VCC, , , \PulseIn~combout , , , VCC)
-
-	.clk(\clk~combout ),
-	.dataa(\countT1[0]~reg0_regout ),
-	.datab(\PulseIn~combout ),
-	.datac(\PulseIn~combout ),
-	.datad(\countT1[1]~reg0_regout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(vcc),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b0010100011001),
-	.combout(\Add0~0 ),
-	.regout(\prePulseIn~regout ),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000101011));
-// synopsys translate_off
-// defparam prePulseIn.lut_mask = "0800";
-// defparam prePulseIn.operation_mode = "normal";
-// defparam prePulseIn.output_mode = "reg_and_comb";
-// defparam prePulseIn.register_cascade_mode = "off";
-// defparam prePulseIn.sum_lutc_input = "qfbk";
-// defparam prePulseIn.synch_mode = "on";
-// synopsys translate_on
-
-// Location: LC_X4_Y8_N6
-maxii_lcell \Add0~2 (
-// Equation(s):
-// \Add0~2_combout  = (\countT1[6]~reg0_regout  & (\countT1[7]~reg0_regout  & (\Add0~1_combout  & \Add0~0 )))
-
-	.clk(gnd),
-	.dataa(\countT1[6]~reg0_regout ),
-	.datab(\countT1[7]~reg0_regout ),
-	.datac(\Add0~1_combout ),
-	.datad(\Add0~0 ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add0~2_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add0~2 .lut_mask = "8000";
-// defparam \Add0~2 .operation_mode = "normal";
-// defparam \Add0~2 .output_mode = "comb_only";
-// defparam \Add0~2 .register_cascade_mode = "off";
-// defparam \Add0~2 .sum_lutc_input = "datac";
-// defparam \Add0~2 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y8_N9
-maxii_lcell \Add0~14 (
-// Equation(s):
-// \Add0~14_combout  = (\Add0~2_combout ) # ((\Equal0~0_combout  & ((\Add0~9_combout ))) # (!\Equal0~0_combout  & (\countT1[0]~reg0_regout )))
-
-	.clk(gnd),
-	.dataa(\Equal0~0_combout ),
-	.datab(\countT1[0]~reg0_regout ),
-	.datac(\Add0~9_combout ),
-	.datad(\Add0~2_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add0~14_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add0~14 .lut_mask = "ffe4";
-// defparam \Add0~14 .operation_mode = "normal";
-// defparam \Add0~14 .output_mode = "comb_only";
-// defparam \Add0~14 .register_cascade_mode = "off";
-// defparam \Add0~14 .sum_lutc_input = "datac";
-// defparam \Add0~14 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y7_N8
-maxii_lcell \countT1[0]~reg0 (
-// Equation(s):
-// \countT1[0]~reg0_regout  = DFFEAS((((\Add0~14_combout  & !\Equal1~4_combout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
-
-	.clk(\clk~combout ),
-	.dataa(vcc),
-	.datab(vcc),
-	.datac(\Add0~14_combout ),
-	.datad(\Equal1~4_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1100001010101),
-	.combout(),
-	.regout(\countT1[0]~reg0_regout ),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001100));
-// synopsys translate_off
-// defparam \countT1[0]~reg0 .lut_mask = "00f0";
-// defparam \countT1[0]~reg0 .operation_mode = "normal";
-// defparam \countT1[0]~reg0 .output_mode = "reg_only";
-// defparam \countT1[0]~reg0 .register_cascade_mode = "off";
-// defparam \countT1[0]~reg0 .sum_lutc_input = "datac";
-// defparam \countT1[0]~reg0 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y8_N3
-maxii_lcell \Equal0~0 (
-// Equation(s):
-// \Equal0~0_combout  = (\PulseIn~combout  & (((!\prePulseIn~regout ))))
-
-	.clk(gnd),
-	.dataa(\PulseIn~combout ),
-	.datab(vcc),
-	.datac(vcc),
-	.datad(\prePulseIn~regout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Equal0~0_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001001));
-// synopsys translate_off
-// defparam \Equal0~0 .lut_mask = "00aa";
-// defparam \Equal0~0 .operation_mode = "normal";
-// defparam \Equal0~0 .output_mode = "comb_only";
-// defparam \Equal0~0 .register_cascade_mode = "off";
-// defparam \Equal0~0 .sum_lutc_input = "datac";
-// defparam \Equal0~0 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X5_Y9_N9
-maxii_lcell \countT2[0]~reg0 (
-// Equation(s):
-// \countT2[0]~reg0_regout  = DFFEAS((((!\Equal2~4_combout  & \Add1~14_combout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
-
-	.clk(\clk~combout ),
-	.dataa(vcc),
-	.datab(vcc),
-	.datac(\Equal2~4_combout ),
-	.datad(\Add1~14_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1100001010101),
-	.combout(),
-	.regout(\countT2[0]~reg0_regout ),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001100));
-// synopsys translate_off
-// defparam \countT2[0]~reg0 .lut_mask = "0f00";
-// defparam \countT2[0]~reg0 .operation_mode = "normal";
-// defparam \countT2[0]~reg0 .output_mode = "reg_only";
-// defparam \countT2[0]~reg0 .register_cascade_mode = "off";
-// defparam \countT2[0]~reg0 .sum_lutc_input = "datac";
-// defparam \countT2[0]~reg0 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X5_Y9_N0
-maxii_lcell \Add1~9 (
-// Equation(s):
-// \Add1~9_combout  = ((!\countT2[0]~reg0_regout ))
-// \Add1~11  = CARRY(((\countT2[0]~reg0_regout )))
-// \Add1~11COUT1_59  = CARRY(((\countT2[0]~reg0_regout )))
+// \Add3~0_combout  = ((!\countT2[0]~reg0_regout ))
+// \Add3~2  = CARRY(((\countT2[0]~reg0_regout )))
+// \Add3~2COUT1_48  = CARRY(((\countT2[0]~reg0_regout )))
 
 	.clk(gnd),
 	.dataa(vcc),
@@ -1615,71 +1232,31 @@ maxii_lcell \Add1~9 (
 	.inverta(gnd),
 	.regcascin(gnd),
 	.modesel(13'b1001001010110),
-	.combout(\Add1~9_combout ),
+	.combout(\Add3~0_combout ),
 	.regout(),
 	.cout(),
-	.cout0(\Add1~11 ),
-	.cout1(\Add1~11COUT1_59 ),
+	.cout0(\Add3~2 ),
+	.cout1(\Add3~2COUT1_48 ),
 	.pathsel(11'b00100000010));
 // synopsys translate_off
-// defparam \Add1~9 .lut_mask = "33cc";
-// defparam \Add1~9 .operation_mode = "arithmetic";
-// defparam \Add1~9 .output_mode = "comb_only";
-// defparam \Add1~9 .register_cascade_mode = "off";
-// defparam \Add1~9 .sum_lutc_input = "datac";
-// defparam \Add1~9 .synch_mode = "off";
+// defparam \Add3~0 .lut_mask = "33cc";
+// defparam \Add3~0 .operation_mode = "arithmetic";
+// defparam \Add3~0 .output_mode = "comb_only";
+// defparam \Add3~0 .register_cascade_mode = "off";
+// defparam \Add3~0 .sum_lutc_input = "datac";
+// defparam \Add3~0 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X5_Y9_N1
-maxii_lcell \Add1~3 (
+// Location: LC_X4_Y8_N1
+maxii_lcell \countT2[0]~reg0 (
 // Equation(s):
-// \Add1~3_combout  = (\countT2[1]~reg0_regout  $ ((\Add1~11 )))
-// \Add1~5  = CARRY(((!\Add1~11 ) # (!\countT2[1]~reg0_regout )))
-// \Add1~5COUT1_61  = CARRY(((!\Add1~11COUT1_59 ) # (!\countT2[1]~reg0_regout )))
+// \countT2[0]~reg0_regout  = DFFEAS((\state.01~regout  & ((\countT2[0]~reg0_regout ) # ((\Add3~0_combout  & \Selector0~0_combout )))) # (!\state.01~regout  & (((\Add3~0_combout  & \Selector0~0_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
 
-	.clk(gnd),
-	.dataa(vcc),
-	.datab(\countT2[1]~reg0_regout ),
-	.datac(vcc),
-	.datad(vcc),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(\Add1~11 ),
-	.cin1(\Add1~11COUT1_59 ),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001010010110),
-	.combout(\Add1~3_combout ),
-	.regout(),
-	.cout(),
-	.cout0(\Add1~5 ),
-	.cout1(\Add1~5COUT1_61 ),
-	.pathsel(11'b01100010010));
-// synopsys translate_off
-// defparam \Add1~3 .cin0_used = "true";
-// defparam \Add1~3 .cin1_used = "true";
-// defparam \Add1~3 .lut_mask = "3c3f";
-// defparam \Add1~3 .operation_mode = "arithmetic";
-// defparam \Add1~3 .output_mode = "comb_only";
-// defparam \Add1~3 .register_cascade_mode = "off";
-// defparam \Add1~3 .sum_lutc_input = "cin";
-// defparam \Add1~3 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X3_Y9_N3
-maxii_lcell \Add1~8 (
-// Equation(s):
-// \Add1~8_combout  = (\Add1~2_combout ) # ((\Equal0~0_combout  & (\Add1~3_combout )) # (!\Equal0~0_combout  & ((\countT2[1]~reg0_regout ))))
-
-	.clk(gnd),
-	.dataa(\Equal0~0_combout ),
-	.datab(\Add1~3_combout ),
-	.datac(\Add1~2_combout ),
-	.datad(\countT2[1]~reg0_regout ),
+	.clk(\clk~combout ),
+	.dataa(\state.01~regout ),
+	.datab(\countT2[0]~reg0_regout ),
+	.datac(\Add3~0_combout ),
+	.datad(\Selector0~0_combout ),
 	.aclr(gnd),
 	.aload(gnd),
 	.sclr(gnd),
@@ -1690,32 +1267,72 @@ maxii_lcell \Add1~8 (
 	.cin1(vcc),
 	.inverta(gnd),
 	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add1~8_combout ),
-	.regout(),
+	.modesel(13'b1100001010101),
+	.combout(),
+	.regout(\countT2[0]~reg0_regout ),
 	.cout(),
 	.cout0(),
 	.cout1(),
 	.pathsel(11'b00000001111));
 // synopsys translate_off
-// defparam \Add1~8 .lut_mask = "fdf8";
-// defparam \Add1~8 .operation_mode = "normal";
-// defparam \Add1~8 .output_mode = "comb_only";
-// defparam \Add1~8 .register_cascade_mode = "off";
-// defparam \Add1~8 .sum_lutc_input = "datac";
-// defparam \Add1~8 .synch_mode = "off";
+// defparam \countT2[0]~reg0 .lut_mask = "f888";
+// defparam \countT2[0]~reg0 .operation_mode = "normal";
+// defparam \countT2[0]~reg0 .output_mode = "reg_only";
+// defparam \countT2[0]~reg0 .register_cascade_mode = "off";
+// defparam \countT2[0]~reg0 .sum_lutc_input = "datac";
+// defparam \countT2[0]~reg0 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X5_Y9_N8
-maxii_lcell \countT2[1]~reg0 (
+// Location: LC_X5_Y7_N1
+maxii_lcell \Add3~5 (
 // Equation(s):
-// \countT2[1]~reg0_regout  = DFFEAS((!\Equal2~4_combout  & (((\Add1~8_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
+// \Add3~5_combout  = \countT2[1]~reg0_regout  $ ((((\Add3~2 ))))
+// \Add3~7  = CARRY(((!\Add3~2 )) # (!\countT2[1]~reg0_regout ))
+// \Add3~7COUT1_50  = CARRY(((!\Add3~2COUT1_48 )) # (!\countT2[1]~reg0_regout ))
 
-	.clk(\clk~combout ),
-	.dataa(\Equal2~4_combout ),
+	.clk(gnd),
+	.dataa(\countT2[1]~reg0_regout ),
 	.datab(vcc),
 	.datac(vcc),
-	.datad(\Add1~8_combout ),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\Add3~2 ),
+	.cin1(\Add3~2COUT1_48 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add3~5_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add3~7 ),
+	.cout1(\Add3~7COUT1_50 ),
+	.pathsel(11'b01010010001));
+// synopsys translate_off
+// defparam \Add3~5 .cin0_used = "true";
+// defparam \Add3~5 .cin1_used = "true";
+// defparam \Add3~5 .lut_mask = "5a5f";
+// defparam \Add3~5 .operation_mode = "arithmetic";
+// defparam \Add3~5 .output_mode = "comb_only";
+// defparam \Add3~5 .register_cascade_mode = "off";
+// defparam \Add3~5 .sum_lutc_input = "cin";
+// defparam \Add3~5 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X4_Y8_N5
+maxii_lcell \countT2[1]~reg0 (
+// Equation(s):
+// \countT2[1]~reg0_regout  = DFFEAS((\countT2[1]~reg0_regout  & ((\state.01~regout ) # ((\Selector0~0_combout  & \Add3~5_combout )))) # (!\countT2[1]~reg0_regout  & (\Selector0~0_combout  & (\Add3~5_combout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
+
+	.clk(\clk~combout ),
+	.dataa(\countT2[1]~reg0_regout ),
+	.datab(\Selector0~0_combout ),
+	.datac(\Add3~5_combout ),
+	.datad(\state.01~regout ),
 	.aclr(gnd),
 	.aload(gnd),
 	.sclr(gnd),
@@ -1732,9 +1349,9 @@ maxii_lcell \countT2[1]~reg0 (
 	.cout(),
 	.cout0(),
 	.cout1(),
-	.pathsel(11'b00000001001));
+	.pathsel(11'b00000001111));
 // synopsys translate_off
-// defparam \countT2[1]~reg0 .lut_mask = "5500";
+// defparam \countT2[1]~reg0 .lut_mask = "eac0";
 // defparam \countT2[1]~reg0 .operation_mode = "normal";
 // defparam \countT2[1]~reg0 .output_mode = "reg_only";
 // defparam \countT2[1]~reg0 .register_cascade_mode = "off";
@@ -1742,16 +1359,16 @@ maxii_lcell \countT2[1]~reg0 (
 // defparam \countT2[1]~reg0 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X5_Y9_N2
-maxii_lcell \Add1~21 (
+// Location: LC_X5_Y7_N2
+maxii_lcell \Add3~10 (
 // Equation(s):
-// \Add1~21_combout  = \countT2[2]~reg0_regout  $ ((((!\Add1~5 ))))
-// \Add1~23  = CARRY((\countT2[2]~reg0_regout  & ((!\Add1~5 ))))
-// \Add1~23COUT1_63  = CARRY((\countT2[2]~reg0_regout  & ((!\Add1~5COUT1_61 ))))
+// \Add3~10_combout  = (\countT2[2]~reg0_regout  $ ((!\Add3~7 )))
+// \Add3~12  = CARRY(((\countT2[2]~reg0_regout  & !\Add3~7 )))
+// \Add3~12COUT1_52  = CARRY(((\countT2[2]~reg0_regout  & !\Add3~7COUT1_50 )))
 
 	.clk(gnd),
-	.dataa(\countT2[2]~reg0_regout ),
-	.datab(vcc),
+	.dataa(vcc),
+	.datab(\countT2[2]~reg0_regout ),
 	.datac(vcc),
 	.datad(vcc),
 	.aclr(gnd),
@@ -1760,74 +1377,38 @@ maxii_lcell \Add1~21 (
 	.sload(gnd),
 	.ena(vcc),
 	.cin(gnd),
-	.cin0(\Add1~5 ),
-	.cin1(\Add1~5COUT1_61 ),
+	.cin0(\Add3~7 ),
+	.cin1(\Add3~7COUT1_50 ),
 	.inverta(gnd),
 	.regcascin(gnd),
 	.modesel(13'b1001010010110),
-	.combout(\Add1~21_combout ),
+	.combout(\Add3~10_combout ),
 	.regout(),
 	.cout(),
-	.cout0(\Add1~23 ),
-	.cout1(\Add1~23COUT1_63 ),
-	.pathsel(11'b01010010001));
+	.cout0(\Add3~12 ),
+	.cout1(\Add3~12COUT1_52 ),
+	.pathsel(11'b01100010010));
 // synopsys translate_off
-// defparam \Add1~21 .cin0_used = "true";
-// defparam \Add1~21 .cin1_used = "true";
-// defparam \Add1~21 .lut_mask = "a50a";
-// defparam \Add1~21 .operation_mode = "arithmetic";
-// defparam \Add1~21 .output_mode = "comb_only";
-// defparam \Add1~21 .register_cascade_mode = "off";
-// defparam \Add1~21 .sum_lutc_input = "cin";
-// defparam \Add1~21 .synch_mode = "off";
+// defparam \Add3~10 .cin0_used = "true";
+// defparam \Add3~10 .cin1_used = "true";
+// defparam \Add3~10 .lut_mask = "c30c";
+// defparam \Add3~10 .operation_mode = "arithmetic";
+// defparam \Add3~10 .output_mode = "comb_only";
+// defparam \Add3~10 .register_cascade_mode = "off";
+// defparam \Add3~10 .sum_lutc_input = "cin";
+// defparam \Add3~10 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X3_Y9_N9
-maxii_lcell \Add1~26 (
-// Equation(s):
-// \Add1~26_combout  = (\Add1~2_combout ) # ((\Equal0~0_combout  & ((\Add1~21_combout ))) # (!\Equal0~0_combout  & (\countT2[2]~reg0_regout )))
-
-	.clk(gnd),
-	.dataa(\countT2[2]~reg0_regout ),
-	.datab(\Add1~21_combout ),
-	.datac(\Add1~2_combout ),
-	.datad(\Equal0~0_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add1~26_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add1~26 .lut_mask = "fcfa";
-// defparam \Add1~26 .operation_mode = "normal";
-// defparam \Add1~26 .output_mode = "comb_only";
-// defparam \Add1~26 .register_cascade_mode = "off";
-// defparam \Add1~26 .sum_lutc_input = "datac";
-// defparam \Add1~26 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X3_Y9_N4
+// Location: LC_X4_Y8_N6
 maxii_lcell \countT2[2]~reg0 (
 // Equation(s):
-// \countT2[2]~reg0_regout  = DFFEAS(((\Add1~26_combout  & ((!\Equal2~4_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
+// \countT2[2]~reg0_regout  = DFFEAS((\state.01~regout  & ((\countT2[2]~reg0_regout ) # ((\Add3~10_combout  & \Selector0~0_combout )))) # (!\state.01~regout  & (\Add3~10_combout  & (\Selector0~0_combout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
 
 	.clk(\clk~combout ),
-	.dataa(vcc),
-	.datab(\Add1~26_combout ),
-	.datac(vcc),
-	.datad(\Equal2~4_combout ),
+	.dataa(\state.01~regout ),
+	.datab(\Add3~10_combout ),
+	.datac(\Selector0~0_combout ),
+	.datad(\countT2[2]~reg0_regout ),
 	.aclr(gnd),
 	.aload(gnd),
 	.sclr(gnd),
@@ -1844,9 +1425,9 @@ maxii_lcell \countT2[2]~reg0 (
 	.cout(),
 	.cout0(),
 	.cout1(),
-	.pathsel(11'b00000001010));
+	.pathsel(11'b00000001111));
 // synopsys translate_off
-// defparam \countT2[2]~reg0 .lut_mask = "00cc";
+// defparam \countT2[2]~reg0 .lut_mask = "eac0";
 // defparam \countT2[2]~reg0 .operation_mode = "normal";
 // defparam \countT2[2]~reg0 .output_mode = "reg_only";
 // defparam \countT2[2]~reg0 .register_cascade_mode = "off";
@@ -1854,12 +1435,12 @@ maxii_lcell \countT2[2]~reg0 (
 // defparam \countT2[2]~reg0 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X5_Y9_N3
-maxii_lcell \Add1~15 (
+// Location: LC_X5_Y7_N3
+maxii_lcell \Add3~15 (
 // Equation(s):
-// \Add1~15_combout  = (\countT2[3]~reg0_regout  $ ((\Add1~23 )))
-// \Add1~17  = CARRY(((!\Add1~23 ) # (!\countT2[3]~reg0_regout )))
-// \Add1~17COUT1_65  = CARRY(((!\Add1~23COUT1_63 ) # (!\countT2[3]~reg0_regout )))
+// \Add3~15_combout  = (\countT2[3]~reg0_regout  $ ((\Add3~12 )))
+// \Add3~17  = CARRY(((!\Add3~12 ) # (!\countT2[3]~reg0_regout )))
+// \Add3~17COUT1_54  = CARRY(((!\Add3~12COUT1_52 ) # (!\countT2[3]~reg0_regout )))
 
 	.clk(gnd),
 	.dataa(vcc),
@@ -1872,74 +1453,38 @@ maxii_lcell \Add1~15 (
 	.sload(gnd),
 	.ena(vcc),
 	.cin(gnd),
-	.cin0(\Add1~23 ),
-	.cin1(\Add1~23COUT1_63 ),
+	.cin0(\Add3~12 ),
+	.cin1(\Add3~12COUT1_52 ),
 	.inverta(gnd),
 	.regcascin(gnd),
 	.modesel(13'b1001010010110),
-	.combout(\Add1~15_combout ),
+	.combout(\Add3~15_combout ),
 	.regout(),
 	.cout(),
-	.cout0(\Add1~17 ),
-	.cout1(\Add1~17COUT1_65 ),
+	.cout0(\Add3~17 ),
+	.cout1(\Add3~17COUT1_54 ),
 	.pathsel(11'b01100010010));
 // synopsys translate_off
-// defparam \Add1~15 .cin0_used = "true";
-// defparam \Add1~15 .cin1_used = "true";
-// defparam \Add1~15 .lut_mask = "3c3f";
-// defparam \Add1~15 .operation_mode = "arithmetic";
-// defparam \Add1~15 .output_mode = "comb_only";
-// defparam \Add1~15 .register_cascade_mode = "off";
-// defparam \Add1~15 .sum_lutc_input = "cin";
-// defparam \Add1~15 .synch_mode = "off";
+// defparam \Add3~15 .cin0_used = "true";
+// defparam \Add3~15 .cin1_used = "true";
+// defparam \Add3~15 .lut_mask = "3c3f";
+// defparam \Add3~15 .operation_mode = "arithmetic";
+// defparam \Add3~15 .output_mode = "comb_only";
+// defparam \Add3~15 .register_cascade_mode = "off";
+// defparam \Add3~15 .sum_lutc_input = "cin";
+// defparam \Add3~15 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X3_Y9_N7
-maxii_lcell \Add1~20 (
-// Equation(s):
-// \Add1~20_combout  = (\Add1~2_combout ) # ((\Equal0~0_combout  & ((\Add1~15_combout ))) # (!\Equal0~0_combout  & (\countT2[3]~reg0_regout )))
-
-	.clk(gnd),
-	.dataa(\Equal0~0_combout ),
-	.datab(\countT2[3]~reg0_regout ),
-	.datac(\Add1~15_combout ),
-	.datad(\Add1~2_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add1~20_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add1~20 .lut_mask = "ffe4";
-// defparam \Add1~20 .operation_mode = "normal";
-// defparam \Add1~20 .output_mode = "comb_only";
-// defparam \Add1~20 .register_cascade_mode = "off";
-// defparam \Add1~20 .sum_lutc_input = "datac";
-// defparam \Add1~20 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X1_Y7_N6
+// Location: LC_X4_Y8_N4
 maxii_lcell \countT2[3]~reg0 (
 // Equation(s):
-// \countT2[3]~reg0_regout  = DFFEAS((((\Add1~20_combout  & !\Equal2~4_combout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
+// \countT2[3]~reg0_regout  = DFFEAS((\state.01~regout  & ((\countT2[3]~reg0_regout ) # ((\Selector0~0_combout  & \Add3~15_combout )))) # (!\state.01~regout  & (\Selector0~0_combout  & ((\Add3~15_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
 
 	.clk(\clk~combout ),
-	.dataa(vcc),
-	.datab(vcc),
-	.datac(\Add1~20_combout ),
-	.datad(\Equal2~4_combout ),
+	.dataa(\state.01~regout ),
+	.datab(\Selector0~0_combout ),
+	.datac(\countT2[3]~reg0_regout ),
+	.datad(\Add3~15_combout ),
 	.aclr(gnd),
 	.aload(gnd),
 	.sclr(gnd),
@@ -1956,9 +1501,9 @@ maxii_lcell \countT2[3]~reg0 (
 	.cout(),
 	.cout0(),
 	.cout1(),
-	.pathsel(11'b00000001100));
+	.pathsel(11'b00000001111));
 // synopsys translate_off
-// defparam \countT2[3]~reg0 .lut_mask = "00f0";
+// defparam \countT2[3]~reg0 .lut_mask = "eca0";
 // defparam \countT2[3]~reg0 .operation_mode = "normal";
 // defparam \countT2[3]~reg0 .output_mode = "reg_only";
 // defparam \countT2[3]~reg0 .register_cascade_mode = "off";
@@ -1966,11 +1511,11 @@ maxii_lcell \countT2[3]~reg0 (
 // defparam \countT2[3]~reg0 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X5_Y9_N4
-maxii_lcell \Add1~33 (
+// Location: LC_X5_Y7_N4
+maxii_lcell \Add3~20 (
 // Equation(s):
-// \Add1~33_combout  = \countT2[4]~reg0_regout  $ ((((!\Add1~17 ))))
-// \Add1~35  = CARRY((\countT2[4]~reg0_regout  & ((!\Add1~17COUT1_65 ))))
+// \Add3~20_combout  = \countT2[4]~reg0_regout  $ ((((!\Add3~17 ))))
+// \Add3~22  = CARRY((\countT2[4]~reg0_regout  & ((!\Add3~17COUT1_54 ))))
 
 	.clk(gnd),
 	.dataa(\countT2[4]~reg0_regout ),
@@ -1983,74 +1528,38 @@ maxii_lcell \Add1~33 (
 	.sload(gnd),
 	.ena(vcc),
 	.cin(gnd),
-	.cin0(\Add1~17 ),
-	.cin1(\Add1~17COUT1_65 ),
+	.cin0(\Add3~17 ),
+	.cin1(\Add3~17COUT1_54 ),
 	.inverta(gnd),
 	.regcascin(gnd),
 	.modesel(13'b1001010010110),
-	.combout(\Add1~33_combout ),
+	.combout(\Add3~20_combout ),
 	.regout(),
-	.cout(\Add1~35 ),
+	.cout(\Add3~22 ),
 	.cout0(),
 	.cout1(),
 	.pathsel(11'b01010010001));
 // synopsys translate_off
-// defparam \Add1~33 .cin0_used = "true";
-// defparam \Add1~33 .cin1_used = "true";
-// defparam \Add1~33 .lut_mask = "a50a";
-// defparam \Add1~33 .operation_mode = "arithmetic";
-// defparam \Add1~33 .output_mode = "comb_only";
-// defparam \Add1~33 .register_cascade_mode = "off";
-// defparam \Add1~33 .sum_lutc_input = "cin";
-// defparam \Add1~33 .synch_mode = "off";
+// defparam \Add3~20 .cin0_used = "true";
+// defparam \Add3~20 .cin1_used = "true";
+// defparam \Add3~20 .lut_mask = "a50a";
+// defparam \Add3~20 .operation_mode = "arithmetic";
+// defparam \Add3~20 .output_mode = "comb_only";
+// defparam \Add3~20 .register_cascade_mode = "off";
+// defparam \Add3~20 .sum_lutc_input = "cin";
+// defparam \Add3~20 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X3_Y9_N8
-maxii_lcell \Add1~38 (
-// Equation(s):
-// \Add1~38_combout  = (\Add1~2_combout ) # ((\Equal0~0_combout  & ((\Add1~33_combout ))) # (!\Equal0~0_combout  & (\countT2[4]~reg0_regout )))
-
-	.clk(gnd),
-	.dataa(\Equal0~0_combout ),
-	.datab(\countT2[4]~reg0_regout ),
-	.datac(\Add1~2_combout ),
-	.datad(\Add1~33_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add1~38_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add1~38 .lut_mask = "fef4";
-// defparam \Add1~38 .operation_mode = "normal";
-// defparam \Add1~38 .output_mode = "comb_only";
-// defparam \Add1~38 .register_cascade_mode = "off";
-// defparam \Add1~38 .sum_lutc_input = "datac";
-// defparam \Add1~38 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X1_Y7_N2
+// Location: LC_X9_Y8_N9
 maxii_lcell \countT2[4]~reg0 (
 // Equation(s):
-// \countT2[4]~reg0_regout  = DFFEAS(((\Add1~38_combout  & ((!\Equal2~4_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
+// \countT2[4]~reg0_regout  = DFFEAS((\countT2[4]~reg0_regout  & ((\state.01~regout ) # ((\Add3~20_combout  & \Selector0~0_combout )))) # (!\countT2[4]~reg0_regout  & (((\Add3~20_combout  & \Selector0~0_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
 
 	.clk(\clk~combout ),
-	.dataa(vcc),
-	.datab(\Add1~38_combout ),
-	.datac(vcc),
-	.datad(\Equal2~4_combout ),
+	.dataa(\countT2[4]~reg0_regout ),
+	.datab(\state.01~regout ),
+	.datac(\Add3~20_combout ),
+	.datad(\Selector0~0_combout ),
 	.aclr(gnd),
 	.aload(gnd),
 	.sclr(gnd),
@@ -2067,9 +1576,9 @@ maxii_lcell \countT2[4]~reg0 (
 	.cout(),
 	.cout0(),
 	.cout1(),
-	.pathsel(11'b00000001010));
+	.pathsel(11'b00000001111));
 // synopsys translate_off
-// defparam \countT2[4]~reg0 .lut_mask = "00cc";
+// defparam \countT2[4]~reg0 .lut_mask = "f888";
 // defparam \countT2[4]~reg0 .operation_mode = "normal";
 // defparam \countT2[4]~reg0 .output_mode = "reg_only";
 // defparam \countT2[4]~reg0 .register_cascade_mode = "off";
@@ -2077,12 +1586,12 @@ maxii_lcell \countT2[4]~reg0 (
 // defparam \countT2[4]~reg0 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X5_Y9_N5
-maxii_lcell \Add1~27 (
+// Location: LC_X5_Y7_N5
+maxii_lcell \Add3~25 (
 // Equation(s):
-// \Add1~27_combout  = (\countT2[5]~reg0_regout  $ ((\Add1~35 )))
-// \Add1~29  = CARRY(((!\Add1~35 ) # (!\countT2[5]~reg0_regout )))
-// \Add1~29COUT1_67  = CARRY(((!\Add1~35 ) # (!\countT2[5]~reg0_regout )))
+// \Add3~25_combout  = (\countT2[5]~reg0_regout  $ ((\Add3~22 )))
+// \Add3~27  = CARRY(((!\Add3~22 ) # (!\countT2[5]~reg0_regout )))
+// \Add3~27COUT1_56  = CARRY(((!\Add3~22 ) # (!\countT2[5]~reg0_regout )))
 
 	.clk(gnd),
 	.dataa(vcc),
@@ -2094,74 +1603,38 @@ maxii_lcell \Add1~27 (
 	.sclr(gnd),
 	.sload(gnd),
 	.ena(vcc),
-	.cin(\Add1~35 ),
+	.cin(\Add3~22 ),
 	.cin0(gnd),
 	.cin1(vcc),
 	.inverta(gnd),
 	.regcascin(gnd),
 	.modesel(13'b1001010010110),
-	.combout(\Add1~27_combout ),
+	.combout(\Add3~25_combout ),
 	.regout(),
 	.cout(),
-	.cout0(\Add1~29 ),
-	.cout1(\Add1~29COUT1_67 ),
+	.cout0(\Add3~27 ),
+	.cout1(\Add3~27COUT1_56 ),
 	.pathsel(11'b01100010010));
 // synopsys translate_off
-// defparam \Add1~27 .cin_used = "true";
-// defparam \Add1~27 .lut_mask = "3c3f";
-// defparam \Add1~27 .operation_mode = "arithmetic";
-// defparam \Add1~27 .output_mode = "comb_only";
-// defparam \Add1~27 .register_cascade_mode = "off";
-// defparam \Add1~27 .sum_lutc_input = "cin";
-// defparam \Add1~27 .synch_mode = "off";
+// defparam \Add3~25 .cin_used = "true";
+// defparam \Add3~25 .lut_mask = "3c3f";
+// defparam \Add3~25 .operation_mode = "arithmetic";
+// defparam \Add3~25 .output_mode = "comb_only";
+// defparam \Add3~25 .register_cascade_mode = "off";
+// defparam \Add3~25 .sum_lutc_input = "cin";
+// defparam \Add3~25 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X3_Y9_N2
-maxii_lcell \Add1~32 (
-// Equation(s):
-// \Add1~32_combout  = (\Add1~2_combout ) # ((\Equal0~0_combout  & ((\Add1~27_combout ))) # (!\Equal0~0_combout  & (\countT2[5]~reg0_regout )))
-
-	.clk(gnd),
-	.dataa(\Equal0~0_combout ),
-	.datab(\countT2[5]~reg0_regout ),
-	.datac(\Add1~2_combout ),
-	.datad(\Add1~27_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add1~32_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add1~32 .lut_mask = "fef4";
-// defparam \Add1~32 .operation_mode = "normal";
-// defparam \Add1~32 .output_mode = "comb_only";
-// defparam \Add1~32 .register_cascade_mode = "off";
-// defparam \Add1~32 .sum_lutc_input = "datac";
-// defparam \Add1~32 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y9_N2
+// Location: LC_X9_Y8_N8
 maxii_lcell \countT2[5]~reg0 (
 // Equation(s):
-// \countT2[5]~reg0_regout  = DFFEAS((((\Add1~32_combout  & !\Equal2~4_combout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
+// \countT2[5]~reg0_regout  = DFFEAS((\countT2[5]~reg0_regout  & ((\state.01~regout ) # ((\Add3~25_combout  & \Selector0~0_combout )))) # (!\countT2[5]~reg0_regout  & (((\Add3~25_combout  & \Selector0~0_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
 
 	.clk(\clk~combout ),
-	.dataa(vcc),
-	.datab(vcc),
-	.datac(\Add1~32_combout ),
-	.datad(\Equal2~4_combout ),
+	.dataa(\countT2[5]~reg0_regout ),
+	.datab(\state.01~regout ),
+	.datac(\Add3~25_combout ),
+	.datad(\Selector0~0_combout ),
 	.aclr(gnd),
 	.aload(gnd),
 	.sclr(gnd),
@@ -2178,9 +1651,9 @@ maxii_lcell \countT2[5]~reg0 (
 	.cout(),
 	.cout0(),
 	.cout1(),
-	.pathsel(11'b00000001100));
+	.pathsel(11'b00000001111));
 // synopsys translate_off
-// defparam \countT2[5]~reg0 .lut_mask = "00f0";
+// defparam \countT2[5]~reg0 .lut_mask = "f888";
 // defparam \countT2[5]~reg0 .operation_mode = "normal";
 // defparam \countT2[5]~reg0 .output_mode = "reg_only";
 // defparam \countT2[5]~reg0 .register_cascade_mode = "off";
@@ -2188,16 +1661,16 @@ maxii_lcell \countT2[5]~reg0 (
 // defparam \countT2[5]~reg0 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X5_Y9_N6
-maxii_lcell \Add1~45 (
+// Location: LC_X5_Y7_N6
+maxii_lcell \Add3~30 (
 // Equation(s):
-// \Add1~45_combout  = \countT2[6]~reg0_regout  $ ((((!(!\Add1~35  & \Add1~29 ) # (\Add1~35  & \Add1~29COUT1_67 )))))
-// \Add1~47  = CARRY((\countT2[6]~reg0_regout  & ((!\Add1~29 ))))
-// \Add1~47COUT1_69  = CARRY((\countT2[6]~reg0_regout  & ((!\Add1~29COUT1_67 ))))
+// \Add3~30_combout  = (\countT2[6]~reg0_regout  $ ((!(!\Add3~22  & \Add3~27 ) # (\Add3~22  & \Add3~27COUT1_56 ))))
+// \Add3~32  = CARRY(((\countT2[6]~reg0_regout  & !\Add3~27 )))
+// \Add3~32COUT1_58  = CARRY(((\countT2[6]~reg0_regout  & !\Add3~27COUT1_56 )))
 
 	.clk(gnd),
-	.dataa(\countT2[6]~reg0_regout ),
-	.datab(vcc),
+	.dataa(vcc),
+	.datab(\countT2[6]~reg0_regout ),
 	.datac(vcc),
 	.datad(vcc),
 	.aclr(gnd),
@@ -2205,76 +1678,40 @@ maxii_lcell \Add1~45 (
 	.sclr(gnd),
 	.sload(gnd),
 	.ena(vcc),
-	.cin(\Add1~35 ),
-	.cin0(\Add1~29 ),
-	.cin1(\Add1~29COUT1_67 ),
+	.cin(\Add3~22 ),
+	.cin0(\Add3~27 ),
+	.cin1(\Add3~27COUT1_56 ),
 	.inverta(gnd),
 	.regcascin(gnd),
 	.modesel(13'b1001010010110),
-	.combout(\Add1~45_combout ),
+	.combout(\Add3~30_combout ),
 	.regout(),
 	.cout(),
-	.cout0(\Add1~47 ),
-	.cout1(\Add1~47COUT1_69 ),
-	.pathsel(11'b01010010001));
+	.cout0(\Add3~32 ),
+	.cout1(\Add3~32COUT1_58 ),
+	.pathsel(11'b01100010010));
 // synopsys translate_off
-// defparam \Add1~45 .cin0_used = "true";
-// defparam \Add1~45 .cin1_used = "true";
-// defparam \Add1~45 .cin_used = "true";
-// defparam \Add1~45 .lut_mask = "a50a";
-// defparam \Add1~45 .operation_mode = "arithmetic";
-// defparam \Add1~45 .output_mode = "comb_only";
-// defparam \Add1~45 .register_cascade_mode = "off";
-// defparam \Add1~45 .sum_lutc_input = "cin";
-// defparam \Add1~45 .synch_mode = "off";
+// defparam \Add3~30 .cin0_used = "true";
+// defparam \Add3~30 .cin1_used = "true";
+// defparam \Add3~30 .cin_used = "true";
+// defparam \Add3~30 .lut_mask = "c30c";
+// defparam \Add3~30 .operation_mode = "arithmetic";
+// defparam \Add3~30 .output_mode = "comb_only";
+// defparam \Add3~30 .register_cascade_mode = "off";
+// defparam \Add3~30 .sum_lutc_input = "cin";
+// defparam \Add3~30 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X4_Y9_N0
-maxii_lcell \Add1~50 (
-// Equation(s):
-// \Add1~50_combout  = (\Add1~2_combout ) # ((\Equal0~0_combout  & (\Add1~45_combout )) # (!\Equal0~0_combout  & ((\countT2[6]~reg0_regout ))))
-
-	.clk(gnd),
-	.dataa(\Add1~45_combout ),
-	.datab(\Equal0~0_combout ),
-	.datac(\Add1~2_combout ),
-	.datad(\countT2[6]~reg0_regout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add1~50_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add1~50 .lut_mask = "fbf8";
-// defparam \Add1~50 .operation_mode = "normal";
-// defparam \Add1~50 .output_mode = "comb_only";
-// defparam \Add1~50 .register_cascade_mode = "off";
-// defparam \Add1~50 .sum_lutc_input = "datac";
-// defparam \Add1~50 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y9_N9
+// Location: LC_X5_Y7_N9
 maxii_lcell \countT2[6]~reg0 (
 // Equation(s):
-// \countT2[6]~reg0_regout  = DFFEAS((((\Add1~50_combout  & !\Equal2~4_combout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
+// \countT2[6]~reg0_regout  = DFFEAS((\state.01~regout  & ((\countT2[6]~reg0_regout ) # ((\Add3~30_combout  & \Selector0~0_combout )))) # (!\state.01~regout  & (((\Add3~30_combout  & \Selector0~0_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
 
 	.clk(\clk~combout ),
-	.dataa(vcc),
-	.datab(vcc),
-	.datac(\Add1~50_combout ),
-	.datad(\Equal2~4_combout ),
+	.dataa(\state.01~regout ),
+	.datab(\countT2[6]~reg0_regout ),
+	.datac(\Add3~30_combout ),
+	.datad(\Selector0~0_combout ),
 	.aclr(gnd),
 	.aload(gnd),
 	.sclr(gnd),
@@ -2291,9 +1728,9 @@ maxii_lcell \countT2[6]~reg0 (
 	.cout(),
 	.cout0(),
 	.cout1(),
-	.pathsel(11'b00000001100));
+	.pathsel(11'b00000001111));
 // synopsys translate_off
-// defparam \countT2[6]~reg0 .lut_mask = "00f0";
+// defparam \countT2[6]~reg0 .lut_mask = "f888";
 // defparam \countT2[6]~reg0 .operation_mode = "normal";
 // defparam \countT2[6]~reg0 .output_mode = "reg_only";
 // defparam \countT2[6]~reg0 .register_cascade_mode = "off";
@@ -2301,10 +1738,10 @@ maxii_lcell \countT2[6]~reg0 (
 // defparam \countT2[6]~reg0 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X5_Y9_N7
-maxii_lcell \Add1~39 (
+// Location: LC_X5_Y7_N7
+maxii_lcell \Add3~35 (
 // Equation(s):
-// \Add1~39_combout  = (((!\Add1~35  & \Add1~47 ) # (\Add1~35  & \Add1~47COUT1_69 ) $ (\countT2[7]~reg0_regout )))
+// \Add3~35_combout  = (((!\Add3~22  & \Add3~32 ) # (\Add3~22  & \Add3~32COUT1_58 ) $ (\countT2[7]~reg0_regout )))
 
 	.clk(gnd),
 	.dataa(vcc),
@@ -2316,76 +1753,40 @@ maxii_lcell \Add1~39 (
 	.sclr(gnd),
 	.sload(gnd),
 	.ena(vcc),
-	.cin(\Add1~35 ),
-	.cin0(\Add1~47 ),
-	.cin1(\Add1~47COUT1_69 ),
+	.cin(\Add3~22 ),
+	.cin0(\Add3~32 ),
+	.cin1(\Add3~32COUT1_58 ),
 	.inverta(gnd),
 	.regcascin(gnd),
 	.modesel(13'b1001010010101),
-	.combout(\Add1~39_combout ),
+	.combout(\Add3~35_combout ),
 	.regout(),
 	.cout(),
 	.cout0(),
 	.cout1(),
 	.pathsel(11'b00000011000));
 // synopsys translate_off
-// defparam \Add1~39 .cin0_used = "true";
-// defparam \Add1~39 .cin1_used = "true";
-// defparam \Add1~39 .cin_used = "true";
-// defparam \Add1~39 .lut_mask = "0ff0";
-// defparam \Add1~39 .operation_mode = "normal";
-// defparam \Add1~39 .output_mode = "comb_only";
-// defparam \Add1~39 .register_cascade_mode = "off";
-// defparam \Add1~39 .sum_lutc_input = "cin";
-// defparam \Add1~39 .synch_mode = "off";
+// defparam \Add3~35 .cin0_used = "true";
+// defparam \Add3~35 .cin1_used = "true";
+// defparam \Add3~35 .cin_used = "true";
+// defparam \Add3~35 .lut_mask = "0ff0";
+// defparam \Add3~35 .operation_mode = "normal";
+// defparam \Add3~35 .output_mode = "comb_only";
+// defparam \Add3~35 .register_cascade_mode = "off";
+// defparam \Add3~35 .sum_lutc_input = "cin";
+// defparam \Add3~35 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X4_Y9_N6
-maxii_lcell \Add1~44 (
-// Equation(s):
-// \Add1~44_combout  = (\Add1~2_combout ) # ((\Equal0~0_combout  & ((\Add1~39_combout ))) # (!\Equal0~0_combout  & (\countT2[7]~reg0_regout )))
-
-	.clk(gnd),
-	.dataa(\countT2[7]~reg0_regout ),
-	.datab(\Equal0~0_combout ),
-	.datac(\Add1~2_combout ),
-	.datad(\Add1~39_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add1~44_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add1~44 .lut_mask = "fef2";
-// defparam \Add1~44 .operation_mode = "normal";
-// defparam \Add1~44 .output_mode = "comb_only";
-// defparam \Add1~44 .register_cascade_mode = "off";
-// defparam \Add1~44 .sum_lutc_input = "datac";
-// defparam \Add1~44 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y9_N3
+// Location: LC_X5_Y7_N8
 maxii_lcell \countT2[7]~reg0 (
 // Equation(s):
-// \countT2[7]~reg0_regout  = DFFEAS((((\Add1~44_combout  & !\Equal2~4_combout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
+// \countT2[7]~reg0_regout  = DFFEAS((\countT2[7]~reg0_regout  & ((\state.01~regout ) # ((\Add3~35_combout  & \Selector0~0_combout )))) # (!\countT2[7]~reg0_regout  & (\Add3~35_combout  & ((\Selector0~0_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
 
 	.clk(\clk~combout ),
-	.dataa(vcc),
-	.datab(vcc),
-	.datac(\Add1~44_combout ),
-	.datad(\Equal2~4_combout ),
+	.dataa(\countT2[7]~reg0_regout ),
+	.datab(\Add3~35_combout ),
+	.datac(\state.01~regout ),
+	.datad(\Selector0~0_combout ),
 	.aclr(gnd),
 	.aload(gnd),
 	.sclr(gnd),
@@ -2402,9 +1803,9 @@ maxii_lcell \countT2[7]~reg0 (
 	.cout(),
 	.cout0(),
 	.cout1(),
-	.pathsel(11'b00000001100));
+	.pathsel(11'b00000001111));
 // synopsys translate_off
-// defparam \countT2[7]~reg0 .lut_mask = "00f0";
+// defparam \countT2[7]~reg0 .lut_mask = "eca0";
 // defparam \countT2[7]~reg0 .operation_mode = "normal";
 // defparam \countT2[7]~reg0 .output_mode = "reg_only";
 // defparam \countT2[7]~reg0 .register_cascade_mode = "off";
@@ -2412,16 +1813,326 @@ maxii_lcell \countT2[7]~reg0 (
 // defparam \countT2[7]~reg0 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X6_Y9_N7
-maxii_lcell \Add1~1 (
+// Location: LC_X9_Y8_N0
+maxii_lcell \LessThan1~37 (
 // Equation(s):
-// \Add1~1_combout  = (\countT2[0]~reg0_regout  & (\countT2[1]~reg0_regout  & (\countT2[5]~reg0_regout  & \countT2[2]~reg0_regout )))
+// \LessThan1~37_cout0  = CARRY((\Add2~40_combout  & (!\countT2[0]~reg0_regout )))
+// \LessThan1~37COUT1_48  = CARRY((\Add2~40_combout  & (!\countT2[0]~reg0_regout )))
 
 	.clk(gnd),
-	.dataa(\countT2[0]~reg0_regout ),
+	.dataa(\Add2~40_combout ),
+	.datab(\countT2[0]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1000001010110),
+	.combout(\LessThan1~35 ),
+	.regout(),
+	.cout(),
+	.cout0(\LessThan1~37_cout0 ),
+	.cout1(\LessThan1~37COUT1_48 ),
+	.pathsel(11'b00110000000));
+// synopsys translate_off
+// defparam \LessThan1~37 .lut_mask = "ff22";
+// defparam \LessThan1~37 .operation_mode = "arithmetic";
+// defparam \LessThan1~37 .output_mode = "none";
+// defparam \LessThan1~37 .register_cascade_mode = "off";
+// defparam \LessThan1~37 .sum_lutc_input = "datac";
+// defparam \LessThan1~37 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X9_Y8_N1
+maxii_lcell \LessThan1~32 (
+// Equation(s):
+// \LessThan1~32_cout0  = CARRY((\Add2~35_combout  & (\countT2[1]~reg0_regout  & !\LessThan1~37_cout0 )) # (!\Add2~35_combout  & ((\countT2[1]~reg0_regout ) # (!\LessThan1~37_cout0 ))))
+// \LessThan1~32COUT1_50  = CARRY((\Add2~35_combout  & (\countT2[1]~reg0_regout  & !\LessThan1~37COUT1_48 )) # (!\Add2~35_combout  & ((\countT2[1]~reg0_regout ) # (!\LessThan1~37COUT1_48 ))))
+
+	.clk(gnd),
+	.dataa(\Add2~35_combout ),
 	.datab(\countT2[1]~reg0_regout ),
-	.datac(\countT2[5]~reg0_regout ),
-	.datad(\countT2[2]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\LessThan1~37_cout0 ),
+	.cin1(\LessThan1~37COUT1_48 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1000010010110),
+	.combout(\LessThan1~30 ),
+	.regout(),
+	.cout(),
+	.cout0(\LessThan1~32_cout0 ),
+	.cout1(\LessThan1~32COUT1_50 ),
+	.pathsel(11'b01110000000));
+// synopsys translate_off
+// defparam \LessThan1~32 .cin0_used = "true";
+// defparam \LessThan1~32 .cin1_used = "true";
+// defparam \LessThan1~32 .lut_mask = "ff4d";
+// defparam \LessThan1~32 .operation_mode = "arithmetic";
+// defparam \LessThan1~32 .output_mode = "none";
+// defparam \LessThan1~32 .register_cascade_mode = "off";
+// defparam \LessThan1~32 .sum_lutc_input = "cin";
+// defparam \LessThan1~32 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X9_Y8_N2
+maxii_lcell \LessThan1~27 (
+// Equation(s):
+// \LessThan1~27_cout0  = CARRY((\Add2~30_combout  & ((!\LessThan1~32_cout0 ) # (!\countT2[2]~reg0_regout ))) # (!\Add2~30_combout  & (!\countT2[2]~reg0_regout  & !\LessThan1~32_cout0 )))
+// \LessThan1~27COUT1_52  = CARRY((\Add2~30_combout  & ((!\LessThan1~32COUT1_50 ) # (!\countT2[2]~reg0_regout ))) # (!\Add2~30_combout  & (!\countT2[2]~reg0_regout  & !\LessThan1~32COUT1_50 )))
+
+	.clk(gnd),
+	.dataa(\Add2~30_combout ),
+	.datab(\countT2[2]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\LessThan1~32_cout0 ),
+	.cin1(\LessThan1~32COUT1_50 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1000010010110),
+	.combout(\LessThan1~25 ),
+	.regout(),
+	.cout(),
+	.cout0(\LessThan1~27_cout0 ),
+	.cout1(\LessThan1~27COUT1_52 ),
+	.pathsel(11'b01110000000));
+// synopsys translate_off
+// defparam \LessThan1~27 .cin0_used = "true";
+// defparam \LessThan1~27 .cin1_used = "true";
+// defparam \LessThan1~27 .lut_mask = "ff2b";
+// defparam \LessThan1~27 .operation_mode = "arithmetic";
+// defparam \LessThan1~27 .output_mode = "none";
+// defparam \LessThan1~27 .register_cascade_mode = "off";
+// defparam \LessThan1~27 .sum_lutc_input = "cin";
+// defparam \LessThan1~27 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X9_Y8_N3
+maxii_lcell \LessThan1~22 (
+// Equation(s):
+// \LessThan1~22_cout0  = CARRY((\Add2~25_combout  & (\countT2[3]~reg0_regout  & !\LessThan1~27_cout0 )) # (!\Add2~25_combout  & ((\countT2[3]~reg0_regout ) # (!\LessThan1~27_cout0 ))))
+// \LessThan1~22COUT1_54  = CARRY((\Add2~25_combout  & (\countT2[3]~reg0_regout  & !\LessThan1~27COUT1_52 )) # (!\Add2~25_combout  & ((\countT2[3]~reg0_regout ) # (!\LessThan1~27COUT1_52 ))))
+
+	.clk(gnd),
+	.dataa(\Add2~25_combout ),
+	.datab(\countT2[3]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\LessThan1~27_cout0 ),
+	.cin1(\LessThan1~27COUT1_52 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1000010010110),
+	.combout(\LessThan1~20 ),
+	.regout(),
+	.cout(),
+	.cout0(\LessThan1~22_cout0 ),
+	.cout1(\LessThan1~22COUT1_54 ),
+	.pathsel(11'b01110000000));
+// synopsys translate_off
+// defparam \LessThan1~22 .cin0_used = "true";
+// defparam \LessThan1~22 .cin1_used = "true";
+// defparam \LessThan1~22 .lut_mask = "ff4d";
+// defparam \LessThan1~22 .operation_mode = "arithmetic";
+// defparam \LessThan1~22 .output_mode = "none";
+// defparam \LessThan1~22 .register_cascade_mode = "off";
+// defparam \LessThan1~22 .sum_lutc_input = "cin";
+// defparam \LessThan1~22 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X9_Y8_N4
+maxii_lcell \LessThan1~17 (
+// Equation(s):
+// \LessThan1~17_cout  = CARRY((\Add2~20_combout  & ((!\LessThan1~22COUT1_54 ) # (!\countT2[4]~reg0_regout ))) # (!\Add2~20_combout  & (!\countT2[4]~reg0_regout  & !\LessThan1~22COUT1_54 )))
+
+	.clk(gnd),
+	.dataa(\Add2~20_combout ),
+	.datab(\countT2[4]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\LessThan1~22_cout0 ),
+	.cin1(\LessThan1~22COUT1_54 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1000010010110),
+	.combout(\LessThan1~15 ),
+	.regout(),
+	.cout(\LessThan1~17_cout ),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b01110000000));
+// synopsys translate_off
+// defparam \LessThan1~17 .cin0_used = "true";
+// defparam \LessThan1~17 .cin1_used = "true";
+// defparam \LessThan1~17 .lut_mask = "ff2b";
+// defparam \LessThan1~17 .operation_mode = "arithmetic";
+// defparam \LessThan1~17 .output_mode = "none";
+// defparam \LessThan1~17 .register_cascade_mode = "off";
+// defparam \LessThan1~17 .sum_lutc_input = "cin";
+// defparam \LessThan1~17 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X9_Y8_N5
+maxii_lcell \LessThan1~12 (
+// Equation(s):
+// \LessThan1~12_cout0  = CARRY((\countT2[5]~reg0_regout  & ((!\LessThan1~17_cout ) # (!\Add2~15_combout ))) # (!\countT2[5]~reg0_regout  & (!\Add2~15_combout  & !\LessThan1~17_cout )))
+// \LessThan1~12COUT1_56  = CARRY((\countT2[5]~reg0_regout  & ((!\LessThan1~17_cout ) # (!\Add2~15_combout ))) # (!\countT2[5]~reg0_regout  & (!\Add2~15_combout  & !\LessThan1~17_cout )))
+
+	.clk(gnd),
+	.dataa(\countT2[5]~reg0_regout ),
+	.datab(\Add2~15_combout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(\LessThan1~17_cout ),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1000010010110),
+	.combout(\LessThan1~10 ),
+	.regout(),
+	.cout(),
+	.cout0(\LessThan1~12_cout0 ),
+	.cout1(\LessThan1~12COUT1_56 ),
+	.pathsel(11'b01110000000));
+// synopsys translate_off
+// defparam \LessThan1~12 .cin_used = "true";
+// defparam \LessThan1~12 .lut_mask = "ff2b";
+// defparam \LessThan1~12 .operation_mode = "arithmetic";
+// defparam \LessThan1~12 .output_mode = "none";
+// defparam \LessThan1~12 .register_cascade_mode = "off";
+// defparam \LessThan1~12 .sum_lutc_input = "cin";
+// defparam \LessThan1~12 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X9_Y8_N6
+maxii_lcell \LessThan1~7 (
+// Equation(s):
+// \LessThan1~7_cout0  = CARRY((\Add2~10_combout  & ((!\LessThan1~12_cout0 ) # (!\countT2[6]~reg0_regout ))) # (!\Add2~10_combout  & (!\countT2[6]~reg0_regout  & !\LessThan1~12_cout0 )))
+// \LessThan1~7COUT1_58  = CARRY((\Add2~10_combout  & ((!\LessThan1~12COUT1_56 ) # (!\countT2[6]~reg0_regout ))) # (!\Add2~10_combout  & (!\countT2[6]~reg0_regout  & !\LessThan1~12COUT1_56 )))
+
+	.clk(gnd),
+	.dataa(\Add2~10_combout ),
+	.datab(\countT2[6]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(\LessThan1~17_cout ),
+	.cin0(\LessThan1~12_cout0 ),
+	.cin1(\LessThan1~12COUT1_56 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1000010010110),
+	.combout(\LessThan1~5 ),
+	.regout(),
+	.cout(),
+	.cout0(\LessThan1~7_cout0 ),
+	.cout1(\LessThan1~7COUT1_58 ),
+	.pathsel(11'b01110000000));
+// synopsys translate_off
+// defparam \LessThan1~7 .cin0_used = "true";
+// defparam \LessThan1~7 .cin1_used = "true";
+// defparam \LessThan1~7 .cin_used = "true";
+// defparam \LessThan1~7 .lut_mask = "ff2b";
+// defparam \LessThan1~7 .operation_mode = "arithmetic";
+// defparam \LessThan1~7 .output_mode = "none";
+// defparam \LessThan1~7 .register_cascade_mode = "off";
+// defparam \LessThan1~7 .sum_lutc_input = "cin";
+// defparam \LessThan1~7 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X9_Y8_N7
+maxii_lcell \LessThan1~0 (
+// Equation(s):
+// \LessThan1~0_combout  = ((\countT2[7]~reg0_regout  & ((!\LessThan1~17_cout  & \LessThan1~7_cout0 ) # (\LessThan1~17_cout  & \LessThan1~7COUT1_58 ) & \Add2~5_combout )) # (!\countT2[7]~reg0_regout  & (((!\LessThan1~17_cout  & \LessThan1~7_cout0 ) # 
+// (\LessThan1~17_cout  & \LessThan1~7COUT1_58 )) # (\Add2~5_combout ))))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\countT2[7]~reg0_regout ),
+	.datac(vcc),
+	.datad(\Add2~5_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(\LessThan1~17_cout ),
+	.cin0(\LessThan1~7_cout0 ),
+	.cin1(\LessThan1~7COUT1_58 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010101),
+	.combout(\LessThan1~0_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000011010));
+// synopsys translate_off
+// defparam \LessThan1~0 .cin0_used = "true";
+// defparam \LessThan1~0 .cin1_used = "true";
+// defparam \LessThan1~0 .cin_used = "true";
+// defparam \LessThan1~0 .lut_mask = "f330";
+// defparam \LessThan1~0 .operation_mode = "normal";
+// defparam \LessThan1~0 .output_mode = "comb_only";
+// defparam \LessThan1~0 .register_cascade_mode = "off";
+// defparam \LessThan1~0 .sum_lutc_input = "cin";
+// defparam \LessThan1~0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X4_Y8_N7
+maxii_lcell \Selector17~2 (
+// Equation(s):
+// \Selector17~2_combout  = ((\state.10~regout  & (!\LessThan1~0_combout  & \Add2~0_combout )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\state.10~regout ),
+	.datac(\LessThan1~0_combout ),
+	.datad(\Add2~0_combout ),
 	.aclr(gnd),
 	.aload(gnd),
 	.sclr(gnd),
@@ -2433,31 +2144,152 @@ maxii_lcell \Add1~1 (
 	.inverta(gnd),
 	.regcascin(gnd),
 	.modesel(13'b1001001010101),
-	.combout(\Add1~1_combout ),
+	.combout(\Selector17~2_combout ),
 	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000001110));
+// synopsys translate_off
+// defparam \Selector17~2 .lut_mask = "0c00";
+// defparam \Selector17~2 .operation_mode = "normal";
+// defparam \Selector17~2 .output_mode = "comb_only";
+// defparam \Selector17~2 .register_cascade_mode = "off";
+// defparam \Selector17~2 .sum_lutc_input = "datac";
+// defparam \Selector17~2 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: PIN_140,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+maxii_io \PulseIn~I (
+	.datain(gnd),
+	.oe(gnd),
+	.modesel(8'b00000001),
+	.combout(\PulseIn~combout ),
+	.padio(PulseIn));
+// synopsys translate_off
+// defparam \PulseIn~I .operation_mode = "input";
+// synopsys translate_on
+
+// Location: LC_X4_Y8_N9
+maxii_lcell \state.00 (
+// Equation(s):
+// \state.00~regout  = DFFEAS(((\state.00~regout  & ((\Selector17~1 ) # (!\Selector17~2_combout ))) # (!\state.00~regout  & (!\Selector17~2_combout  & \Selector17~1 ))), GLOBAL(\clk~combout ), VCC, , , , , , )
+
+	.clk(\clk~combout ),
+	.dataa(vcc),
+	.datab(\state.00~regout ),
+	.datac(\Selector17~2_combout ),
+	.datad(\Selector17~1 ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1100001010101),
+	.combout(),
+	.regout(\state.00~regout ),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000001110));
+// synopsys translate_off
+// defparam \state.00 .lut_mask = "cf0c";
+// defparam \state.00 .operation_mode = "normal";
+// defparam \state.00 .output_mode = "reg_only";
+// defparam \state.00 .register_cascade_mode = "off";
+// defparam \state.00 .sum_lutc_input = "datac";
+// defparam \state.00 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X4_Y8_N2
+maxii_lcell prePulseIn(
+// Equation(s):
+// \Selector17~1  = \Selector17~0_combout  $ (((\PulseIn~combout  & (!\state.00~regout  & !prePulseIn))))
+
+	.clk(\clk~combout ),
+	.dataa(\PulseIn~combout ),
+	.datab(\state.00~regout ),
+	.datac(\PulseIn~combout ),
+	.datad(\Selector17~0_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b0001100011001),
+	.combout(\Selector17~1 ),
+	.regout(\prePulseIn~regout ),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000101011));
+// synopsys translate_off
+// defparam prePulseIn.lut_mask = "fd02";
+// defparam prePulseIn.operation_mode = "normal";
+// defparam prePulseIn.output_mode = "comb_only";
+// defparam prePulseIn.register_cascade_mode = "off";
+// defparam prePulseIn.sum_lutc_input = "qfbk";
+// defparam prePulseIn.synch_mode = "on";
+// synopsys translate_on
+
+// Location: LC_X4_Y8_N8
+maxii_lcell \state.10 (
+// Equation(s):
+// \state.10~regout  = DFFEAS((\Selector17~2_combout  & (\state.10~regout  & ((\Selector17~1 )))) # (!\Selector17~2_combout  & ((\Selector17~1  & ((\Selector17~0_combout ))) # (!\Selector17~1  & (\state.10~regout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
+
+	.clk(\clk~combout ),
+	.dataa(\state.10~regout ),
+	.datab(\Selector17~0_combout ),
+	.datac(\Selector17~2_combout ),
+	.datad(\Selector17~1 ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1100001010101),
+	.combout(),
+	.regout(\state.10~regout ),
 	.cout(),
 	.cout0(),
 	.cout1(),
 	.pathsel(11'b00000001111));
 // synopsys translate_off
-// defparam \Add1~1 .lut_mask = "8000";
-// defparam \Add1~1 .operation_mode = "normal";
-// defparam \Add1~1 .output_mode = "comb_only";
-// defparam \Add1~1 .register_cascade_mode = "off";
-// defparam \Add1~1 .sum_lutc_input = "datac";
-// defparam \Add1~1 .synch_mode = "off";
+// defparam \state.10 .lut_mask = "ac0a";
+// defparam \state.10 .operation_mode = "normal";
+// defparam \state.10 .output_mode = "reg_only";
+// defparam \state.10 .register_cascade_mode = "off";
+// defparam \state.10 .sum_lutc_input = "datac";
+// defparam \state.10 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X3_Y9_N5
+// Location: LC_X3_Y6_N0
 maxii_lcell \Add1~0 (
 // Equation(s):
-// \Add1~0_combout  = (\PulseIn~combout  & (\countT2[4]~reg0_regout  & (\countT2[3]~reg0_regout  & !\prePulseIn~regout )))
+// \Add1~0_combout  = ((!\countT1[0]~reg0_regout ))
+// \Add1~2  = CARRY(((\countT1[0]~reg0_regout )))
+// \Add1~2COUT1_49  = CARRY(((\countT1[0]~reg0_regout )))
 
 	.clk(gnd),
-	.dataa(\PulseIn~combout ),
-	.datab(\countT2[4]~reg0_regout ),
-	.datac(\countT2[3]~reg0_regout ),
-	.datad(\prePulseIn~regout ),
+	.dataa(vcc),
+	.datab(\countT1[0]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
 	.aclr(gnd),
 	.aload(gnd),
 	.sclr(gnd),
@@ -2468,32 +2300,32 @@ maxii_lcell \Add1~0 (
 	.cin1(vcc),
 	.inverta(gnd),
 	.regcascin(gnd),
-	.modesel(13'b1001001010101),
+	.modesel(13'b1001001010110),
 	.combout(\Add1~0_combout ),
 	.regout(),
 	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
+	.cout0(\Add1~2 ),
+	.cout1(\Add1~2COUT1_49 ),
+	.pathsel(11'b00100000010));
 // synopsys translate_off
-// defparam \Add1~0 .lut_mask = "0080";
-// defparam \Add1~0 .operation_mode = "normal";
+// defparam \Add1~0 .lut_mask = "33cc";
+// defparam \Add1~0 .operation_mode = "arithmetic";
 // defparam \Add1~0 .output_mode = "comb_only";
 // defparam \Add1~0 .register_cascade_mode = "off";
 // defparam \Add1~0 .sum_lutc_input = "datac";
 // defparam \Add1~0 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X3_Y9_N6
-maxii_lcell \Add1~2 (
+// Location: LC_X8_Y8_N9
+maxii_lcell \Add1~5 (
 // Equation(s):
-// \Add1~2_combout  = (\countT2[7]~reg0_regout  & (\countT2[6]~reg0_regout  & (\Add1~1_combout  & \Add1~0_combout )))
+// \Add1~5_combout  = (\state.01~regout  & (((\LessThan0~0_combout )) # (!\Add0~0_combout )))
 
 	.clk(gnd),
-	.dataa(\countT2[7]~reg0_regout ),
-	.datab(\countT2[6]~reg0_regout ),
-	.datac(\Add1~1_combout ),
-	.datad(\Add1~0_combout ),
+	.dataa(\Add0~0_combout ),
+	.datab(\state.01~regout ),
+	.datac(vcc),
+	.datad(\LessThan0~0_combout ),
 	.aclr(gnd),
 	.aload(gnd),
 	.sclr(gnd),
@@ -2505,313 +2337,980 @@ maxii_lcell \Add1~2 (
 	.inverta(gnd),
 	.regcascin(gnd),
 	.modesel(13'b1001001010101),
-	.combout(\Add1~2_combout ),
+	.combout(\Add1~5_combout ),
 	.regout(),
 	.cout(),
 	.cout0(),
 	.cout1(),
-	.pathsel(11'b00000001111));
+	.pathsel(11'b00000001011));
 // synopsys translate_off
-// defparam \Add1~2 .lut_mask = "8000";
-// defparam \Add1~2 .operation_mode = "normal";
-// defparam \Add1~2 .output_mode = "comb_only";
-// defparam \Add1~2 .register_cascade_mode = "off";
-// defparam \Add1~2 .sum_lutc_input = "datac";
-// defparam \Add1~2 .synch_mode = "off";
+// defparam \Add1~5 .lut_mask = "cc44";
+// defparam \Add1~5 .operation_mode = "normal";
+// defparam \Add1~5 .output_mode = "comb_only";
+// defparam \Add1~5 .register_cascade_mode = "off";
+// defparam \Add1~5 .sum_lutc_input = "datac";
+// defparam \Add1~5 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: LC_X3_Y9_N1
-maxii_lcell \Add1~14 (
+// Location: LC_X8_Y6_N9
+maxii_lcell \countT1[0]~reg0 (
 // Equation(s):
-// \Add1~14_combout  = (\Add1~2_combout ) # ((\Equal0~0_combout  & (\Add1~9_combout )) # (!\Equal0~0_combout  & ((\countT2[0]~reg0_regout ))))
-
-	.clk(gnd),
-	.dataa(\Equal0~0_combout ),
-	.datab(\Add1~9_combout ),
-	.datac(\Add1~2_combout ),
-	.datad(\countT2[0]~reg0_regout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Add1~14_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Add1~14 .lut_mask = "fdf8";
-// defparam \Add1~14 .operation_mode = "normal";
-// defparam \Add1~14 .output_mode = "comb_only";
-// defparam \Add1~14 .register_cascade_mode = "off";
-// defparam \Add1~14 .sum_lutc_input = "datac";
-// defparam \Add1~14 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y9_N5
-maxii_lcell \Equal2~0 (
-// Equation(s):
-// \Equal2~0_combout  = (\T2[1]~combout  & (\Add1~8_combout  & (\T2[0]~combout  $ (!\Add1~14_combout )))) # (!\T2[1]~combout  & (!\Add1~8_combout  & (\T2[0]~combout  $ (!\Add1~14_combout ))))
-
-	.clk(gnd),
-	.dataa(\T2[1]~combout ),
-	.datab(\T2[0]~combout ),
-	.datac(\Add1~14_combout ),
-	.datad(\Add1~8_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Equal2~0_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Equal2~0 .lut_mask = "8241";
-// defparam \Equal2~0 .operation_mode = "normal";
-// defparam \Equal2~0 .output_mode = "comb_only";
-// defparam \Equal2~0 .register_cascade_mode = "off";
-// defparam \Equal2~0 .sum_lutc_input = "datac";
-// defparam \Equal2~0 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: PIN_140,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-maxii_io \T2[7]~I (
-	.datain(gnd),
-	.oe(gnd),
-	.modesel(8'b00000001),
-	.combout(\T2[7]~combout ),
-	.padio(T2[7]));
-// synopsys translate_off
-// defparam \T2[7]~I .operation_mode = "input";
-// synopsys translate_on
-
-// Location: PIN_22,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-maxii_io \T2[6]~I (
-	.datain(gnd),
-	.oe(gnd),
-	.modesel(8'b00000001),
-	.combout(\T2[6]~combout ),
-	.padio(T2[6]));
-// synopsys translate_off
-// defparam \T2[6]~I .operation_mode = "input";
-// synopsys translate_on
-
-// Location: LC_X4_Y9_N1
-maxii_lcell \Equal2~3 (
-// Equation(s):
-// \Equal2~3_combout  = (\T2[7]~combout  & (\Add1~44_combout  & (\T2[6]~combout  $ (!\Add1~50_combout )))) # (!\T2[7]~combout  & (!\Add1~44_combout  & (\T2[6]~combout  $ (!\Add1~50_combout ))))
-
-	.clk(gnd),
-	.dataa(\T2[7]~combout ),
-	.datab(\T2[6]~combout ),
-	.datac(\Add1~44_combout ),
-	.datad(\Add1~50_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Equal2~3_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Equal2~3 .lut_mask = "8421";
-// defparam \Equal2~3 .operation_mode = "normal";
-// defparam \Equal2~3 .output_mode = "comb_only";
-// defparam \Equal2~3 .register_cascade_mode = "off";
-// defparam \Equal2~3 .sum_lutc_input = "datac";
-// defparam \Equal2~3 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: PIN_139,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-maxii_io \T2[3]~I (
-	.datain(gnd),
-	.oe(gnd),
-	.modesel(8'b00000001),
-	.combout(\T2[3]~combout ),
-	.padio(T2[3]));
-// synopsys translate_off
-// defparam \T2[3]~I .operation_mode = "input";
-// synopsys translate_on
-
-// Location: PIN_133,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-maxii_io \T2[2]~I (
-	.datain(gnd),
-	.oe(gnd),
-	.modesel(8'b00000001),
-	.combout(\T2[2]~combout ),
-	.padio(T2[2]));
-// synopsys translate_off
-// defparam \T2[2]~I .operation_mode = "input";
-// synopsys translate_on
-
-// Location: LC_X4_Y9_N4
-maxii_lcell \Equal2~1 (
-// Equation(s):
-// \Equal2~1_combout  = (\T2[3]~combout  & (\Add1~20_combout  & (\T2[2]~combout  $ (!\Add1~26_combout )))) # (!\T2[3]~combout  & (!\Add1~20_combout  & (\T2[2]~combout  $ (!\Add1~26_combout ))))
-
-	.clk(gnd),
-	.dataa(\T2[3]~combout ),
-	.datab(\Add1~20_combout ),
-	.datac(\T2[2]~combout ),
-	.datad(\Add1~26_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Equal2~1_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Equal2~1 .lut_mask = "9009";
-// defparam \Equal2~1 .operation_mode = "normal";
-// defparam \Equal2~1 .output_mode = "comb_only";
-// defparam \Equal2~1 .register_cascade_mode = "off";
-// defparam \Equal2~1 .sum_lutc_input = "datac";
-// defparam \Equal2~1 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: PIN_141,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-maxii_io \T2[4]~I (
-	.datain(gnd),
-	.oe(gnd),
-	.modesel(8'b00000001),
-	.combout(\T2[4]~combout ),
-	.padio(T2[4]));
-// synopsys translate_off
-// defparam \T2[4]~I .operation_mode = "input";
-// synopsys translate_on
-
-// Location: PIN_123,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
-maxii_io \T2[5]~I (
-	.datain(gnd),
-	.oe(gnd),
-	.modesel(8'b00000001),
-	.combout(\T2[5]~combout ),
-	.padio(T2[5]));
-// synopsys translate_off
-// defparam \T2[5]~I .operation_mode = "input";
-// synopsys translate_on
-
-// Location: LC_X4_Y9_N7
-maxii_lcell \Equal2~2 (
-// Equation(s):
-// \Equal2~2_combout  = (\T2[4]~combout  & (\Add1~38_combout  & (\T2[5]~combout  $ (!\Add1~32_combout )))) # (!\T2[4]~combout  & (!\Add1~38_combout  & (\T2[5]~combout  $ (!\Add1~32_combout ))))
-
-	.clk(gnd),
-	.dataa(\T2[4]~combout ),
-	.datab(\T2[5]~combout ),
-	.datac(\Add1~38_combout ),
-	.datad(\Add1~32_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Equal2~2_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Equal2~2 .lut_mask = "8421";
-// defparam \Equal2~2 .operation_mode = "normal";
-// defparam \Equal2~2 .output_mode = "comb_only";
-// defparam \Equal2~2 .register_cascade_mode = "off";
-// defparam \Equal2~2 .sum_lutc_input = "datac";
-// defparam \Equal2~2 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X4_Y9_N8
-maxii_lcell \Equal2~4 (
-// Equation(s):
-// \Equal2~4_combout  = (\Equal2~0_combout  & (\Equal2~3_combout  & (\Equal2~1_combout  & \Equal2~2_combout )))
-
-	.clk(gnd),
-	.dataa(\Equal2~0_combout ),
-	.datab(\Equal2~3_combout ),
-	.datac(\Equal2~1_combout ),
-	.datad(\Equal2~2_combout ),
-	.aclr(gnd),
-	.aload(gnd),
-	.sclr(gnd),
-	.sload(gnd),
-	.ena(vcc),
-	.cin(gnd),
-	.cin0(gnd),
-	.cin1(vcc),
-	.inverta(gnd),
-	.regcascin(gnd),
-	.modesel(13'b1001001010101),
-	.combout(\Equal2~4_combout ),
-	.regout(),
-	.cout(),
-	.cout0(),
-	.cout1(),
-	.pathsel(11'b00000001111));
-// synopsys translate_off
-// defparam \Equal2~4 .lut_mask = "8000";
-// defparam \Equal2~4 .operation_mode = "normal";
-// defparam \Equal2~4 .output_mode = "comb_only";
-// defparam \Equal2~4 .register_cascade_mode = "off";
-// defparam \Equal2~4 .sum_lutc_input = "datac";
-// defparam \Equal2~4 .synch_mode = "off";
-// synopsys translate_on
-
-// Location: LC_X3_Y9_N0
-maxii_lcell \PulseOut~reg0 (
-// Equation(s):
-// \PulseOut~reg0_regout  = DFFEAS(((!\Equal2~4_combout  & ((\PulseOut~reg0_regout ) # (\Equal1~4_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
+// \countT1[0]~reg0_regout  = DFFEAS((\Add1~0_combout  & ((\Add1~5_combout ) # ((\state.10~regout  & \countT1[0]~reg0_regout )))) # (!\Add1~0_combout  & (\state.10~regout  & (\countT1[0]~reg0_regout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
 
 	.clk(\clk~combout ),
+	.dataa(\Add1~0_combout ),
+	.datab(\state.10~regout ),
+	.datac(\countT1[0]~reg0_regout ),
+	.datad(\Add1~5_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1100001010101),
+	.combout(),
+	.regout(\countT1[0]~reg0_regout ),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000001111));
+// synopsys translate_off
+// defparam \countT1[0]~reg0 .lut_mask = "eac0";
+// defparam \countT1[0]~reg0 .operation_mode = "normal";
+// defparam \countT1[0]~reg0 .output_mode = "reg_only";
+// defparam \countT1[0]~reg0 .register_cascade_mode = "off";
+// defparam \countT1[0]~reg0 .sum_lutc_input = "datac";
+// defparam \countT1[0]~reg0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y6_N1
+maxii_lcell \Add1~6 (
+// Equation(s):
+// \Add1~6_combout  = (\countT1[1]~reg0_regout  $ ((\Add1~2 )))
+// \Add1~8  = CARRY(((!\Add1~2 ) # (!\countT1[1]~reg0_regout )))
+// \Add1~8COUT1_51  = CARRY(((!\Add1~2COUT1_49 ) # (!\countT1[1]~reg0_regout )))
+
+	.clk(gnd),
 	.dataa(vcc),
-	.datab(\Equal2~4_combout ),
+	.datab(\countT1[1]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\Add1~2 ),
+	.cin1(\Add1~2COUT1_49 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add1~6_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add1~8 ),
+	.cout1(\Add1~8COUT1_51 ),
+	.pathsel(11'b01100010010));
+// synopsys translate_off
+// defparam \Add1~6 .cin0_used = "true";
+// defparam \Add1~6 .cin1_used = "true";
+// defparam \Add1~6 .lut_mask = "3c3f";
+// defparam \Add1~6 .operation_mode = "arithmetic";
+// defparam \Add1~6 .output_mode = "comb_only";
+// defparam \Add1~6 .register_cascade_mode = "off";
+// defparam \Add1~6 .sum_lutc_input = "cin";
+// defparam \Add1~6 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y6_N9
+maxii_lcell \countT1[1]~reg0 (
+// Equation(s):
+// \countT1[1]~reg0_regout  = DFFEAS((\countT1[1]~reg0_regout  & ((\state.10~regout ) # ((\Add1~6_combout  & \Add1~5_combout )))) # (!\countT1[1]~reg0_regout  & (\Add1~6_combout  & ((\Add1~5_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
+
+	.clk(\clk~combout ),
+	.dataa(\countT1[1]~reg0_regout ),
+	.datab(\Add1~6_combout ),
+	.datac(\state.10~regout ),
+	.datad(\Add1~5_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1100001010101),
+	.combout(),
+	.regout(\countT1[1]~reg0_regout ),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000001111));
+// synopsys translate_off
+// defparam \countT1[1]~reg0 .lut_mask = "eca0";
+// defparam \countT1[1]~reg0 .operation_mode = "normal";
+// defparam \countT1[1]~reg0 .output_mode = "reg_only";
+// defparam \countT1[1]~reg0 .register_cascade_mode = "off";
+// defparam \countT1[1]~reg0 .sum_lutc_input = "datac";
+// defparam \countT1[1]~reg0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y6_N2
+maxii_lcell \Add1~11 (
+// Equation(s):
+// \Add1~11_combout  = (\countT1[2]~reg0_regout  $ ((!\Add1~8 )))
+// \Add1~13  = CARRY(((\countT1[2]~reg0_regout  & !\Add1~8 )))
+// \Add1~13COUT1_53  = CARRY(((\countT1[2]~reg0_regout  & !\Add1~8COUT1_51 )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\countT1[2]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\Add1~8 ),
+	.cin1(\Add1~8COUT1_51 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add1~11_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add1~13 ),
+	.cout1(\Add1~13COUT1_53 ),
+	.pathsel(11'b01100010010));
+// synopsys translate_off
+// defparam \Add1~11 .cin0_used = "true";
+// defparam \Add1~11 .cin1_used = "true";
+// defparam \Add1~11 .lut_mask = "c30c";
+// defparam \Add1~11 .operation_mode = "arithmetic";
+// defparam \Add1~11 .output_mode = "comb_only";
+// defparam \Add1~11 .register_cascade_mode = "off";
+// defparam \Add1~11 .sum_lutc_input = "cin";
+// defparam \Add1~11 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y5_N5
+maxii_lcell \countT1[2]~reg0 (
+// Equation(s):
+// \countT1[2]~reg0_regout  = DFFEAS((\state.10~regout  & ((\countT1[2]~reg0_regout ) # ((\Add1~11_combout  & \Add1~5_combout )))) # (!\state.10~regout  & (\Add1~11_combout  & ((\Add1~5_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
+
+	.clk(\clk~combout ),
+	.dataa(\state.10~regout ),
+	.datab(\Add1~11_combout ),
+	.datac(\countT1[2]~reg0_regout ),
+	.datad(\Add1~5_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1100001010101),
+	.combout(),
+	.regout(\countT1[2]~reg0_regout ),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000001111));
+// synopsys translate_off
+// defparam \countT1[2]~reg0 .lut_mask = "eca0";
+// defparam \countT1[2]~reg0 .operation_mode = "normal";
+// defparam \countT1[2]~reg0 .output_mode = "reg_only";
+// defparam \countT1[2]~reg0 .register_cascade_mode = "off";
+// defparam \countT1[2]~reg0 .sum_lutc_input = "datac";
+// defparam \countT1[2]~reg0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y6_N3
+maxii_lcell \Add1~16 (
+// Equation(s):
+// \Add1~16_combout  = (\countT1[3]~reg0_regout  $ ((\Add1~13 )))
+// \Add1~18  = CARRY(((!\Add1~13 ) # (!\countT1[3]~reg0_regout )))
+// \Add1~18COUT1_55  = CARRY(((!\Add1~13COUT1_53 ) # (!\countT1[3]~reg0_regout )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\countT1[3]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\Add1~13 ),
+	.cin1(\Add1~13COUT1_53 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add1~16_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add1~18 ),
+	.cout1(\Add1~18COUT1_55 ),
+	.pathsel(11'b01100010010));
+// synopsys translate_off
+// defparam \Add1~16 .cin0_used = "true";
+// defparam \Add1~16 .cin1_used = "true";
+// defparam \Add1~16 .lut_mask = "3c3f";
+// defparam \Add1~16 .operation_mode = "arithmetic";
+// defparam \Add1~16 .output_mode = "comb_only";
+// defparam \Add1~16 .register_cascade_mode = "off";
+// defparam \Add1~16 .sum_lutc_input = "cin";
+// defparam \Add1~16 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y5_N0
+maxii_lcell \countT1[3]~reg0 (
+// Equation(s):
+// \countT1[3]~reg0_regout  = DFFEAS((\state.10~regout  & ((\countT1[3]~reg0_regout ) # ((\Add1~16_combout  & \Add1~5_combout )))) # (!\state.10~regout  & (\Add1~16_combout  & ((\Add1~5_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
+
+	.clk(\clk~combout ),
+	.dataa(\state.10~regout ),
+	.datab(\Add1~16_combout ),
+	.datac(\countT1[3]~reg0_regout ),
+	.datad(\Add1~5_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1100001010101),
+	.combout(),
+	.regout(\countT1[3]~reg0_regout ),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000001111));
+// synopsys translate_off
+// defparam \countT1[3]~reg0 .lut_mask = "eca0";
+// defparam \countT1[3]~reg0 .operation_mode = "normal";
+// defparam \countT1[3]~reg0 .output_mode = "reg_only";
+// defparam \countT1[3]~reg0 .register_cascade_mode = "off";
+// defparam \countT1[3]~reg0 .sum_lutc_input = "datac";
+// defparam \countT1[3]~reg0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y6_N4
+maxii_lcell \Add1~21 (
+// Equation(s):
+// \Add1~21_combout  = (\countT1[4]~reg0_regout  $ ((!\Add1~18 )))
+// \Add1~23  = CARRY(((\countT1[4]~reg0_regout  & !\Add1~18COUT1_55 )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\countT1[4]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\Add1~18 ),
+	.cin1(\Add1~18COUT1_55 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add1~21_combout ),
+	.regout(),
+	.cout(\Add1~23 ),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b01100010010));
+// synopsys translate_off
+// defparam \Add1~21 .cin0_used = "true";
+// defparam \Add1~21 .cin1_used = "true";
+// defparam \Add1~21 .lut_mask = "c30c";
+// defparam \Add1~21 .operation_mode = "arithmetic";
+// defparam \Add1~21 .output_mode = "comb_only";
+// defparam \Add1~21 .register_cascade_mode = "off";
+// defparam \Add1~21 .sum_lutc_input = "cin";
+// defparam \Add1~21 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y5_N7
+maxii_lcell \countT1[4]~reg0 (
+// Equation(s):
+// \countT1[4]~reg0_regout  = DFFEAS((\state.10~regout  & ((\countT1[4]~reg0_regout ) # ((\Add1~21_combout  & \Add1~5_combout )))) # (!\state.10~regout  & (\Add1~21_combout  & ((\Add1~5_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
+
+	.clk(\clk~combout ),
+	.dataa(\state.10~regout ),
+	.datab(\Add1~21_combout ),
+	.datac(\countT1[4]~reg0_regout ),
+	.datad(\Add1~5_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1100001010101),
+	.combout(),
+	.regout(\countT1[4]~reg0_regout ),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000001111));
+// synopsys translate_off
+// defparam \countT1[4]~reg0 .lut_mask = "eca0";
+// defparam \countT1[4]~reg0 .operation_mode = "normal";
+// defparam \countT1[4]~reg0 .output_mode = "reg_only";
+// defparam \countT1[4]~reg0 .register_cascade_mode = "off";
+// defparam \countT1[4]~reg0 .sum_lutc_input = "datac";
+// defparam \countT1[4]~reg0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y6_N5
+maxii_lcell \Add1~26 (
+// Equation(s):
+// \Add1~26_combout  = (\countT1[5]~reg0_regout  $ ((\Add1~23 )))
+// \Add1~28  = CARRY(((!\Add1~23 ) # (!\countT1[5]~reg0_regout )))
+// \Add1~28COUT1_57  = CARRY(((!\Add1~23 ) # (!\countT1[5]~reg0_regout )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\countT1[5]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(\Add1~23 ),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add1~26_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add1~28 ),
+	.cout1(\Add1~28COUT1_57 ),
+	.pathsel(11'b01100010010));
+// synopsys translate_off
+// defparam \Add1~26 .cin_used = "true";
+// defparam \Add1~26 .lut_mask = "3c3f";
+// defparam \Add1~26 .operation_mode = "arithmetic";
+// defparam \Add1~26 .output_mode = "comb_only";
+// defparam \Add1~26 .register_cascade_mode = "off";
+// defparam \Add1~26 .sum_lutc_input = "cin";
+// defparam \Add1~26 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y5_N2
+maxii_lcell \countT1[5]~reg0 (
+// Equation(s):
+// \countT1[5]~reg0_regout  = DFFEAS((\state.10~regout  & ((\countT1[5]~reg0_regout ) # ((\Add1~26_combout  & \Add1~5_combout )))) # (!\state.10~regout  & (((\Add1~26_combout  & \Add1~5_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
+
+	.clk(\clk~combout ),
+	.dataa(\state.10~regout ),
+	.datab(\countT1[5]~reg0_regout ),
+	.datac(\Add1~26_combout ),
+	.datad(\Add1~5_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1100001010101),
+	.combout(),
+	.regout(\countT1[5]~reg0_regout ),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000001111));
+// synopsys translate_off
+// defparam \countT1[5]~reg0 .lut_mask = "f888";
+// defparam \countT1[5]~reg0 .operation_mode = "normal";
+// defparam \countT1[5]~reg0 .output_mode = "reg_only";
+// defparam \countT1[5]~reg0 .register_cascade_mode = "off";
+// defparam \countT1[5]~reg0 .sum_lutc_input = "datac";
+// defparam \countT1[5]~reg0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y6_N6
+maxii_lcell \Add1~31 (
+// Equation(s):
+// \Add1~31_combout  = (\countT1[6]~reg0_regout  $ ((!(!\Add1~23  & \Add1~28 ) # (\Add1~23  & \Add1~28COUT1_57 ))))
+// \Add1~33  = CARRY(((\countT1[6]~reg0_regout  & !\Add1~28 )))
+// \Add1~33COUT1_59  = CARRY(((\countT1[6]~reg0_regout  & !\Add1~28COUT1_57 )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\countT1[6]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(\Add1~23 ),
+	.cin0(\Add1~28 ),
+	.cin1(\Add1~28COUT1_57 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010110),
+	.combout(\Add1~31_combout ),
+	.regout(),
+	.cout(),
+	.cout0(\Add1~33 ),
+	.cout1(\Add1~33COUT1_59 ),
+	.pathsel(11'b01100010010));
+// synopsys translate_off
+// defparam \Add1~31 .cin0_used = "true";
+// defparam \Add1~31 .cin1_used = "true";
+// defparam \Add1~31 .cin_used = "true";
+// defparam \Add1~31 .lut_mask = "c30c";
+// defparam \Add1~31 .operation_mode = "arithmetic";
+// defparam \Add1~31 .output_mode = "comb_only";
+// defparam \Add1~31 .register_cascade_mode = "off";
+// defparam \Add1~31 .sum_lutc_input = "cin";
+// defparam \Add1~31 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X7_Y5_N6
+maxii_lcell \countT1[6]~reg0 (
+// Equation(s):
+// \countT1[6]~reg0_regout  = DFFEAS((\state.10~regout  & ((\countT1[6]~reg0_regout ) # ((\Add1~31_combout  & \Add1~5_combout )))) # (!\state.10~regout  & (((\Add1~31_combout  & \Add1~5_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
+
+	.clk(\clk~combout ),
+	.dataa(\state.10~regout ),
+	.datab(\countT1[6]~reg0_regout ),
+	.datac(\Add1~31_combout ),
+	.datad(\Add1~5_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1100001010101),
+	.combout(),
+	.regout(\countT1[6]~reg0_regout ),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000001111));
+// synopsys translate_off
+// defparam \countT1[6]~reg0 .lut_mask = "f888";
+// defparam \countT1[6]~reg0 .operation_mode = "normal";
+// defparam \countT1[6]~reg0 .output_mode = "reg_only";
+// defparam \countT1[6]~reg0 .register_cascade_mode = "off";
+// defparam \countT1[6]~reg0 .sum_lutc_input = "datac";
+// defparam \countT1[6]~reg0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y6_N7
+maxii_lcell \Add1~36 (
+// Equation(s):
+// \Add1~36_combout  = (((!\Add1~23  & \Add1~33 ) # (\Add1~23  & \Add1~33COUT1_59 ) $ (\countT1[7]~reg0_regout )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(vcc),
+	.datac(vcc),
+	.datad(\countT1[7]~reg0_regout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(\Add1~23 ),
+	.cin0(\Add1~33 ),
+	.cin1(\Add1~33COUT1_59 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010101),
+	.combout(\Add1~36_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000011000));
+// synopsys translate_off
+// defparam \Add1~36 .cin0_used = "true";
+// defparam \Add1~36 .cin1_used = "true";
+// defparam \Add1~36 .cin_used = "true";
+// defparam \Add1~36 .lut_mask = "0ff0";
+// defparam \Add1~36 .operation_mode = "normal";
+// defparam \Add1~36 .output_mode = "comb_only";
+// defparam \Add1~36 .register_cascade_mode = "off";
+// defparam \Add1~36 .sum_lutc_input = "cin";
+// defparam \Add1~36 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X3_Y6_N8
+maxii_lcell \countT1[7]~reg0 (
+// Equation(s):
+// \countT1[7]~reg0_regout  = DFFEAS((\countT1[7]~reg0_regout  & ((\state.10~regout ) # ((\Add1~36_combout  & \Add1~5_combout )))) # (!\countT1[7]~reg0_regout  & (((\Add1~36_combout  & \Add1~5_combout )))), GLOBAL(\clk~combout ), VCC, , , , , , )
+
+	.clk(\clk~combout ),
+	.dataa(\countT1[7]~reg0_regout ),
+	.datab(\state.10~regout ),
+	.datac(\Add1~36_combout ),
+	.datad(\Add1~5_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1100001010101),
+	.combout(),
+	.regout(\countT1[7]~reg0_regout ),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000001111));
+// synopsys translate_off
+// defparam \countT1[7]~reg0 .lut_mask = "f888";
+// defparam \countT1[7]~reg0 .operation_mode = "normal";
+// defparam \countT1[7]~reg0 .output_mode = "reg_only";
+// defparam \countT1[7]~reg0 .register_cascade_mode = "off";
+// defparam \countT1[7]~reg0 .sum_lutc_input = "datac";
+// defparam \countT1[7]~reg0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y6_N0
+maxii_lcell \LessThan0~37 (
+// Equation(s):
+// \LessThan0~37_cout0  = CARRY((\Add0~40_combout  & (!\countT1[0]~reg0_regout )))
+// \LessThan0~37COUT1_48  = CARRY((\Add0~40_combout  & (!\countT1[0]~reg0_regout )))
+
+	.clk(gnd),
+	.dataa(\Add0~40_combout ),
+	.datab(\countT1[0]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1000001010110),
+	.combout(\LessThan0~35 ),
+	.regout(),
+	.cout(),
+	.cout0(\LessThan0~37_cout0 ),
+	.cout1(\LessThan0~37COUT1_48 ),
+	.pathsel(11'b00110000000));
+// synopsys translate_off
+// defparam \LessThan0~37 .lut_mask = "ff22";
+// defparam \LessThan0~37 .operation_mode = "arithmetic";
+// defparam \LessThan0~37 .output_mode = "none";
+// defparam \LessThan0~37 .register_cascade_mode = "off";
+// defparam \LessThan0~37 .sum_lutc_input = "datac";
+// defparam \LessThan0~37 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y6_N1
+maxii_lcell \LessThan0~32 (
+// Equation(s):
+// \LessThan0~32_cout0  = CARRY((\Add0~35_combout  & (\countT1[1]~reg0_regout  & !\LessThan0~37_cout0 )) # (!\Add0~35_combout  & ((\countT1[1]~reg0_regout ) # (!\LessThan0~37_cout0 ))))
+// \LessThan0~32COUT1_50  = CARRY((\Add0~35_combout  & (\countT1[1]~reg0_regout  & !\LessThan0~37COUT1_48 )) # (!\Add0~35_combout  & ((\countT1[1]~reg0_regout ) # (!\LessThan0~37COUT1_48 ))))
+
+	.clk(gnd),
+	.dataa(\Add0~35_combout ),
+	.datab(\countT1[1]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\LessThan0~37_cout0 ),
+	.cin1(\LessThan0~37COUT1_48 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1000010010110),
+	.combout(\LessThan0~30 ),
+	.regout(),
+	.cout(),
+	.cout0(\LessThan0~32_cout0 ),
+	.cout1(\LessThan0~32COUT1_50 ),
+	.pathsel(11'b01110000000));
+// synopsys translate_off
+// defparam \LessThan0~32 .cin0_used = "true";
+// defparam \LessThan0~32 .cin1_used = "true";
+// defparam \LessThan0~32 .lut_mask = "ff4d";
+// defparam \LessThan0~32 .operation_mode = "arithmetic";
+// defparam \LessThan0~32 .output_mode = "none";
+// defparam \LessThan0~32 .register_cascade_mode = "off";
+// defparam \LessThan0~32 .sum_lutc_input = "cin";
+// defparam \LessThan0~32 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y6_N2
+maxii_lcell \LessThan0~27 (
+// Equation(s):
+// \LessThan0~27_cout0  = CARRY((\countT1[2]~reg0_regout  & (\Add0~30_combout  & !\LessThan0~32_cout0 )) # (!\countT1[2]~reg0_regout  & ((\Add0~30_combout ) # (!\LessThan0~32_cout0 ))))
+// \LessThan0~27COUT1_52  = CARRY((\countT1[2]~reg0_regout  & (\Add0~30_combout  & !\LessThan0~32COUT1_50 )) # (!\countT1[2]~reg0_regout  & ((\Add0~30_combout ) # (!\LessThan0~32COUT1_50 ))))
+
+	.clk(gnd),
+	.dataa(\countT1[2]~reg0_regout ),
+	.datab(\Add0~30_combout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\LessThan0~32_cout0 ),
+	.cin1(\LessThan0~32COUT1_50 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1000010010110),
+	.combout(\LessThan0~25 ),
+	.regout(),
+	.cout(),
+	.cout0(\LessThan0~27_cout0 ),
+	.cout1(\LessThan0~27COUT1_52 ),
+	.pathsel(11'b01110000000));
+// synopsys translate_off
+// defparam \LessThan0~27 .cin0_used = "true";
+// defparam \LessThan0~27 .cin1_used = "true";
+// defparam \LessThan0~27 .lut_mask = "ff4d";
+// defparam \LessThan0~27 .operation_mode = "arithmetic";
+// defparam \LessThan0~27 .output_mode = "none";
+// defparam \LessThan0~27 .register_cascade_mode = "off";
+// defparam \LessThan0~27 .sum_lutc_input = "cin";
+// defparam \LessThan0~27 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y6_N3
+maxii_lcell \LessThan0~22 (
+// Equation(s):
+// \LessThan0~22_cout0  = CARRY((\countT1[3]~reg0_regout  & ((!\LessThan0~27_cout0 ) # (!\Add0~25_combout ))) # (!\countT1[3]~reg0_regout  & (!\Add0~25_combout  & !\LessThan0~27_cout0 )))
+// \LessThan0~22COUT1_54  = CARRY((\countT1[3]~reg0_regout  & ((!\LessThan0~27COUT1_52 ) # (!\Add0~25_combout ))) # (!\countT1[3]~reg0_regout  & (!\Add0~25_combout  & !\LessThan0~27COUT1_52 )))
+
+	.clk(gnd),
+	.dataa(\countT1[3]~reg0_regout ),
+	.datab(\Add0~25_combout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\LessThan0~27_cout0 ),
+	.cin1(\LessThan0~27COUT1_52 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1000010010110),
+	.combout(\LessThan0~20 ),
+	.regout(),
+	.cout(),
+	.cout0(\LessThan0~22_cout0 ),
+	.cout1(\LessThan0~22COUT1_54 ),
+	.pathsel(11'b01110000000));
+// synopsys translate_off
+// defparam \LessThan0~22 .cin0_used = "true";
+// defparam \LessThan0~22 .cin1_used = "true";
+// defparam \LessThan0~22 .lut_mask = "ff2b";
+// defparam \LessThan0~22 .operation_mode = "arithmetic";
+// defparam \LessThan0~22 .output_mode = "none";
+// defparam \LessThan0~22 .register_cascade_mode = "off";
+// defparam \LessThan0~22 .sum_lutc_input = "cin";
+// defparam \LessThan0~22 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y6_N4
+maxii_lcell \LessThan0~17 (
+// Equation(s):
+// \LessThan0~17_cout  = CARRY((\countT1[4]~reg0_regout  & (\Add0~20_combout  & !\LessThan0~22COUT1_54 )) # (!\countT1[4]~reg0_regout  & ((\Add0~20_combout ) # (!\LessThan0~22COUT1_54 ))))
+
+	.clk(gnd),
+	.dataa(\countT1[4]~reg0_regout ),
+	.datab(\Add0~20_combout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(\LessThan0~22_cout0 ),
+	.cin1(\LessThan0~22COUT1_54 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1000010010110),
+	.combout(\LessThan0~15 ),
+	.regout(),
+	.cout(\LessThan0~17_cout ),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b01110000000));
+// synopsys translate_off
+// defparam \LessThan0~17 .cin0_used = "true";
+// defparam \LessThan0~17 .cin1_used = "true";
+// defparam \LessThan0~17 .lut_mask = "ff4d";
+// defparam \LessThan0~17 .operation_mode = "arithmetic";
+// defparam \LessThan0~17 .output_mode = "none";
+// defparam \LessThan0~17 .register_cascade_mode = "off";
+// defparam \LessThan0~17 .sum_lutc_input = "cin";
+// defparam \LessThan0~17 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y6_N5
+maxii_lcell \LessThan0~12 (
+// Equation(s):
+// \LessThan0~12_cout0  = CARRY((\countT1[5]~reg0_regout  & ((!\LessThan0~17_cout ) # (!\Add0~15_combout ))) # (!\countT1[5]~reg0_regout  & (!\Add0~15_combout  & !\LessThan0~17_cout )))
+// \LessThan0~12COUT1_56  = CARRY((\countT1[5]~reg0_regout  & ((!\LessThan0~17_cout ) # (!\Add0~15_combout ))) # (!\countT1[5]~reg0_regout  & (!\Add0~15_combout  & !\LessThan0~17_cout )))
+
+	.clk(gnd),
+	.dataa(\countT1[5]~reg0_regout ),
+	.datab(\Add0~15_combout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(\LessThan0~17_cout ),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1000010010110),
+	.combout(\LessThan0~10 ),
+	.regout(),
+	.cout(),
+	.cout0(\LessThan0~12_cout0 ),
+	.cout1(\LessThan0~12COUT1_56 ),
+	.pathsel(11'b01110000000));
+// synopsys translate_off
+// defparam \LessThan0~12 .cin_used = "true";
+// defparam \LessThan0~12 .lut_mask = "ff2b";
+// defparam \LessThan0~12 .operation_mode = "arithmetic";
+// defparam \LessThan0~12 .output_mode = "none";
+// defparam \LessThan0~12 .register_cascade_mode = "off";
+// defparam \LessThan0~12 .sum_lutc_input = "cin";
+// defparam \LessThan0~12 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y6_N6
+maxii_lcell \LessThan0~7 (
+// Equation(s):
+// \LessThan0~7_cout0  = CARRY((\Add0~10_combout  & ((!\LessThan0~12_cout0 ) # (!\countT1[6]~reg0_regout ))) # (!\Add0~10_combout  & (!\countT1[6]~reg0_regout  & !\LessThan0~12_cout0 )))
+// \LessThan0~7COUT1_58  = CARRY((\Add0~10_combout  & ((!\LessThan0~12COUT1_56 ) # (!\countT1[6]~reg0_regout ))) # (!\Add0~10_combout  & (!\countT1[6]~reg0_regout  & !\LessThan0~12COUT1_56 )))
+
+	.clk(gnd),
+	.dataa(\Add0~10_combout ),
+	.datab(\countT1[6]~reg0_regout ),
+	.datac(vcc),
+	.datad(vcc),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(\LessThan0~17_cout ),
+	.cin0(\LessThan0~12_cout0 ),
+	.cin1(\LessThan0~12COUT1_56 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1000010010110),
+	.combout(\LessThan0~5 ),
+	.regout(),
+	.cout(),
+	.cout0(\LessThan0~7_cout0 ),
+	.cout1(\LessThan0~7COUT1_58 ),
+	.pathsel(11'b01110000000));
+// synopsys translate_off
+// defparam \LessThan0~7 .cin0_used = "true";
+// defparam \LessThan0~7 .cin1_used = "true";
+// defparam \LessThan0~7 .cin_used = "true";
+// defparam \LessThan0~7 .lut_mask = "ff2b";
+// defparam \LessThan0~7 .operation_mode = "arithmetic";
+// defparam \LessThan0~7 .output_mode = "none";
+// defparam \LessThan0~7 .register_cascade_mode = "off";
+// defparam \LessThan0~7 .sum_lutc_input = "cin";
+// defparam \LessThan0~7 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y6_N7
+maxii_lcell \LessThan0~0 (
+// Equation(s):
+// \LessThan0~0_combout  = ((\countT1[7]~reg0_regout  & ((!\LessThan0~17_cout  & \LessThan0~7_cout0 ) # (\LessThan0~17_cout  & \LessThan0~7COUT1_58 ) & \Add0~5_combout )) # (!\countT1[7]~reg0_regout  & (((!\LessThan0~17_cout  & \LessThan0~7_cout0 ) # 
+// (\LessThan0~17_cout  & \LessThan0~7COUT1_58 )) # (\Add0~5_combout ))))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\countT1[7]~reg0_regout ),
+	.datac(vcc),
+	.datad(\Add0~5_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(\LessThan0~17_cout ),
+	.cin0(\LessThan0~7_cout0 ),
+	.cin1(\LessThan0~7COUT1_58 ),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001010010101),
+	.combout(\LessThan0~0_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000011010));
+// synopsys translate_off
+// defparam \LessThan0~0 .cin0_used = "true";
+// defparam \LessThan0~0 .cin1_used = "true";
+// defparam \LessThan0~0 .cin_used = "true";
+// defparam \LessThan0~0 .lut_mask = "f330";
+// defparam \LessThan0~0 .operation_mode = "normal";
+// defparam \LessThan0~0 .output_mode = "comb_only";
+// defparam \LessThan0~0 .register_cascade_mode = "off";
+// defparam \LessThan0~0 .sum_lutc_input = "cin";
+// defparam \LessThan0~0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y6_N8
+maxii_lcell \Selector17~0 (
+// Equation(s):
+// \Selector17~0_combout  = ((\Add0~0_combout  & (\state.01~regout  & !\LessThan0~0_combout )))
+
+	.clk(gnd),
+	.dataa(vcc),
+	.datab(\Add0~0_combout ),
+	.datac(\state.01~regout ),
+	.datad(\LessThan0~0_combout ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1001001010101),
+	.combout(\Selector17~0_combout ),
+	.regout(),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000001110));
+// synopsys translate_off
+// defparam \Selector17~0 .lut_mask = "00c0";
+// defparam \Selector17~0 .operation_mode = "normal";
+// defparam \Selector17~0 .output_mode = "comb_only";
+// defparam \Selector17~0 .register_cascade_mode = "off";
+// defparam \Selector17~0 .sum_lutc_input = "datac";
+// defparam \Selector17~0 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X4_Y8_N3
+maxii_lcell \state.01 (
+// Equation(s):
+// \state.01~regout  = DFFEAS((\Selector17~2_combout  & (\state.01~regout  & ((\Selector17~1 )))) # (!\Selector17~2_combout  & ((\Selector17~1  & ((!\Selector17~0_combout ))) # (!\Selector17~1  & (\state.01~regout )))), GLOBAL(\clk~combout ), VCC, , , , , , 
+// )
+
+	.clk(\clk~combout ),
+	.dataa(\state.01~regout ),
+	.datab(\Selector17~0_combout ),
+	.datac(\Selector17~2_combout ),
+	.datad(\Selector17~1 ),
+	.aclr(gnd),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.cin(gnd),
+	.cin0(gnd),
+	.cin1(vcc),
+	.inverta(gnd),
+	.regcascin(gnd),
+	.modesel(13'b1100001010101),
+	.combout(),
+	.regout(\state.01~regout ),
+	.cout(),
+	.cout0(),
+	.cout1(),
+	.pathsel(11'b00000001111));
+// synopsys translate_off
+// defparam \state.01 .lut_mask = "a30a";
+// defparam \state.01 .operation_mode = "normal";
+// defparam \state.01 .output_mode = "reg_only";
+// defparam \state.01 .register_cascade_mode = "off";
+// defparam \state.01 .sum_lutc_input = "datac";
+// defparam \state.01 .synch_mode = "off";
+// synopsys translate_on
+
+// Location: LC_X8_Y7_N2
+maxii_lcell \PulseOut~reg0 (
+// Equation(s):
+// \PulseOut~reg0_regout  = DFFEAS(((\Selector0~0_combout ) # ((\state.01~regout  & \PulseOut~reg0_regout ))), GLOBAL(\clk~combout ), VCC, , , , , , )
+
+	.clk(\clk~combout ),
+	.dataa(\state.01~regout ),
+	.datab(vcc),
 	.datac(\PulseOut~reg0_regout ),
-	.datad(\Equal1~4_combout ),
+	.datad(\Selector0~0_combout ),
 	.aclr(gnd),
 	.aload(gnd),
 	.sclr(gnd),
@@ -2828,9 +3327,9 @@ maxii_lcell \PulseOut~reg0 (
 	.cout(),
 	.cout0(),
 	.cout1(),
-	.pathsel(11'b00000001110));
+	.pathsel(11'b00000001101));
 // synopsys translate_off
-// defparam \PulseOut~reg0 .lut_mask = "3330";
+// defparam \PulseOut~reg0 .lut_mask = "ffa0";
 // defparam \PulseOut~reg0 .operation_mode = "normal";
 // defparam \PulseOut~reg0 .output_mode = "reg_only";
 // defparam \PulseOut~reg0 .register_cascade_mode = "off";
@@ -2838,7 +3337,7 @@ maxii_lcell \PulseOut~reg0 (
 // defparam \PulseOut~reg0 .synch_mode = "off";
 // synopsys translate_on
 
-// Location: PIN_3,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_4,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \PulseOut~I (
 	.datain(\PulseOut~reg0_regout ),
 	.oe(vcc),
@@ -2849,7 +3348,7 @@ maxii_io \PulseOut~I (
 // defparam \PulseOut~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_44,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_42,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT1[0]~I (
 	.datain(\countT1[0]~reg0_regout ),
 	.oe(vcc),
@@ -2860,7 +3359,7 @@ maxii_io \countT1[0]~I (
 // defparam \countT1[0]~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_30,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_48,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT1[1]~I (
 	.datain(\countT1[1]~reg0_regout ),
 	.oe(vcc),
@@ -2871,7 +3370,7 @@ maxii_io \countT1[1]~I (
 // defparam \countT1[1]~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_2,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_3,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT1[2]~I (
 	.datain(\countT1[2]~reg0_regout ),
 	.oe(vcc),
@@ -2882,7 +3381,7 @@ maxii_io \countT1[2]~I (
 // defparam \countT1[2]~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_23,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_95,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT1[3]~I (
 	.datain(\countT1[3]~reg0_regout ),
 	.oe(vcc),
@@ -2893,7 +3392,7 @@ maxii_io \countT1[3]~I (
 // defparam \countT1[3]~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_6,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_15,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT1[4]~I (
 	.datain(\countT1[4]~reg0_regout ),
 	.oe(vcc),
@@ -2904,7 +3403,7 @@ maxii_io \countT1[4]~I (
 // defparam \countT1[4]~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_16,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_28,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT1[5]~I (
 	.datain(\countT1[5]~reg0_regout ),
 	.oe(vcc),
@@ -2915,7 +3414,7 @@ maxii_io \countT1[5]~I (
 // defparam \countT1[5]~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_13,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_22,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT1[6]~I (
 	.datain(\countT1[6]~reg0_regout ),
 	.oe(vcc),
@@ -2926,7 +3425,7 @@ maxii_io \countT1[6]~I (
 // defparam \countT1[6]~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_21,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_8,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT1[7]~I (
 	.datain(\countT1[7]~reg0_regout ),
 	.oe(vcc),
@@ -2937,7 +3436,7 @@ maxii_io \countT1[7]~I (
 // defparam \countT1[7]~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_7,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_14,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT2[0]~I (
 	.datain(\countT2[0]~reg0_regout ),
 	.oe(vcc),
@@ -2948,7 +3447,7 @@ maxii_io \countT2[0]~I (
 // defparam \countT2[0]~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_137,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_139,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT2[1]~I (
 	.datain(\countT2[1]~reg0_regout ),
 	.oe(vcc),
@@ -2959,7 +3458,7 @@ maxii_io \countT2[1]~I (
 // defparam \countT2[1]~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_4,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_12,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT2[2]~I (
 	.datain(\countT2[2]~reg0_regout ),
 	.oe(vcc),
@@ -2970,7 +3469,7 @@ maxii_io \countT2[2]~I (
 // defparam \countT2[2]~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_40,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_80,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT2[3]~I (
 	.datain(\countT2[3]~reg0_regout ),
 	.oe(vcc),
@@ -2981,7 +3480,7 @@ maxii_io \countT2[3]~I (
 // defparam \countT2[3]~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_12,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_20,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT2[4]~I (
 	.datain(\countT2[4]~reg0_regout ),
 	.oe(vcc),
@@ -2992,7 +3491,7 @@ maxii_io \countT2[4]~I (
 // defparam \countT2[4]~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_5,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_7,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT2[5]~I (
 	.datain(\countT2[5]~reg0_regout ),
 	.oe(vcc),
@@ -3003,7 +3502,7 @@ maxii_io \countT2[5]~I (
 // defparam \countT2[5]~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_14,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_30,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT2[6]~I (
 	.datain(\countT2[6]~reg0_regout ),
 	.oe(vcc),
@@ -3014,7 +3513,7 @@ maxii_io \countT2[6]~I (
 // defparam \countT2[6]~I .operation_mode = "output";
 // synopsys translate_on
 
-// Location: PIN_8,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// Location: PIN_16,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
 maxii_io \countT2[7]~I (
 	.datain(\countT2[7]~reg0_regout ),
 	.oe(vcc),
