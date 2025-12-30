@@ -15,25 +15,25 @@ module motorSpeed (ENCA, ENCB, clk, D, temp, countT);
 		
 		if ({preENCA, ENCA} == 2'b01)
 			begin
-				dir = ENCB; 	// ENCB = 0 -> thuan, ENCB = 1 -> nghich
-				countT = countT + 1;
+				dir <= ENCB; 	// ENCB = 0 -> thuan, ENCB = 1 -> nghich
+				countT <= countT + 1;
 			end
 			
 		if (temp < 16'hFF)
 			begin
-				temp = temp + 1;
+				temp <= temp + 1;
 			end
 		else 
 			begin
-				temp = 16'hFF;
+				temp <= 16'hFF;
 			end
 			
 		if (countT == 4) 
 			begin
-				D[14:0] = temp;
-				D[15] = dir;
-				temp = 0;
-				countT = 0;
+				D[14:0] <= temp;
+				D[15] <= dir;
+				temp <= 0;
+				countT <= 0;
 			end
 	end
 endmodule

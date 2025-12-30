@@ -24,7 +24,7 @@
 (DELAYFILE
   (SDFVERSION "2.1")
   (DESIGN "motorSpeed")
-  (DATE "12/31/2025 00:51:39")
+  (DATE "12/31/2025 00:57:12")
   (VENDOR "Altera")
   (PROGRAM "Quartus II")
   (VERSION "Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition")
@@ -54,9 +54,9 @@
     (INSTANCE preENCA.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (3132:3132:3132) (3132:3132:3132))
-        (PORT datac (4311:4311:4311) (4311:4311:4311))
-        (IOPATH dataa combout (914:914:914) (914:914:914))
+        (PORT datac (4170:4170:4170) (4170:4170:4170))
+        (PORT datad (4069:4069:4069) (4069:4069:4069))
+        (IOPATH datad combout (200:200:200) (200:200:200))
         (IOPATH qfbkin combout (595:595:595) (595:595:595))
       )
     )
@@ -66,7 +66,7 @@
     (INSTANCE preENCA.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT datain (4591:4591:4591) (4591:4591:4591))
+        (PORT datain (4450:4450:4450) (4450:4450:4450))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -84,13 +84,9 @@
     (INSTANCE countT\[0\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (964:964:964) (964:964:964))
-        (PORT datab (935:935:935) (935:935:935))
-        (PORT datac (1444:1444:1444) (1444:1444:1444))
-        (PORT datad (1807:1807:1807) (1807:1807:1807))
+        (PORT dataa (945:945:945) (945:945:945))
+        (PORT datac (1010:1010:1010) (1010:1010:1010))
         (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
       )
     )
   )
@@ -99,7 +95,7 @@
     (INSTANCE countT\[0\]\~reg0.regin_datac)
     (DELAY
       (ABSOLUTE
-        (PORT IN2 (2248:2248:2248) (2248:2248:2248))
+        (PORT IN2 (1814:1814:1814) (1814:1814:1814))
       )
     )
   )
@@ -110,12 +106,14 @@
       (ABSOLUTE
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
+        (PORT ena (4124:4124:4124) (4124:4124:4124))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD ena (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
@@ -123,12 +121,10 @@
     (INSTANCE countT\[1\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (3113:3113:3113) (3113:3113:3113))
-        (PORT datab (1973:1973:1973) (1973:1973:1973))
-        (PORT datac (962:962:962) (962:962:962))
-        (PORT datad (977:977:977) (977:977:977))
+        (PORT dataa (956:956:956) (956:956:956))
+        (PORT datac (1006:1006:1006) (1006:1006:1006))
+        (PORT datad (915:915:915) (915:915:915))
         (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
         (IOPATH datad regin (591:591:591) (591:591:591))
       )
     )
@@ -138,7 +134,7 @@
     (INSTANCE countT\[1\]\~reg0.regin_datac)
     (DELAY
       (ABSOLUTE
-        (PORT IN2 (1766:1766:1766) (1766:1766:1766))
+        (PORT IN2 (1810:1810:1810) (1810:1810:1810))
       )
     )
   )
@@ -149,12 +145,14 @@
       (ABSOLUTE
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
+        (PORT ena (4124:4124:4124) (4124:4124:4124))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD ena (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
@@ -162,12 +160,10 @@
     (INSTANCE countT\[2\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (974:974:974) (974:974:974))
-        (PORT datab (928:928:928) (928:928:928))
-        (PORT datac (1455:1455:1455) (1455:1455:1455))
-        (PORT datad (1713:1713:1713) (1713:1713:1713))
+        (PORT dataa (954:954:954) (954:954:954))
+        (PORT datac (1004:1004:1004) (1004:1004:1004))
+        (PORT datad (917:917:917) (917:917:917))
         (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
         (IOPATH datad regin (591:591:591) (591:591:591))
       )
     )
@@ -177,7 +173,7 @@
     (INSTANCE countT\[2\]\~reg0.regin_datac)
     (DELAY
       (ABSOLUTE
-        (PORT IN2 (2259:2259:2259) (2259:2259:2259))
+        (PORT IN2 (1808:1808:1808) (1808:1808:1808))
       )
     )
   )
@@ -188,22 +184,26 @@
       (ABSOLUTE
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
+        (PORT ena (4124:4124:4124) (4124:4124:4124))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD ena (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Equal1\~0.lecomb)
+    (INSTANCE temp\[0\]\~30.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (930:930:930) (930:930:930))
-        (PORT datac (1454:1454:1454) (1454:1454:1454))
-        (PORT datad (988:988:988) (988:988:988))
+        (PORT dataa (2528:2528:2528) (2528:2528:2528))
+        (PORT datab (2536:2536:2536) (2536:2536:2536))
+        (PORT datac (2387:2387:2387) (2387:2387:2387))
+        (PORT datad (1804:1804:1804) (1804:1804:1804))
+        (IOPATH dataa combout (914:914:914) (914:914:914))
         (IOPATH datab combout (740:740:740) (740:740:740))
         (IOPATH datac combout (511:511:511) (511:511:511))
         (IOPATH datad combout (200:200:200) (200:200:200))
@@ -215,20 +215,14 @@
     (INSTANCE temp\[0\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (1282:1282:1282) (1282:1282:1282))
-        (PORT datac (2696:2696:2696) (2696:2696:2696))
+        (PORT dataa (912:912:912) (912:912:912))
+        (PORT datab (729:729:729) (729:729:729))
         (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
+        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
         (IOPATH dataa cout0 (978:978:978) (978:978:978))
+        (IOPATH datab cout0 (747:747:747) (747:747:747))
         (IOPATH dataa cout1 (973:973:973) (973:973:973))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE temp\[0\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2976:2976:2976) (2976:2976:2976))
+        (IOPATH datab cout1 (743:743:743) (743:743:743))
       )
     )
   )
@@ -237,7 +231,7 @@
     (INSTANCE temp\[0\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT sload (4225:4225:4225) (4225:4225:4225))
+        (PORT sclr (2846:2846:2846) (2846:2846:2846))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -246,7 +240,7 @@
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-      (SETUPHOLD sload (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD sclr (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
@@ -254,23 +248,13 @@
     (INSTANCE temp\[1\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (2007:2007:2007) (2007:2007:2007))
-        (PORT datac (2700:2700:2700) (2700:2700:2700))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
+        (PORT dataa (923:923:923) (923:923:923))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
         (IOPATH cin0 regin (1161:1161:1161) (1161:1161:1161))
         (IOPATH cin1 regin (1150:1150:1150) (1150:1150:1150))
-        (IOPATH datab cout (954:954:954) (954:954:954))
+        (IOPATH dataa cout (1077:1077:1077) (1077:1077:1077))
         (IOPATH cin0 cout (261:261:261) (261:261:261))
         (IOPATH cin1 cout (252:252:252) (252:252:252))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE temp\[1\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2980:2980:2980) (2980:2980:2980))
       )
     )
   )
@@ -279,7 +263,7 @@
     (INSTANCE temp\[1\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT sload (4225:4225:4225) (4225:4225:4225))
+        (PORT sclr (2846:2846:2846) (2846:2846:2846))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -288,7 +272,7 @@
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-      (SETUPHOLD sload (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD sclr (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
@@ -296,21 +280,11 @@
     (INSTANCE temp\[2\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (1917:1917:1917) (1917:1917:1917))
-        (PORT datac (2714:2714:2714) (2714:2714:2714))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
+        (PORT dataa (922:922:922) (922:922:922))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
         (IOPATH cin regin (1367:1367:1367) (1367:1367:1367))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE temp\[2\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2994:2994:2994) (2994:2994:2994))
+        (IOPATH dataa cout0 (978:978:978) (978:978:978))
+        (IOPATH dataa cout1 (973:973:973) (973:973:973))
       )
     )
   )
@@ -319,7 +293,7 @@
     (INSTANCE temp\[2\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT sload (4225:4225:4225) (4225:4225:4225))
+        (PORT sclr (2846:2846:2846) (2846:2846:2846))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -328,7 +302,7 @@
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-      (SETUPHOLD sload (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD sclr (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
@@ -336,8 +310,7 @@
     (INSTANCE temp\[3\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (891:891:891) (891:891:891))
-        (PORT datac (2713:2713:2713) (2713:2713:2713))
+        (PORT dataa (910:910:910) (910:910:910))
         (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
         (IOPATH cin regin (1367:1367:1367) (1367:1367:1367))
         (IOPATH cin0 regin (1161:1161:1161) (1161:1161:1161))
@@ -350,20 +323,11 @@
     )
   )
   (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE temp\[3\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2993:2993:2993) (2993:2993:2993))
-      )
-    )
-  )
-  (CELL
     (CELLTYPE "maxii_lcell_register")
     (INSTANCE temp\[3\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT sload (4225:4225:4225) (4225:4225:4225))
+        (PORT sclr (2846:2846:2846) (2846:2846:2846))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -372,7 +336,23 @@
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-      (SETUPHOLD sload (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD sclr (posedge clk) (333:333:333) (221:221:221))
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE LessThan0\~0.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (933:933:933) (933:933:933))
+        (PORT datab (1315:1315:1315) (1315:1315:1315))
+        (PORT datac (990:990:990) (990:990:990))
+        (PORT datad (934:934:934) (934:934:934))
+        (IOPATH dataa combout (914:914:914) (914:914:914))
+        (IOPATH datab combout (740:740:740) (740:740:740))
+        (IOPATH datac combout (511:511:511) (511:511:511))
+        (IOPATH datad combout (200:200:200) (200:200:200))
+      )
     )
   )
   (CELL
@@ -380,8 +360,7 @@
     (INSTANCE temp\[4\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (910:910:910) (910:910:910))
-        (PORT datac (2712:2712:2712) (2712:2712:2712))
+        (PORT datab (919:919:919) (919:919:919))
         (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
         (IOPATH cin regin (1367:1367:1367) (1367:1367:1367))
         (IOPATH cin0 regin (1161:1161:1161) (1161:1161:1161))
@@ -390,15 +369,6 @@
         (IOPATH cin0 cout0 (123:123:123) (123:123:123))
         (IOPATH datab cout1 (743:743:743) (743:743:743))
         (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE temp\[4\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2992:2992:2992) (2992:2992:2992))
       )
     )
   )
@@ -407,7 +377,7 @@
     (INSTANCE temp\[4\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT sload (4225:4225:4225) (4225:4225:4225))
+        (PORT sclr (2846:2846:2846) (2846:2846:2846))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -416,7 +386,7 @@
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-      (SETUPHOLD sload (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD sclr (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
@@ -424,25 +394,15 @@
     (INSTANCE temp\[5\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (1313:1313:1313) (1313:1313:1313))
-        (PORT datac (2710:2710:2710) (2710:2710:2710))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
+        (PORT dataa (912:912:912) (912:912:912))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
         (IOPATH cin regin (1367:1367:1367) (1367:1367:1367))
         (IOPATH cin0 regin (1161:1161:1161) (1161:1161:1161))
         (IOPATH cin1 regin (1150:1150:1150) (1150:1150:1150))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
+        (IOPATH dataa cout0 (978:978:978) (978:978:978))
         (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
+        (IOPATH dataa cout1 (973:973:973) (973:973:973))
         (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE temp\[5\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2990:2990:2990) (2990:2990:2990))
       )
     )
   )
@@ -451,7 +411,7 @@
     (INSTANCE temp\[5\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT sload (4225:4225:4225) (4225:4225:4225))
+        (PORT sclr (2846:2846:2846) (2846:2846:2846))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -460,7 +420,7 @@
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-      (SETUPHOLD sload (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD sclr (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
@@ -468,8 +428,7 @@
     (INSTANCE temp\[6\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (1296:1296:1296) (1296:1296:1296))
-        (PORT datac (2708:2708:2708) (2708:2708:2708))
+        (PORT datab (920:920:920) (920:920:920))
         (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
         (IOPATH cin regin (1367:1367:1367) (1367:1367:1367))
         (IOPATH cin0 regin (1161:1161:1161) (1161:1161:1161))
@@ -482,20 +441,11 @@
     )
   )
   (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE temp\[6\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2988:2988:2988) (2988:2988:2988))
-      )
-    )
-  )
-  (CELL
     (CELLTYPE "maxii_lcell_register")
     (INSTANCE temp\[6\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT sload (4225:4225:4225) (4225:4225:4225))
+        (PORT sclr (2846:2846:2846) (2846:2846:2846))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -504,7 +454,7 @@
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-      (SETUPHOLD sload (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD sclr (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
@@ -512,21 +462,11 @@
     (INSTANCE temp\[7\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (1311:1311:1311) (1311:1311:1311))
-        (PORT datac (3643:3643:3643) (3643:3643:3643))
+        (PORT datab (900:900:900) (900:900:900))
         (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
         (IOPATH cin regin (1626:1626:1626) (1626:1626:1626))
         (IOPATH datab cout0 (747:747:747) (747:747:747))
         (IOPATH datab cout1 (743:743:743) (743:743:743))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE temp\[7\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (3923:3923:3923) (3923:3923:3923))
       )
     )
   )
@@ -535,7 +475,7 @@
     (INSTANCE temp\[7\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT sload (4653:4653:4653) (4653:4653:4653))
+        (PORT sclr (2430:2430:2430) (2430:2430:2430))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -544,7 +484,23 @@
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-      (SETUPHOLD sload (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD sclr (posedge clk) (333:333:333) (221:221:221))
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE LessThan0\~1.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (919:919:919) (919:919:919))
+        (PORT datab (927:927:927) (927:927:927))
+        (PORT datac (1350:1350:1350) (1350:1350:1350))
+        (PORT datad (927:927:927) (927:927:927))
+        (IOPATH dataa combout (914:914:914) (914:914:914))
+        (IOPATH datab combout (740:740:740) (740:740:740))
+        (IOPATH datac combout (511:511:511) (511:511:511))
+        (IOPATH datad combout (200:200:200) (200:200:200))
+      )
     )
   )
   (CELL
@@ -552,8 +508,7 @@
     (INSTANCE temp\[8\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (909:909:909) (909:909:909))
-        (PORT datac (2016:2016:2016) (2016:2016:2016))
+        (PORT datab (919:919:919) (919:919:919))
         (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
         (IOPATH cin regin (1626:1626:1626) (1626:1626:1626))
         (IOPATH cin0 regin (1161:1161:1161) (1161:1161:1161))
@@ -562,15 +517,6 @@
         (IOPATH cin0 cout0 (123:123:123) (123:123:123))
         (IOPATH datab cout1 (743:743:743) (743:743:743))
         (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE temp\[8\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2296:2296:2296) (2296:2296:2296))
       )
     )
   )
@@ -579,7 +525,7 @@
     (INSTANCE temp\[8\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT sload (4653:4653:4653) (4653:4653:4653))
+        (PORT sclr (2430:2430:2430) (2430:2430:2430))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -588,7 +534,7 @@
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-      (SETUPHOLD sload (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD sclr (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
@@ -596,8 +542,7 @@
     (INSTANCE temp\[9\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (1387:1387:1387) (1387:1387:1387))
-        (PORT datac (2016:2016:2016) (2016:2016:2016))
+        (PORT dataa (1296:1296:1296) (1296:1296:1296))
         (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
         (IOPATH cin regin (1626:1626:1626) (1626:1626:1626))
         (IOPATH cin0 regin (1161:1161:1161) (1161:1161:1161))
@@ -606,15 +551,6 @@
         (IOPATH cin0 cout0 (123:123:123) (123:123:123))
         (IOPATH dataa cout1 (973:973:973) (973:973:973))
         (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE temp\[9\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2296:2296:2296) (2296:2296:2296))
       )
     )
   )
@@ -623,7 +559,7 @@
     (INSTANCE temp\[9\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT sload (4653:4653:4653) (4653:4653:4653))
+        (PORT sclr (2430:2430:2430) (2430:2430:2430))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -632,7 +568,7 @@
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-      (SETUPHOLD sload (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD sclr (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
@@ -640,25 +576,15 @@
     (INSTANCE temp\[10\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (2013:2013:2013) (2013:2013:2013))
-        (PORT datac (2014:2014:2014) (2014:2014:2014))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
+        (PORT dataa (1297:1297:1297) (1297:1297:1297))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
         (IOPATH cin regin (1626:1626:1626) (1626:1626:1626))
         (IOPATH cin0 regin (1161:1161:1161) (1161:1161:1161))
         (IOPATH cin1 regin (1150:1150:1150) (1150:1150:1150))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
+        (IOPATH dataa cout0 (978:978:978) (978:978:978))
         (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
+        (IOPATH dataa cout1 (973:973:973) (973:973:973))
         (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE temp\[10\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2294:2294:2294) (2294:2294:2294))
       )
     )
   )
@@ -667,7 +593,7 @@
     (INSTANCE temp\[10\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT sload (4653:4653:4653) (4653:4653:4653))
+        (PORT sclr (2430:2430:2430) (2430:2430:2430))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -676,7 +602,7 @@
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-      (SETUPHOLD sload (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD sclr (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
@@ -684,25 +610,15 @@
     (INSTANCE temp\[11\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (1293:1293:1293) (1293:1293:1293))
-        (PORT datac (2017:2017:2017) (2017:2017:2017))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
+        (PORT dataa (912:912:912) (912:912:912))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
         (IOPATH cin regin (1626:1626:1626) (1626:1626:1626))
         (IOPATH cin0 regin (1161:1161:1161) (1161:1161:1161))
         (IOPATH cin1 regin (1150:1150:1150) (1150:1150:1150))
-        (IOPATH datab cout (954:954:954) (954:954:954))
+        (IOPATH dataa cout (1077:1077:1077) (1077:1077:1077))
         (IOPATH cin cout (246:246:246) (246:246:246))
         (IOPATH cin0 cout (261:261:261) (261:261:261))
         (IOPATH cin1 cout (252:252:252) (252:252:252))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE temp\[11\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2297:2297:2297) (2297:2297:2297))
       )
     )
   )
@@ -711,7 +627,7 @@
     (INSTANCE temp\[11\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT sload (4653:4653:4653) (4653:4653:4653))
+        (PORT sclr (2430:2430:2430) (2430:2430:2430))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -720,7 +636,23 @@
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-      (SETUPHOLD sload (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD sclr (posedge clk) (333:333:333) (221:221:221))
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE LessThan0\~2.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (887:887:887) (887:887:887))
+        (PORT datab (915:915:915) (915:915:915))
+        (PORT datac (983:983:983) (983:983:983))
+        (PORT datad (928:928:928) (928:928:928))
+        (IOPATH dataa combout (914:914:914) (914:914:914))
+        (IOPATH datab combout (740:740:740) (740:740:740))
+        (IOPATH datac combout (511:511:511) (511:511:511))
+        (IOPATH datad combout (200:200:200) (200:200:200))
+      )
     )
   )
   (CELL
@@ -728,8 +660,7 @@
     (INSTANCE temp\[12\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (1301:1301:1301) (1301:1301:1301))
-        (PORT datac (2026:2026:2026) (2026:2026:2026))
+        (PORT dataa (901:901:901) (901:901:901))
         (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
         (IOPATH cin regin (1367:1367:1367) (1367:1367:1367))
         (IOPATH dataa cout0 (978:978:978) (978:978:978))
@@ -738,20 +669,11 @@
     )
   )
   (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE temp\[12\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2306:2306:2306) (2306:2306:2306))
-      )
-    )
-  )
-  (CELL
     (CELLTYPE "maxii_lcell_register")
     (INSTANCE temp\[12\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT sload (4653:4653:4653) (4653:4653:4653))
+        (PORT sclr (2430:2430:2430) (2430:2430:2430))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -760,7 +682,7 @@
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-      (SETUPHOLD sload (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD sclr (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
@@ -768,8 +690,7 @@
     (INSTANCE temp\[13\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (913:913:913) (913:913:913))
-        (PORT datac (2026:2026:2026) (2026:2026:2026))
+        (PORT dataa (901:901:901) (901:901:901))
         (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
         (IOPATH cin regin (1367:1367:1367) (1367:1367:1367))
         (IOPATH cin0 regin (1161:1161:1161) (1161:1161:1161))
@@ -782,20 +703,11 @@
     )
   )
   (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE temp\[13\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2306:2306:2306) (2306:2306:2306))
-      )
-    )
-  )
-  (CELL
     (CELLTYPE "maxii_lcell_register")
     (INSTANCE temp\[13\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT sload (4653:4653:4653) (4653:4653:4653))
+        (PORT sclr (2430:2430:2430) (2430:2430:2430))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -804,7 +716,7 @@
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-      (SETUPHOLD sload (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD sclr (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
@@ -812,8 +724,7 @@
     (INSTANCE temp\[14\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (892:892:892) (892:892:892))
-        (PORT datac (2025:2025:2025) (2025:2025:2025))
+        (PORT datab (901:901:901) (901:901:901))
         (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
         (IOPATH cin regin (1367:1367:1367) (1367:1367:1367))
         (IOPATH cin0 regin (1161:1161:1161) (1161:1161:1161))
@@ -822,20 +733,11 @@
     )
   )
   (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE temp\[14\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2305:2305:2305) (2305:2305:2305))
-      )
-    )
-  )
-  (CELL
     (CELLTYPE "maxii_lcell_register")
     (INSTANCE temp\[14\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT sload (4653:4653:4653) (4653:4653:4653))
+        (PORT sclr (2430:2430:2430) (2430:2430:2430))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
@@ -844,18 +746,32 @@
     )
     (TIMINGCHECK
       (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-      (SETUPHOLD sload (posedge clk) (333:333:333) (221:221:221))
+      (SETUPHOLD sclr (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE temp\[0\]\~30.lecomb)
+    (INSTANCE LessThan0\~3.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (907:907:907) (907:907:907))
-        (PORT datab (915:915:915) (915:915:915))
-        (PORT datac (971:971:971) (971:971:971))
-        (PORT datad (896:896:896) (896:896:896))
+        (PORT datab (1854:1854:1854) (1854:1854:1854))
+        (PORT datac (2097:2097:2097) (2097:2097:2097))
+        (PORT datad (1959:1959:1959) (1959:1959:1959))
+        (IOPATH datab combout (740:740:740) (740:740:740))
+        (IOPATH datac combout (511:511:511) (511:511:511))
+        (IOPATH datad combout (200:200:200) (200:200:200))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE LessThan0\~4.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1100:1100:1100) (1100:1100:1100))
+        (PORT datab (726:726:726) (726:726:726))
+        (PORT datac (1166:1166:1166) (1166:1166:1166))
+        (PORT datad (1743:1743:1743) (1743:1743:1743))
         (IOPATH dataa combout (914:914:914) (914:914:914))
         (IOPATH datab combout (740:740:740) (740:740:740))
         (IOPATH datac combout (511:511:511) (511:511:511))
@@ -865,62 +781,12 @@
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE LessThan0\~0.lecomb)
+    (INSTANCE D\[0\]\~0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (902:902:902) (902:902:902))
-        (PORT datab (1319:1319:1319) (1319:1319:1319))
-        (PORT datac (962:962:962) (962:962:962))
-        (PORT datad (905:905:905) (905:905:905))
-        (IOPATH dataa combout (914:914:914) (914:914:914))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH datac combout (511:511:511) (511:511:511))
-        (IOPATH datad combout (200:200:200) (200:200:200))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE LessThan0\~1.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (890:890:890) (890:890:890))
-        (PORT datab (918:918:918) (918:918:918))
-        (PORT datac (1468:1468:1468) (1468:1468:1468))
-        (PORT datad (899:899:899) (899:899:899))
-        (IOPATH dataa combout (914:914:914) (914:914:914))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH datac combout (511:511:511) (511:511:511))
-        (IOPATH datad combout (200:200:200) (200:200:200))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE temp\[0\]\~31.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (916:916:916) (916:916:916))
-        (PORT datab (727:727:727) (727:727:727))
-        (PORT datac (1201:1201:1201) (1201:1201:1201))
-        (PORT datad (1119:1119:1119) (1119:1119:1119))
-        (IOPATH dataa combout (914:914:914) (914:914:914))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH datac combout (511:511:511) (511:511:511))
-        (IOPATH datad combout (200:200:200) (200:200:200))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE temp\[0\]\~32.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (755:755:755) (755:755:755))
-        (PORT datab (3281:3281:3281) (3281:3281:3281))
-        (PORT datac (3277:3277:3277) (3277:3277:3277))
-        (PORT datad (2394:2394:2394) (2394:2394:2394))
-        (IOPATH dataa combout (914:914:914) (914:914:914))
+        (PORT datab (893:893:893) (893:893:893))
+        (PORT datac (4169:4169:4169) (4169:4169:4169))
+        (PORT datad (3103:3103:3103) (3103:3103:3103))
         (IOPATH datab combout (740:740:740) (740:740:740))
         (IOPATH datac combout (511:511:511) (511:511:511))
         (IOPATH datad combout (200:200:200) (200:200:200))
@@ -932,7 +798,7 @@
     (INSTANCE D\[0\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datac (2445:2445:2445) (2445:2445:2445))
+        (PORT datac (1914:1914:1914) (1914:1914:1914))
       )
     )
   )
@@ -941,10 +807,10 @@
     (INSTANCE D\[0\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2725:2725:2725) (2725:2725:2725))
+        (PORT datain (2194:2194:2194) (2194:2194:2194))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (4149:4149:4149) (4149:4149:4149))
+        (PORT ena (1913:1913:1913) (1913:1913:1913))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -959,7 +825,7 @@
     (INSTANCE D\[1\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datac (2062:2062:2062) (2062:2062:2062))
+        (PORT datac (1947:1947:1947) (1947:1947:1947))
       )
     )
   )
@@ -968,10 +834,10 @@
     (INSTANCE D\[1\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2342:2342:2342) (2342:2342:2342))
+        (PORT datain (2227:2227:2227) (2227:2227:2227))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (4149:4149:4149) (4149:4149:4149))
+        (PORT ena (1913:1913:1913) (1913:1913:1913))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -986,7 +852,7 @@
     (INSTANCE D\[2\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datad (1935:1935:1935) (1935:1935:1935))
+        (PORT datad (2567:2567:2567) (2567:2567:2567))
         (IOPATH datad regin (591:591:591) (591:591:591))
       )
     )
@@ -998,7 +864,7 @@
       (ABSOLUTE
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (4149:4149:4149) (4149:4149:4149))
+        (PORT ena (1913:1913:1913) (1913:1913:1913))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -1013,7 +879,8 @@
     (INSTANCE D\[3\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datac (1868:1868:1868) (1868:1868:1868))
+        (PORT datad (2551:2551:2551) (2551:2551:2551))
+        (IOPATH datad regin (591:591:591) (591:591:591))
       )
     )
   )
@@ -1022,10 +889,9 @@
     (INSTANCE D\[3\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2148:2148:2148) (2148:2148:2148))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (4149:4149:4149) (4149:4149:4149))
+        (PORT ena (1913:1913:1913) (1913:1913:1913))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -1040,7 +906,7 @@
     (INSTANCE D\[4\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datac (2574:2574:2574) (2574:2574:2574))
+        (PORT datac (1944:1944:1944) (1944:1944:1944))
       )
     )
   )
@@ -1049,10 +915,10 @@
     (INSTANCE D\[4\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2854:2854:2854) (2854:2854:2854))
+        (PORT datain (2224:2224:2224) (2224:2224:2224))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (4149:4149:4149) (4149:4149:4149))
+        (PORT ena (3530:3530:3530) (3530:3530:3530))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -1067,7 +933,8 @@
     (INSTANCE D\[5\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datac (1947:1947:1947) (1947:1947:1947))
+        (PORT datad (1969:1969:1969) (1969:1969:1969))
+        (IOPATH datad regin (591:591:591) (591:591:591))
       )
     )
   )
@@ -1076,10 +943,9 @@
     (INSTANCE D\[5\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2227:2227:2227) (2227:2227:2227))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (4149:4149:4149) (4149:4149:4149))
+        (PORT ena (3530:3530:3530) (3530:3530:3530))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -1094,16 +960,8 @@
     (INSTANCE D\[6\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datac (1348:1348:1348) (1348:1348:1348))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE D\[6\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2152:2152:2152) (2152:2152:2152))
+        (PORT datad (3291:3291:3291) (3291:3291:3291))
+        (IOPATH datad regin (591:591:591) (591:591:591))
       )
     )
   )
@@ -1114,7 +972,7 @@
       (ABSOLUTE
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (3867:3867:3867) (3867:3867:3867))
+        (PORT ena (3530:3530:3530) (3530:3530:3530))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -1129,8 +987,7 @@
     (INSTANCE D\[7\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datad (1317:1317:1317) (1317:1317:1317))
-        (IOPATH datad regin (591:591:591) (591:591:591))
+        (PORT datac (2629:2629:2629) (2629:2629:2629))
       )
     )
   )
@@ -1139,9 +996,10 @@
     (INSTANCE D\[7\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
+        (PORT datain (2909:2909:2909) (2909:2909:2909))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (4149:4149:4149) (4149:4149:4149))
+        (PORT ena (3530:3530:3530) (3530:3530:3530))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -1156,7 +1014,8 @@
     (INSTANCE D\[8\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datac (3330:3330:3330) (3330:3330:3330))
+        (PORT datad (1932:1932:1932) (1932:1932:1932))
+        (IOPATH datad regin (591:591:591) (591:591:591))
       )
     )
   )
@@ -1165,10 +1024,9 @@
     (INSTANCE D\[8\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT datain (3610:3610:3610) (3610:3610:3610))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (1972:1972:1972) (1972:1972:1972))
+        (PORT ena (3530:3530:3530) (3530:3530:3530))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -1183,8 +1041,7 @@
     (INSTANCE D\[9\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datad (1333:1333:1333) (1333:1333:1333))
-        (IOPATH datad regin (591:591:591) (591:591:591))
+        (PORT datac (1956:1956:1956) (1956:1956:1956))
       )
     )
   )
@@ -1193,9 +1050,10 @@
     (INSTANCE D\[9\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
+        (PORT datain (2236:2236:2236) (2236:2236:2236))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (4149:4149:4149) (4149:4149:4149))
+        (PORT ena (3530:3530:3530) (3530:3530:3530))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -1210,8 +1068,7 @@
     (INSTANCE D\[10\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datad (1330:1330:1330) (1330:1330:1330))
-        (IOPATH datad regin (591:591:591) (591:591:591))
+        (PORT datac (2609:2609:2609) (2609:2609:2609))
       )
     )
   )
@@ -1220,9 +1077,10 @@
     (INSTANCE D\[10\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
+        (PORT datain (2889:2889:2889) (2889:2889:2889))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (4149:4149:4149) (4149:4149:4149))
+        (PORT ena (3530:3530:3530) (3530:3530:3530))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -1237,7 +1095,8 @@
     (INSTANCE D\[11\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datac (2036:2036:2036) (2036:2036:2036))
+        (PORT datad (2591:2591:2591) (2591:2591:2591))
+        (IOPATH datad regin (591:591:591) (591:591:591))
       )
     )
   )
@@ -1246,10 +1105,9 @@
     (INSTANCE D\[11\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2316:2316:2316) (2316:2316:2316))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (4149:4149:4149) (4149:4149:4149))
+        (PORT ena (3530:3530:3530) (3530:3530:3530))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -1264,7 +1122,7 @@
     (INSTANCE D\[12\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datac (2063:2063:2063) (2063:2063:2063))
+        (PORT datac (2116:2116:2116) (2116:2116:2116))
       )
     )
   )
@@ -1273,10 +1131,10 @@
     (INSTANCE D\[12\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2343:2343:2343) (2343:2343:2343))
+        (PORT datain (2396:2396:2396) (2396:2396:2396))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (3572:3572:3572) (3572:3572:3572))
+        (PORT ena (1913:1913:1913) (1913:1913:1913))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -1291,7 +1149,8 @@
     (INSTANCE D\[13\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datac (2067:2067:2067) (2067:2067:2067))
+        (PORT datad (3576:3576:3576) (3576:3576:3576))
+        (IOPATH datad regin (591:591:591) (591:591:591))
       )
     )
   )
@@ -1300,10 +1159,9 @@
     (INSTANCE D\[13\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2347:2347:2347) (2347:2347:2347))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (3572:3572:3572) (3572:3572:3572))
+        (PORT ena (1913:1913:1913) (1913:1913:1913))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -1318,7 +1176,7 @@
     (INSTANCE D\[14\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datac (3267:3267:3267) (3267:3267:3267))
+        (PORT datac (2611:2611:2611) (2611:2611:2611))
       )
     )
   )
@@ -1327,10 +1185,10 @@
     (INSTANCE D\[14\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT datain (3547:3547:3547) (3547:3547:3547))
+        (PORT datain (2891:2891:2891) (2891:2891:2891))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (1972:1972:1972) (1972:1972:1972))
+        (PORT ena (1913:1913:1913) (1913:1913:1913))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -1351,49 +1209,11 @@
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE dir.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (3006:3006:3006) (3006:3006:3006))
-        (PORT datab (928:928:928) (928:928:928))
-        (PORT datac (969:969:969) (969:969:969))
-        (PORT datad (3647:3647:3647) (3647:3647:3647))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE dir.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (1773:1773:1773) (1773:1773:1773))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE dir.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
     (INSTANCE D\[15\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datac (978:978:978) (978:978:978))
+        (PORT dataa (2964:2964:2964) (2964:2964:2964))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
       )
     )
   )
@@ -1402,10 +1222,9 @@
     (INSTANCE D\[15\]\~reg0.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT datain (1258:1258:1258) (1258:1258:1258))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (PORT ena (1972:1972:1972) (1972:1972:1972))
+        (PORT ena (3530:3530:3530) (3530:3530:3530))
         (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
         (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
       )
@@ -1430,7 +1249,7 @@
     (INSTANCE D\[1\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2747:2747:2747) (2747:2747:2747))
+        (PORT datain (3391:3391:3391) (3391:3391:3391))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1440,7 +1259,7 @@
     (INSTANCE D\[2\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (3315:3315:3315) (3315:3315:3315))
+        (PORT datain (3965:3965:3965) (3965:3965:3965))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1450,7 +1269,7 @@
     (INSTANCE D\[3\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2696:2696:2696) (2696:2696:2696))
+        (PORT datain (1855:1855:1855) (1855:1855:1855))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1460,7 +1279,7 @@
     (INSTANCE D\[4\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (3007:3007:3007) (3007:3007:3007))
+        (PORT datain (3689:3689:3689) (3689:3689:3689))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1470,7 +1289,7 @@
     (INSTANCE D\[5\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2525:2525:2525) (2525:2525:2525))
+        (PORT datain (2714:2714:2714) (2714:2714:2714))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1480,7 +1299,7 @@
     (INSTANCE D\[6\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2565:2565:2565) (2565:2565:2565))
+        (PORT datain (2453:2453:2453) (2453:2453:2453))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1490,7 +1309,7 @@
     (INSTANCE D\[7\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2391:2391:2391) (2391:2391:2391))
+        (PORT datain (2771:2771:2771) (2771:2771:2771))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1500,7 +1319,7 @@
     (INSTANCE D\[8\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2520:2520:2520) (2520:2520:2520))
+        (PORT datain (2400:2400:2400) (2400:2400:2400))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1510,7 +1329,7 @@
     (INSTANCE D\[9\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (1972:1972:1972) (1972:1972:1972))
+        (PORT datain (768:768:768) (768:768:768))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1520,7 +1339,7 @@
     (INSTANCE D\[10\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2428:2428:2428) (2428:2428:2428))
+        (PORT datain (1875:1875:1875) (1875:1875:1875))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1530,7 +1349,7 @@
     (INSTANCE D\[11\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (1977:1977:1977) (1977:1977:1977))
+        (PORT datain (1886:1886:1886) (1886:1886:1886))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1540,7 +1359,7 @@
     (INSTANCE D\[12\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (1869:1869:1869) (1869:1869:1869))
+        (PORT datain (2503:2503:2503) (2503:2503:2503))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1550,7 +1369,7 @@
     (INSTANCE D\[13\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (774:774:774) (774:774:774))
+        (PORT datain (1924:1924:1924) (1924:1924:1924))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1560,7 +1379,7 @@
     (INSTANCE D\[14\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2695:2695:2695) (2695:2695:2695))
+        (PORT datain (4622:4622:4622) (4622:4622:4622))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1570,7 +1389,7 @@
     (INSTANCE D\[15\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2495:2495:2495) (2495:2495:2495))
+        (PORT datain (781:781:781) (781:781:781))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1580,7 +1399,7 @@
     (INSTANCE temp\[0\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2453:2453:2453) (2453:2453:2453))
+        (PORT datain (3001:3001:3001) (3001:3001:3001))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1590,7 +1409,7 @@
     (INSTANCE temp\[1\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2573:2573:2573) (2573:2573:2573))
+        (PORT datain (4078:4078:4078) (4078:4078:4078))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1610,7 +1429,7 @@
     (INSTANCE temp\[3\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2451:2451:2451) (2451:2451:2451))
+        (PORT datain (1977:1977:1977) (1977:1977:1977))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1620,7 +1439,7 @@
     (INSTANCE temp\[4\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (1891:1891:1891) (1891:1891:1891))
+        (PORT datain (2553:2553:2553) (2553:2553:2553))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1630,7 +1449,7 @@
     (INSTANCE temp\[5\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (1880:1880:1880) (1880:1880:1880))
+        (PORT datain (2427:2427:2427) (2427:2427:2427))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1640,7 +1459,7 @@
     (INSTANCE temp\[6\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2473:2473:2473) (2473:2473:2473))
+        (PORT datain (3429:3429:3429) (3429:3429:3429))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1650,7 +1469,7 @@
     (INSTANCE temp\[7\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2795:2795:2795) (2795:2795:2795))
+        (PORT datain (1873:1873:1873) (1873:1873:1873))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1660,7 +1479,7 @@
     (INSTANCE temp\[8\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2432:2432:2432) (2432:2432:2432))
+        (PORT datain (788:788:788) (788:788:788))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1670,7 +1489,7 @@
     (INSTANCE temp\[9\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (1892:1892:1892) (1892:1892:1892))
+        (PORT datain (1879:1879:1879) (1879:1879:1879))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1680,7 +1499,7 @@
     (INSTANCE temp\[10\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (1987:1987:1987) (1987:1987:1987))
+        (PORT datain (3021:3021:3021) (3021:3021:3021))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1690,7 +1509,7 @@
     (INSTANCE temp\[11\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2421:2421:2421) (2421:2421:2421))
+        (PORT datain (1877:1877:1877) (1877:1877:1877))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1700,7 +1519,7 @@
     (INSTANCE temp\[12\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (3150:3150:3150) (3150:3150:3150))
+        (PORT datain (2493:2493:2493) (2493:2493:2493))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1710,7 +1529,7 @@
     (INSTANCE temp\[13\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (3186:3186:3186) (3186:3186:3186))
+        (PORT datain (1990:1990:1990) (1990:1990:1990))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1720,7 +1539,7 @@
     (INSTANCE temp\[14\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2632:2632:2632) (2632:2632:2632))
+        (PORT datain (3103:3103:3103) (3103:3103:3103))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1730,7 +1549,7 @@
     (INSTANCE countT\[0\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2686:2686:2686) (2686:2686:2686))
+        (PORT datain (2642:2642:2642) (2642:2642:2642))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1740,7 +1559,7 @@
     (INSTANCE countT\[1\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (1964:1964:1964) (1964:1964:1964))
+        (PORT datain (2002:2002:2002) (2002:2002:2002))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
@@ -1750,7 +1569,7 @@
     (INSTANCE countT\[2\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2649:2649:2649) (2649:2649:2649))
+        (PORT datain (2414:2414:2414) (2414:2414:2414))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )

@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
 <LOG_ROOT>
 	<PROJECT NAME="motorSpeed">
-		<CBX_INST_ENTRY INSTANCE_NAME="|motorSpeed|lpm_add_sub:Add0" CBX_FILE_NAME="add_sub_elh.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|motorSpeed|lpm_add_sub:Add1" CBX_FILE_NAME="add_sub_1nh.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|motorSpeed|lpm_add_sub:Add0" CBX_FILE_NAME="add_sub_1nh.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|motorSpeed|lpm_add_sub:Add1" CBX_FILE_NAME="add_sub_elh.tdf"/>
 	</PROJECT>
 </LOG_ROOT>
