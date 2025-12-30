@@ -1,5 +1,5 @@
 Simulator report for xuatxung
-Tue Dec 30 21:30:45 2025
+Tue Dec 30 21:46:44 2025
 Quartus II Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
 
 
@@ -45,9 +45,9 @@ applicable agreement for further details.
 +-----------------------------+---------------+
 ; Simulation Start Time       ; 0 ps          ;
 ; Simulation End Time         ; 1.0 ms        ;
-; Simulation Netlist Size     ; 110 nodes     ;
-; Simulation Coverage         ;      28.75 %  ;
-; Total Number of Transitions ; 200503        ;
+; Simulation Netlist Size     ; 68 nodes      ;
+; Simulation Coverage         ;      52.38 %  ;
+; Total Number of Transitions ; 200725        ;
 ; Simulation Breakpoints      ; 0             ;
 ; Family                      ; MAX II        ;
 ; Device                      ; EPM1270T144C5 ;
@@ -94,69 +94,67 @@ Please use Quartus II to view the waveform report data.
 +-----------------------------------------------------+--------------+
 ; Type                                                ; Value        ;
 +-----------------------------------------------------+--------------+
-; Total coverage as a percentage                      ;      28.75 % ;
-; Total nodes checked                                 ; 110          ;
-; Total output ports checked                          ; 160          ;
-; Total output ports with complete 1/0-value coverage ; 46           ;
-; Total output ports with no 1/0-value coverage       ; 114          ;
-; Total output ports with no 1-value coverage         ; 114          ;
-; Total output ports with no 0-value coverage         ; 114          ;
+; Total coverage as a percentage                      ;      52.38 % ;
+; Total nodes checked                                 ; 68           ;
+; Total output ports checked                          ; 84           ;
+; Total output ports with complete 1/0-value coverage ; 44           ;
+; Total output ports with no 1/0-value coverage       ; 40           ;
+; Total output ports with no 1-value coverage         ; 40           ;
+; Total output ports with no 0-value coverage         ; 40           ;
 +-----------------------------------------------------+--------------+
 
 
 The following table displays output ports that toggle between 1 and 0 during simulation.
-+----------------------------------------------------------------------------+
-; Complete 1/0-Value Coverage                                                ;
-+------------------------+--------------------------------+------------------+
-; Node Name              ; Output Port Name               ; Output Port Type ;
-+------------------------+--------------------------------+------------------+
-; |xuatxung|state.10     ; |xuatxung|state.10             ; regout           ;
-; |xuatxung|LessThan1~0  ; |xuatxung|LessThan1~0          ; combout          ;
-; |xuatxung|Selector0~0  ; |xuatxung|Selector0~0          ; combout          ;
-; |xuatxung|state.01     ; |xuatxung|state.01             ; regout           ;
-; |xuatxung|Add1~0       ; |xuatxung|Add1~0               ; combout          ;
-; |xuatxung|Add1~0       ; |xuatxung|Add1~2               ; cout0            ;
-; |xuatxung|Add1~0       ; |xuatxung|Add1~2COUT1_49       ; cout1            ;
-; |xuatxung|LessThan0~0  ; |xuatxung|LessThan0~0          ; combout          ;
-; |xuatxung|Add1~5       ; |xuatxung|Add1~5               ; combout          ;
-; |xuatxung|Add1~6       ; |xuatxung|Add1~6               ; combout          ;
-; |xuatxung|Add1~6       ; |xuatxung|Add1~8               ; cout0            ;
-; |xuatxung|Add1~6       ; |xuatxung|Add1~8COUT1_51       ; cout1            ;
-; |xuatxung|Add1~11      ; |xuatxung|Add1~11              ; combout          ;
-; |xuatxung|Add3~0       ; |xuatxung|Add3~0               ; combout          ;
-; |xuatxung|Add3~0       ; |xuatxung|Add3~2               ; cout0            ;
-; |xuatxung|Add3~0       ; |xuatxung|Add3~2COUT1_48       ; cout1            ;
-; |xuatxung|Add3~5       ; |xuatxung|Add3~5               ; combout          ;
-; |xuatxung|Add3~5       ; |xuatxung|Add3~7               ; cout0            ;
-; |xuatxung|Add3~5       ; |xuatxung|Add3~7COUT1_50       ; cout1            ;
-; |xuatxung|Add3~10      ; |xuatxung|Add3~10              ; combout          ;
-; |xuatxung|Add3~10      ; |xuatxung|Add3~12              ; cout0            ;
-; |xuatxung|Add3~10      ; |xuatxung|Add3~12COUT1_52      ; cout1            ;
-; |xuatxung|Add3~15      ; |xuatxung|Add3~15              ; combout          ;
-; |xuatxung|Selector17~0 ; |xuatxung|Selector17~0         ; combout          ;
-; |xuatxung|prePulseIn   ; |xuatxung|Selector17~1         ; combout          ;
-; |xuatxung|Selector17~2 ; |xuatxung|Selector17~2         ; combout          ;
-; |xuatxung|LessThan1~17 ; |xuatxung|LessThan1~17         ; cout             ;
-; |xuatxung|LessThan0~17 ; |xuatxung|LessThan0~17         ; cout             ;
-; |xuatxung|LessThan1~22 ; |xuatxung|LessThan1~22         ; cout0            ;
-; |xuatxung|LessThan1~22 ; |xuatxung|LessThan1~22COUT1_54 ; cout1            ;
-; |xuatxung|LessThan0~22 ; |xuatxung|LessThan0~22         ; cout0            ;
-; |xuatxung|LessThan0~22 ; |xuatxung|LessThan0~22COUT1_54 ; cout1            ;
-; |xuatxung|LessThan1~27 ; |xuatxung|LessThan1~27         ; cout0            ;
-; |xuatxung|LessThan1~27 ; |xuatxung|LessThan1~27COUT1_52 ; cout1            ;
-; |xuatxung|LessThan0~27 ; |xuatxung|LessThan0~27         ; cout0            ;
-; |xuatxung|LessThan0~27 ; |xuatxung|LessThan0~27COUT1_52 ; cout1            ;
-; |xuatxung|LessThan0~32 ; |xuatxung|LessThan0~32         ; cout0            ;
-; |xuatxung|LessThan0~32 ; |xuatxung|LessThan0~32COUT1_50 ; cout1            ;
-; |xuatxung|clk          ; |xuatxung|clk~corein           ; combout          ;
-; |xuatxung|PulseIn      ; |xuatxung|PulseIn~corein       ; combout          ;
-; |xuatxung|PulseOut     ; |xuatxung|PulseOut             ; padio            ;
-; |xuatxung|countT1[0]   ; |xuatxung|countT1[0]           ; padio            ;
-; |xuatxung|countT1[1]   ; |xuatxung|countT1[1]           ; padio            ;
-; |xuatxung|countT2[0]   ; |xuatxung|countT2[0]           ; padio            ;
-; |xuatxung|countT2[1]   ; |xuatxung|countT2[1]           ; padio            ;
-; |xuatxung|countT2[2]   ; |xuatxung|countT2[2]           ; padio            ;
-+------------------------+--------------------------------+------------------+
++-----------------------------------------------------------------------------+
+; Complete 1/0-Value Coverage                                                 ;
++-------------------------+--------------------------------+------------------+
+; Node Name               ; Output Port Name               ; Output Port Type ;
++-------------------------+--------------------------------+------------------+
+; |xuatxung|count[0]~reg0 ; |xuatxung|count[0]~reg0        ; regout           ;
+; |xuatxung|state.10      ; |xuatxung|state.10             ; regout           ;
+; |xuatxung|LessThan1~0   ; |xuatxung|LessThan1~0          ; combout          ;
+; |xuatxung|state.01      ; |xuatxung|state.01             ; regout           ;
+; |xuatxung|Add0~0        ; |xuatxung|Add0~0               ; combout          ;
+; |xuatxung|Add0~0        ; |xuatxung|Add0~2               ; cout0            ;
+; |xuatxung|Add0~0        ; |xuatxung|Add0~2COUT1_48       ; cout1            ;
+; |xuatxung|Selector8~0   ; |xuatxung|Selector8~0          ; combout          ;
+; |xuatxung|LessThan0~0   ; |xuatxung|LessThan0~0          ; combout          ;
+; |xuatxung|Add0~5        ; |xuatxung|Add0~5               ; combout          ;
+; |xuatxung|Add0~5        ; |xuatxung|Add0~7               ; cout0            ;
+; |xuatxung|Add0~5        ; |xuatxung|Add0~7COUT1_50       ; cout1            ;
+; |xuatxung|Selector6~0   ; |xuatxung|Selector6~0          ; combout          ;
+; |xuatxung|Selector7~0   ; |xuatxung|Selector7~0          ; combout          ;
+; |xuatxung|Add0~10       ; |xuatxung|Add0~10              ; combout          ;
+; |xuatxung|Add0~10       ; |xuatxung|Add0~12              ; cout0            ;
+; |xuatxung|Add0~10       ; |xuatxung|Add0~12COUT1_52      ; cout1            ;
+; |xuatxung|Add0~15       ; |xuatxung|Add0~15              ; combout          ;
+; |xuatxung|prePulseIn    ; |xuatxung|Selector9~0          ; combout          ;
+; |xuatxung|Selector9~1   ; |xuatxung|Selector9~1          ; combout          ;
+; |xuatxung|LessThan1~17  ; |xuatxung|LessThan1~17         ; cout             ;
+; |xuatxung|LessThan0~17  ; |xuatxung|LessThan0~17         ; cout             ;
+; |xuatxung|LessThan1~22  ; |xuatxung|LessThan1~22         ; cout0            ;
+; |xuatxung|LessThan1~22  ; |xuatxung|LessThan1~22COUT1_54 ; cout1            ;
+; |xuatxung|LessThan0~22  ; |xuatxung|LessThan0~22         ; cout0            ;
+; |xuatxung|LessThan0~22  ; |xuatxung|LessThan0~22COUT1_54 ; cout1            ;
+; |xuatxung|LessThan1~27  ; |xuatxung|LessThan1~27         ; cout0            ;
+; |xuatxung|LessThan1~27  ; |xuatxung|LessThan1~27COUT1_52 ; cout1            ;
+; |xuatxung|LessThan0~27  ; |xuatxung|LessThan0~27         ; cout0            ;
+; |xuatxung|LessThan0~27  ; |xuatxung|LessThan0~27COUT1_52 ; cout1            ;
+; |xuatxung|LessThan1~32  ; |xuatxung|LessThan1~32         ; cout0            ;
+; |xuatxung|LessThan1~32  ; |xuatxung|LessThan1~32COUT1_50 ; cout1            ;
+; |xuatxung|LessThan0~32  ; |xuatxung|LessThan0~32         ; cout0            ;
+; |xuatxung|LessThan0~32  ; |xuatxung|LessThan0~32COUT1_50 ; cout1            ;
+; |xuatxung|LessThan1~37  ; |xuatxung|LessThan1~37         ; cout0            ;
+; |xuatxung|LessThan1~37  ; |xuatxung|LessThan1~37COUT1_48 ; cout1            ;
+; |xuatxung|LessThan0~37  ; |xuatxung|LessThan0~37         ; cout0            ;
+; |xuatxung|LessThan0~37  ; |xuatxung|LessThan0~37COUT1_48 ; cout1            ;
+; |xuatxung|clk           ; |xuatxung|clk~corein           ; combout          ;
+; |xuatxung|PulseIn       ; |xuatxung|PulseIn~corein       ; combout          ;
+; |xuatxung|PulseOut      ; |xuatxung|PulseOut             ; padio            ;
+; |xuatxung|count[0]      ; |xuatxung|count[0]             ; padio            ;
+; |xuatxung|count[1]      ; |xuatxung|count[1]             ; padio            ;
+; |xuatxung|count[2]      ; |xuatxung|count[2]             ; padio            ;
++-------------------------+--------------------------------+------------------+
 
 
 The following table displays output ports that do not toggle to 1 during simulation.
@@ -165,93 +163,25 @@ The following table displays output ports that do not toggle to 1 during simulat
 +------------------------+--------------------------------+------------------+
 ; Node Name              ; Output Port Name               ; Output Port Type ;
 +------------------------+--------------------------------+------------------+
-; |xuatxung|Add2~0       ; |xuatxung|Add2~0               ; combout          ;
-; |xuatxung|Add0~0       ; |xuatxung|Add0~0               ; combout          ;
-; |xuatxung|Add1~11      ; |xuatxung|Add1~13              ; cout0            ;
-; |xuatxung|Add1~11      ; |xuatxung|Add1~13COUT1_53      ; cout1            ;
-; |xuatxung|Add1~16      ; |xuatxung|Add1~16              ; combout          ;
-; |xuatxung|Add1~16      ; |xuatxung|Add1~18              ; cout0            ;
-; |xuatxung|Add1~16      ; |xuatxung|Add1~18COUT1_55      ; cout1            ;
-; |xuatxung|Add1~21      ; |xuatxung|Add1~21              ; combout          ;
-; |xuatxung|Add1~21      ; |xuatxung|Add1~23              ; cout             ;
-; |xuatxung|Add1~26      ; |xuatxung|Add1~26              ; combout          ;
-; |xuatxung|Add1~26      ; |xuatxung|Add1~28              ; cout0            ;
-; |xuatxung|Add1~26      ; |xuatxung|Add1~28COUT1_57      ; cout1            ;
-; |xuatxung|Add1~31      ; |xuatxung|Add1~31              ; combout          ;
-; |xuatxung|Add1~31      ; |xuatxung|Add1~33              ; cout0            ;
-; |xuatxung|Add1~31      ; |xuatxung|Add1~33COUT1_59      ; cout1            ;
-; |xuatxung|Add1~36      ; |xuatxung|Add1~36              ; combout          ;
-; |xuatxung|Add3~15      ; |xuatxung|Add3~17              ; cout0            ;
-; |xuatxung|Add3~15      ; |xuatxung|Add3~17COUT1_54      ; cout1            ;
-; |xuatxung|Add3~20      ; |xuatxung|Add3~20              ; combout          ;
-; |xuatxung|Add3~20      ; |xuatxung|Add3~22              ; cout             ;
-; |xuatxung|Add3~25      ; |xuatxung|Add3~25              ; combout          ;
-; |xuatxung|Add3~25      ; |xuatxung|Add3~27              ; cout0            ;
-; |xuatxung|Add3~25      ; |xuatxung|Add3~27COUT1_56      ; cout1            ;
-; |xuatxung|Add3~30      ; |xuatxung|Add3~30              ; combout          ;
-; |xuatxung|Add3~30      ; |xuatxung|Add3~32              ; cout0            ;
-; |xuatxung|Add3~30      ; |xuatxung|Add3~32COUT1_58      ; cout1            ;
-; |xuatxung|Add3~35      ; |xuatxung|Add3~35              ; combout          ;
-; |xuatxung|Add2~5       ; |xuatxung|Add2~5               ; combout          ;
-; |xuatxung|Add2~5       ; |xuatxung|Add2~7               ; cout0            ;
-; |xuatxung|Add2~5       ; |xuatxung|Add2~7COUT1_66       ; cout1            ;
-; |xuatxung|LessThan1~7  ; |xuatxung|LessThan1~7          ; cout0            ;
-; |xuatxung|LessThan1~7  ; |xuatxung|LessThan1~7COUT1_58  ; cout1            ;
-; |xuatxung|Add0~5       ; |xuatxung|Add0~5               ; combout          ;
-; |xuatxung|Add0~5       ; |xuatxung|Add0~7               ; cout0            ;
-; |xuatxung|Add0~5       ; |xuatxung|Add0~7COUT1_66       ; cout1            ;
-; |xuatxung|LessThan0~7  ; |xuatxung|LessThan0~7          ; cout0            ;
-; |xuatxung|LessThan0~7  ; |xuatxung|LessThan0~7COUT1_58  ; cout1            ;
-; |xuatxung|Add2~10      ; |xuatxung|Add2~10              ; combout          ;
-; |xuatxung|Add2~10      ; |xuatxung|Add2~12              ; cout0            ;
-; |xuatxung|Add2~10      ; |xuatxung|Add2~12COUT1_64      ; cout1            ;
-; |xuatxung|LessThan1~12 ; |xuatxung|LessThan1~12         ; cout0            ;
-; |xuatxung|LessThan1~12 ; |xuatxung|LessThan1~12COUT1_56 ; cout1            ;
-; |xuatxung|Add0~10      ; |xuatxung|Add0~10              ; combout          ;
-; |xuatxung|Add0~10      ; |xuatxung|Add0~12              ; cout0            ;
-; |xuatxung|Add0~10      ; |xuatxung|Add0~12COUT1_64      ; cout1            ;
-; |xuatxung|LessThan0~12 ; |xuatxung|LessThan0~12         ; cout0            ;
-; |xuatxung|LessThan0~12 ; |xuatxung|LessThan0~12COUT1_56 ; cout1            ;
-; |xuatxung|Add2~15      ; |xuatxung|Add2~15              ; combout          ;
-; |xuatxung|Add2~15      ; |xuatxung|Add2~17              ; cout0            ;
-; |xuatxung|Add2~15      ; |xuatxung|Add2~17COUT1_62      ; cout1            ;
-; |xuatxung|Add0~15      ; |xuatxung|Add0~15              ; combout          ;
 ; |xuatxung|Add0~15      ; |xuatxung|Add0~17              ; cout0            ;
-; |xuatxung|Add0~15      ; |xuatxung|Add0~17COUT1_62      ; cout1            ;
-; |xuatxung|Add2~20      ; |xuatxung|Add2~20              ; combout          ;
-; |xuatxung|Add2~20      ; |xuatxung|Add2~22              ; cout             ;
+; |xuatxung|Add0~15      ; |xuatxung|Add0~17COUT1_54      ; cout1            ;
 ; |xuatxung|Add0~20      ; |xuatxung|Add0~20              ; combout          ;
 ; |xuatxung|Add0~20      ; |xuatxung|Add0~22              ; cout             ;
-; |xuatxung|Add2~25      ; |xuatxung|Add2~25              ; combout          ;
-; |xuatxung|Add2~25      ; |xuatxung|Add2~27              ; cout0            ;
-; |xuatxung|Add2~25      ; |xuatxung|Add2~27COUT1_60      ; cout1            ;
 ; |xuatxung|Add0~25      ; |xuatxung|Add0~25              ; combout          ;
 ; |xuatxung|Add0~25      ; |xuatxung|Add0~27              ; cout0            ;
-; |xuatxung|Add0~25      ; |xuatxung|Add0~27COUT1_60      ; cout1            ;
-; |xuatxung|Add2~30      ; |xuatxung|Add2~30              ; combout          ;
-; |xuatxung|Add2~30      ; |xuatxung|Add2~32              ; cout0            ;
-; |xuatxung|Add2~30      ; |xuatxung|Add2~32COUT1_58      ; cout1            ;
-; |xuatxung|LessThan1~32 ; |xuatxung|LessThan1~32         ; cout0            ;
-; |xuatxung|LessThan1~32 ; |xuatxung|LessThan1~32COUT1_50 ; cout1            ;
+; |xuatxung|Add0~25      ; |xuatxung|Add0~27COUT1_56      ; cout1            ;
 ; |xuatxung|Add0~30      ; |xuatxung|Add0~30              ; combout          ;
 ; |xuatxung|Add0~30      ; |xuatxung|Add0~32              ; cout0            ;
 ; |xuatxung|Add0~30      ; |xuatxung|Add0~32COUT1_58      ; cout1            ;
-; |xuatxung|Add2~35      ; |xuatxung|Add2~35              ; combout          ;
-; |xuatxung|Add2~35      ; |xuatxung|Add2~37              ; cout0            ;
-; |xuatxung|Add2~35      ; |xuatxung|Add2~37COUT1_56      ; cout1            ;
-; |xuatxung|LessThan1~37 ; |xuatxung|LessThan1~37         ; cout0            ;
-; |xuatxung|LessThan1~37 ; |xuatxung|LessThan1~37COUT1_48 ; cout1            ;
 ; |xuatxung|Add0~35      ; |xuatxung|Add0~35              ; combout          ;
-; |xuatxung|Add0~35      ; |xuatxung|Add0~37              ; cout0            ;
-; |xuatxung|Add0~35      ; |xuatxung|Add0~37COUT1_56      ; cout1            ;
-; |xuatxung|LessThan0~37 ; |xuatxung|LessThan0~37         ; cout0            ;
-; |xuatxung|LessThan0~37 ; |xuatxung|LessThan0~37COUT1_48 ; cout1            ;
-; |xuatxung|Add2~40      ; |xuatxung|Add2~40              ; combout          ;
-; |xuatxung|Add2~40      ; |xuatxung|Add2~42              ; cout0            ;
-; |xuatxung|Add2~40      ; |xuatxung|Add2~42COUT1_54      ; cout1            ;
-; |xuatxung|Add0~40      ; |xuatxung|Add0~40              ; combout          ;
-; |xuatxung|Add0~40      ; |xuatxung|Add0~42              ; cout0            ;
-; |xuatxung|Add0~40      ; |xuatxung|Add0~42COUT1_54      ; cout1            ;
+; |xuatxung|LessThan1~7  ; |xuatxung|LessThan1~7          ; cout0            ;
+; |xuatxung|LessThan1~7  ; |xuatxung|LessThan1~7COUT1_58  ; cout1            ;
+; |xuatxung|LessThan0~7  ; |xuatxung|LessThan0~7          ; cout0            ;
+; |xuatxung|LessThan0~7  ; |xuatxung|LessThan0~7COUT1_58  ; cout1            ;
+; |xuatxung|LessThan1~12 ; |xuatxung|LessThan1~12         ; cout0            ;
+; |xuatxung|LessThan1~12 ; |xuatxung|LessThan1~12COUT1_56 ; cout1            ;
+; |xuatxung|LessThan0~12 ; |xuatxung|LessThan0~12         ; cout0            ;
+; |xuatxung|LessThan0~12 ; |xuatxung|LessThan0~12COUT1_56 ; cout1            ;
 ; |xuatxung|T2[7]        ; |xuatxung|T2[7]~corein         ; combout          ;
 ; |xuatxung|T1[7]        ; |xuatxung|T1[7]~corein         ; combout          ;
 ; |xuatxung|T2[6]        ; |xuatxung|T2[6]~corein         ; combout          ;
@@ -268,17 +198,11 @@ The following table displays output ports that do not toggle to 1 during simulat
 ; |xuatxung|T1[1]        ; |xuatxung|T1[1]~corein         ; combout          ;
 ; |xuatxung|T2[0]        ; |xuatxung|T2[0]~corein         ; combout          ;
 ; |xuatxung|T1[0]        ; |xuatxung|T1[0]~corein         ; combout          ;
-; |xuatxung|countT1[2]   ; |xuatxung|countT1[2]           ; padio            ;
-; |xuatxung|countT1[3]   ; |xuatxung|countT1[3]           ; padio            ;
-; |xuatxung|countT1[4]   ; |xuatxung|countT1[4]           ; padio            ;
-; |xuatxung|countT1[5]   ; |xuatxung|countT1[5]           ; padio            ;
-; |xuatxung|countT1[6]   ; |xuatxung|countT1[6]           ; padio            ;
-; |xuatxung|countT1[7]   ; |xuatxung|countT1[7]           ; padio            ;
-; |xuatxung|countT2[3]   ; |xuatxung|countT2[3]           ; padio            ;
-; |xuatxung|countT2[4]   ; |xuatxung|countT2[4]           ; padio            ;
-; |xuatxung|countT2[5]   ; |xuatxung|countT2[5]           ; padio            ;
-; |xuatxung|countT2[6]   ; |xuatxung|countT2[6]           ; padio            ;
-; |xuatxung|countT2[7]   ; |xuatxung|countT2[7]           ; padio            ;
+; |xuatxung|count[3]     ; |xuatxung|count[3]             ; padio            ;
+; |xuatxung|count[4]     ; |xuatxung|count[4]             ; padio            ;
+; |xuatxung|count[5]     ; |xuatxung|count[5]             ; padio            ;
+; |xuatxung|count[6]     ; |xuatxung|count[6]             ; padio            ;
+; |xuatxung|count[7]     ; |xuatxung|count[7]             ; padio            ;
 +------------------------+--------------------------------+------------------+
 
 
@@ -288,93 +212,25 @@ The following table displays output ports that do not toggle to 0 during simulat
 +------------------------+--------------------------------+------------------+
 ; Node Name              ; Output Port Name               ; Output Port Type ;
 +------------------------+--------------------------------+------------------+
-; |xuatxung|Add2~0       ; |xuatxung|Add2~0               ; combout          ;
-; |xuatxung|Add0~0       ; |xuatxung|Add0~0               ; combout          ;
-; |xuatxung|Add1~11      ; |xuatxung|Add1~13              ; cout0            ;
-; |xuatxung|Add1~11      ; |xuatxung|Add1~13COUT1_53      ; cout1            ;
-; |xuatxung|Add1~16      ; |xuatxung|Add1~16              ; combout          ;
-; |xuatxung|Add1~16      ; |xuatxung|Add1~18              ; cout0            ;
-; |xuatxung|Add1~16      ; |xuatxung|Add1~18COUT1_55      ; cout1            ;
-; |xuatxung|Add1~21      ; |xuatxung|Add1~21              ; combout          ;
-; |xuatxung|Add1~21      ; |xuatxung|Add1~23              ; cout             ;
-; |xuatxung|Add1~26      ; |xuatxung|Add1~26              ; combout          ;
-; |xuatxung|Add1~26      ; |xuatxung|Add1~28              ; cout0            ;
-; |xuatxung|Add1~26      ; |xuatxung|Add1~28COUT1_57      ; cout1            ;
-; |xuatxung|Add1~31      ; |xuatxung|Add1~31              ; combout          ;
-; |xuatxung|Add1~31      ; |xuatxung|Add1~33              ; cout0            ;
-; |xuatxung|Add1~31      ; |xuatxung|Add1~33COUT1_59      ; cout1            ;
-; |xuatxung|Add1~36      ; |xuatxung|Add1~36              ; combout          ;
-; |xuatxung|Add3~15      ; |xuatxung|Add3~17              ; cout0            ;
-; |xuatxung|Add3~15      ; |xuatxung|Add3~17COUT1_54      ; cout1            ;
-; |xuatxung|Add3~20      ; |xuatxung|Add3~20              ; combout          ;
-; |xuatxung|Add3~20      ; |xuatxung|Add3~22              ; cout             ;
-; |xuatxung|Add3~25      ; |xuatxung|Add3~25              ; combout          ;
-; |xuatxung|Add3~25      ; |xuatxung|Add3~27              ; cout0            ;
-; |xuatxung|Add3~25      ; |xuatxung|Add3~27COUT1_56      ; cout1            ;
-; |xuatxung|Add3~30      ; |xuatxung|Add3~30              ; combout          ;
-; |xuatxung|Add3~30      ; |xuatxung|Add3~32              ; cout0            ;
-; |xuatxung|Add3~30      ; |xuatxung|Add3~32COUT1_58      ; cout1            ;
-; |xuatxung|Add3~35      ; |xuatxung|Add3~35              ; combout          ;
-; |xuatxung|Add2~5       ; |xuatxung|Add2~5               ; combout          ;
-; |xuatxung|Add2~5       ; |xuatxung|Add2~7               ; cout0            ;
-; |xuatxung|Add2~5       ; |xuatxung|Add2~7COUT1_66       ; cout1            ;
-; |xuatxung|LessThan1~7  ; |xuatxung|LessThan1~7          ; cout0            ;
-; |xuatxung|LessThan1~7  ; |xuatxung|LessThan1~7COUT1_58  ; cout1            ;
-; |xuatxung|Add0~5       ; |xuatxung|Add0~5               ; combout          ;
-; |xuatxung|Add0~5       ; |xuatxung|Add0~7               ; cout0            ;
-; |xuatxung|Add0~5       ; |xuatxung|Add0~7COUT1_66       ; cout1            ;
-; |xuatxung|LessThan0~7  ; |xuatxung|LessThan0~7          ; cout0            ;
-; |xuatxung|LessThan0~7  ; |xuatxung|LessThan0~7COUT1_58  ; cout1            ;
-; |xuatxung|Add2~10      ; |xuatxung|Add2~10              ; combout          ;
-; |xuatxung|Add2~10      ; |xuatxung|Add2~12              ; cout0            ;
-; |xuatxung|Add2~10      ; |xuatxung|Add2~12COUT1_64      ; cout1            ;
-; |xuatxung|LessThan1~12 ; |xuatxung|LessThan1~12         ; cout0            ;
-; |xuatxung|LessThan1~12 ; |xuatxung|LessThan1~12COUT1_56 ; cout1            ;
-; |xuatxung|Add0~10      ; |xuatxung|Add0~10              ; combout          ;
-; |xuatxung|Add0~10      ; |xuatxung|Add0~12              ; cout0            ;
-; |xuatxung|Add0~10      ; |xuatxung|Add0~12COUT1_64      ; cout1            ;
-; |xuatxung|LessThan0~12 ; |xuatxung|LessThan0~12         ; cout0            ;
-; |xuatxung|LessThan0~12 ; |xuatxung|LessThan0~12COUT1_56 ; cout1            ;
-; |xuatxung|Add2~15      ; |xuatxung|Add2~15              ; combout          ;
-; |xuatxung|Add2~15      ; |xuatxung|Add2~17              ; cout0            ;
-; |xuatxung|Add2~15      ; |xuatxung|Add2~17COUT1_62      ; cout1            ;
-; |xuatxung|Add0~15      ; |xuatxung|Add0~15              ; combout          ;
 ; |xuatxung|Add0~15      ; |xuatxung|Add0~17              ; cout0            ;
-; |xuatxung|Add0~15      ; |xuatxung|Add0~17COUT1_62      ; cout1            ;
-; |xuatxung|Add2~20      ; |xuatxung|Add2~20              ; combout          ;
-; |xuatxung|Add2~20      ; |xuatxung|Add2~22              ; cout             ;
+; |xuatxung|Add0~15      ; |xuatxung|Add0~17COUT1_54      ; cout1            ;
 ; |xuatxung|Add0~20      ; |xuatxung|Add0~20              ; combout          ;
 ; |xuatxung|Add0~20      ; |xuatxung|Add0~22              ; cout             ;
-; |xuatxung|Add2~25      ; |xuatxung|Add2~25              ; combout          ;
-; |xuatxung|Add2~25      ; |xuatxung|Add2~27              ; cout0            ;
-; |xuatxung|Add2~25      ; |xuatxung|Add2~27COUT1_60      ; cout1            ;
 ; |xuatxung|Add0~25      ; |xuatxung|Add0~25              ; combout          ;
 ; |xuatxung|Add0~25      ; |xuatxung|Add0~27              ; cout0            ;
-; |xuatxung|Add0~25      ; |xuatxung|Add0~27COUT1_60      ; cout1            ;
-; |xuatxung|Add2~30      ; |xuatxung|Add2~30              ; combout          ;
-; |xuatxung|Add2~30      ; |xuatxung|Add2~32              ; cout0            ;
-; |xuatxung|Add2~30      ; |xuatxung|Add2~32COUT1_58      ; cout1            ;
-; |xuatxung|LessThan1~32 ; |xuatxung|LessThan1~32         ; cout0            ;
-; |xuatxung|LessThan1~32 ; |xuatxung|LessThan1~32COUT1_50 ; cout1            ;
+; |xuatxung|Add0~25      ; |xuatxung|Add0~27COUT1_56      ; cout1            ;
 ; |xuatxung|Add0~30      ; |xuatxung|Add0~30              ; combout          ;
 ; |xuatxung|Add0~30      ; |xuatxung|Add0~32              ; cout0            ;
 ; |xuatxung|Add0~30      ; |xuatxung|Add0~32COUT1_58      ; cout1            ;
-; |xuatxung|Add2~35      ; |xuatxung|Add2~35              ; combout          ;
-; |xuatxung|Add2~35      ; |xuatxung|Add2~37              ; cout0            ;
-; |xuatxung|Add2~35      ; |xuatxung|Add2~37COUT1_56      ; cout1            ;
-; |xuatxung|LessThan1~37 ; |xuatxung|LessThan1~37         ; cout0            ;
-; |xuatxung|LessThan1~37 ; |xuatxung|LessThan1~37COUT1_48 ; cout1            ;
 ; |xuatxung|Add0~35      ; |xuatxung|Add0~35              ; combout          ;
-; |xuatxung|Add0~35      ; |xuatxung|Add0~37              ; cout0            ;
-; |xuatxung|Add0~35      ; |xuatxung|Add0~37COUT1_56      ; cout1            ;
-; |xuatxung|LessThan0~37 ; |xuatxung|LessThan0~37         ; cout0            ;
-; |xuatxung|LessThan0~37 ; |xuatxung|LessThan0~37COUT1_48 ; cout1            ;
-; |xuatxung|Add2~40      ; |xuatxung|Add2~40              ; combout          ;
-; |xuatxung|Add2~40      ; |xuatxung|Add2~42              ; cout0            ;
-; |xuatxung|Add2~40      ; |xuatxung|Add2~42COUT1_54      ; cout1            ;
-; |xuatxung|Add0~40      ; |xuatxung|Add0~40              ; combout          ;
-; |xuatxung|Add0~40      ; |xuatxung|Add0~42              ; cout0            ;
-; |xuatxung|Add0~40      ; |xuatxung|Add0~42COUT1_54      ; cout1            ;
+; |xuatxung|LessThan1~7  ; |xuatxung|LessThan1~7          ; cout0            ;
+; |xuatxung|LessThan1~7  ; |xuatxung|LessThan1~7COUT1_58  ; cout1            ;
+; |xuatxung|LessThan0~7  ; |xuatxung|LessThan0~7          ; cout0            ;
+; |xuatxung|LessThan0~7  ; |xuatxung|LessThan0~7COUT1_58  ; cout1            ;
+; |xuatxung|LessThan1~12 ; |xuatxung|LessThan1~12         ; cout0            ;
+; |xuatxung|LessThan1~12 ; |xuatxung|LessThan1~12COUT1_56 ; cout1            ;
+; |xuatxung|LessThan0~12 ; |xuatxung|LessThan0~12         ; cout0            ;
+; |xuatxung|LessThan0~12 ; |xuatxung|LessThan0~12COUT1_56 ; cout1            ;
 ; |xuatxung|T2[7]        ; |xuatxung|T2[7]~corein         ; combout          ;
 ; |xuatxung|T1[7]        ; |xuatxung|T1[7]~corein         ; combout          ;
 ; |xuatxung|T2[6]        ; |xuatxung|T2[6]~corein         ; combout          ;
@@ -391,17 +247,11 @@ The following table displays output ports that do not toggle to 0 during simulat
 ; |xuatxung|T1[1]        ; |xuatxung|T1[1]~corein         ; combout          ;
 ; |xuatxung|T2[0]        ; |xuatxung|T2[0]~corein         ; combout          ;
 ; |xuatxung|T1[0]        ; |xuatxung|T1[0]~corein         ; combout          ;
-; |xuatxung|countT1[2]   ; |xuatxung|countT1[2]           ; padio            ;
-; |xuatxung|countT1[3]   ; |xuatxung|countT1[3]           ; padio            ;
-; |xuatxung|countT1[4]   ; |xuatxung|countT1[4]           ; padio            ;
-; |xuatxung|countT1[5]   ; |xuatxung|countT1[5]           ; padio            ;
-; |xuatxung|countT1[6]   ; |xuatxung|countT1[6]           ; padio            ;
-; |xuatxung|countT1[7]   ; |xuatxung|countT1[7]           ; padio            ;
-; |xuatxung|countT2[3]   ; |xuatxung|countT2[3]           ; padio            ;
-; |xuatxung|countT2[4]   ; |xuatxung|countT2[4]           ; padio            ;
-; |xuatxung|countT2[5]   ; |xuatxung|countT2[5]           ; padio            ;
-; |xuatxung|countT2[6]   ; |xuatxung|countT2[6]           ; padio            ;
-; |xuatxung|countT2[7]   ; |xuatxung|countT2[7]           ; padio            ;
+; |xuatxung|count[3]     ; |xuatxung|count[3]             ; padio            ;
+; |xuatxung|count[4]     ; |xuatxung|count[4]             ; padio            ;
+; |xuatxung|count[5]     ; |xuatxung|count[5]             ; padio            ;
+; |xuatxung|count[6]     ; |xuatxung|count[6]             ; padio            ;
+; |xuatxung|count[7]     ; |xuatxung|count[7]             ; padio            ;
 +------------------------+--------------------------------+------------------+
 
 
@@ -418,18 +268,18 @@ The following table displays output ports that do not toggle to 0 during simulat
 Info: *******************************************************************
 Info: Running Quartus II Simulator
     Info: Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
-    Info: Processing started: Tue Dec 30 21:30:42 2025
+    Info: Processing started: Tue Dec 30 21:46:42 2025
 Info: Command: quartus_sim --read_settings_files=on --write_settings_files=off xuatxung -c xuatxung
 Info: Using vector source file "C:/Users/SigmaWolf/Documents/HCMUT/HK251/HthongDkhienNhung/FinalExamRevise/CodeVerilog/HK242/xuatxung.vwf"
 Info: Option to preserve fewer signal transitions to reduce memory requirements is enabled
     Info: Simulation has been partitioned into sub-simulations according to the maximum transition count determined by the engine. Transitions from memory will be flushed out to disk at the end of each sub-simulation to reduce memory requirements.
 Info: Simulation partitioned into 1 sub-simulations
-Info: Simulation coverage is      28.75 %
-Info: Number of transitions in simulation is 200503
+Info: Simulation coverage is      52.38 %
+Info: Number of transitions in simulation is 200725
 Info: Quartus II Simulator was successful. 0 errors, 0 warnings
     Info: Peak virtual memory: 157 megabytes
-    Info: Processing ended: Tue Dec 30 21:30:45 2025
-    Info: Elapsed time: 00:00:03
+    Info: Processing ended: Tue Dec 30 21:46:44 2025
+    Info: Elapsed time: 00:00:02
     Info: Total CPU time (on all processors): 00:00:03
 
 

@@ -16,7 +16,7 @@
 ## PROGRAM "Quartus II"
 ## VERSION "Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition"
 
-## DATE "12/30/2025 21:30:20"
+## DATE "12/30/2025 21:43:47"
 
 ## 
 ## Device: Altera EPM1270T144C5 Package TQFP144
@@ -80,22 +80,14 @@ set_propagated_clock [all_clocks]
 
 ## Start Output pin capacitance definition ##
 set_load -pin_load 10 [get_ports { PulseOut } ]
-set_load -pin_load 10 [get_ports { countT1[0] } ]
-set_load -pin_load 10 [get_ports { countT1[1] } ]
-set_load -pin_load 10 [get_ports { countT1[2] } ]
-set_load -pin_load 10 [get_ports { countT1[3] } ]
-set_load -pin_load 10 [get_ports { countT1[4] } ]
-set_load -pin_load 10 [get_ports { countT1[5] } ]
-set_load -pin_load 10 [get_ports { countT1[6] } ]
-set_load -pin_load 10 [get_ports { countT1[7] } ]
-set_load -pin_load 10 [get_ports { countT2[0] } ]
-set_load -pin_load 10 [get_ports { countT2[1] } ]
-set_load -pin_load 10 [get_ports { countT2[2] } ]
-set_load -pin_load 10 [get_ports { countT2[3] } ]
-set_load -pin_load 10 [get_ports { countT2[4] } ]
-set_load -pin_load 10 [get_ports { countT2[5] } ]
-set_load -pin_load 10 [get_ports { countT2[6] } ]
-set_load -pin_load 10 [get_ports { countT2[7] } ]
+set_load -pin_load 10 [get_ports { count[0] } ]
+set_load -pin_load 10 [get_ports { count[1] } ]
+set_load -pin_load 10 [get_ports { count[2] } ]
+set_load -pin_load 10 [get_ports { count[3] } ]
+set_load -pin_load 10 [get_ports { count[4] } ]
+set_load -pin_load 10 [get_ports { count[5] } ]
+set_load -pin_load 10 [get_ports { count[6] } ]
+set_load -pin_load 10 [get_ports { count[7] } ]
 ## End Output pin capacitance definition ##
 
 ## Start clock uncertainty definition ##

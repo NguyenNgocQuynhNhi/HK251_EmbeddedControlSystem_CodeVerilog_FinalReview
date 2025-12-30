@@ -3,50 +3,41 @@ module xuatxung (
     input PulseIn,
     input [7:0] T1, T2,
     output reg PulseOut = 0,
-    output reg [7:0] countT1 = 8'h00,
-    output reg [7:0] countT2 = 8'h00
+    output reg [7:0] count = 0 // Ch? c?n 1 b? d?m dùng chung cho ti?t ki?m tài nguyên
 );
 
     reg prePulseIn = 0;
-    reg [1:0] state = 2'b00; // 00: IDLE, 01: WAIT_T1, 10: PULSE_T2
+    reg [1:0] state = 0; // 0: IDLE, 1: WAIT_T1, 2: PULSE_T2
 
     always @(posedge clk) begin
-        // Cap nhat tín hieu de phát hien canh lên
-        prePulseIn <= PulseIn;
-        
+        prePulseIn <= PulseIn; // Luu tr?ng thái cu d? b?t c?nh lên
+
         case (state)
-            2'b00: begin // Trang thái nghi (IDLE)
+            0: begin // Tr?ng thái ch? c?nh lên
                 PulseOut <= 0;
-                countT1 <= 0;
-                countT2 <= 0;
-                // Phát hien canh lên
-                if (prePulseIn == 0 && PulseIn == 1) begin
-                    state <= 2'b01; // Chuyen sang doi T1
-                end
+                count <= 1; // Kh?i t?o b? d?m t? 1
+                if (prePulseIn == 0 && PulseIn == 1) 
+                    state <= 1;
             end
 
-            2'b01: begin // Ðang dem thoi gian tre T1
-                if (countT1 < T1 - 1) begin
-                    countT1 <= countT1 + 1;
+            1: begin // Ð?m th?i gian tr? T1
+                if (count < T1) begin
+                    count <= count + 1;
                 end else begin
-                    countT1 <= 0;
-                    state <= 2'b10; // Ðã du T1, chuyen sang xuat xung T2
+                    count <= 1; // Reset d? d?m cho T2
+                    state <= 2;
                 end
             end
 
-            2'b10: begin // Ðang xuat xung muc 1 (T2)
+            2: begin // Xu?t xung T2
                 PulseOut <= 1;
-                if (countT2 < T2 - 1) begin
-                    countT2 <= countT2 + 1;
+                if (count < T2) begin
+                    count <= count + 1;
                 end else begin
-                    countT2 <= 0;
                     PulseOut <= 0;
-                    state <= 2'b00; // Xong nhiem vu, quay ve IDLE
+                    state <= 0; // Quay v? ch? xung ti?p theo
                 end
             end
-            
-            default: state <= 2'b00;
         endcase
     end
-    
 endmodule

@@ -24,7 +24,7 @@
 (DELAYFILE
   (SDFVERSION "2.1")
   (DESIGN "xuatxung")
-  (DATE "12/30/2025 21:30:20")
+  (DATE "12/30/2025 21:43:47")
   (VENDOR "Altera")
   (PROGRAM "Quartus II")
   (VERSION "Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition")
@@ -37,6 +37,45 @@
     (DELAY
       (ABSOLUTE
         (IOPATH padio combout (1163:1163:1163) (1163:1163:1163))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_io")
+    (INSTANCE PulseIn\~I)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (1132:1132:1132) (1132:1132:1132))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_io")
+    (INSTANCE T2\[7\]\~I)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (1132:1132:1132) (1132:1132:1132))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE Add0\~0.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2633:2633:2633) (2633:2633:2633))
+        (IOPATH dataa combout (914:914:914) (914:914:914))
+        (IOPATH dataa cout0 (978:978:978) (978:978:978))
+        (IOPATH dataa cout1 (973:973:973) (973:973:973))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_io")
+    (INSTANCE T1\[7\]\~I)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH padio combout (1132:1132:1132) (1132:1132:1132))
       )
     )
   )
@@ -87,43 +126,29 @@
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add0\~40.lecomb)
+    (INSTANCE LessThan0\~37.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (3287:3287:3287) (3287:3287:3287))
-        (IOPATH datab combout (740:740:740) (740:740:740))
+        (PORT dataa (2739:2739:2739) (2739:2739:2739))
+        (PORT datab (2617:2617:2617) (2617:2617:2617))
+        (IOPATH dataa cout0 (978:978:978) (978:978:978))
         (IOPATH datab cout0 (747:747:747) (747:747:747))
+        (IOPATH dataa cout1 (973:973:973) (973:973:973))
         (IOPATH datab cout1 (743:743:743) (743:743:743))
       )
     )
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add0\~35.lecomb)
+    (INSTANCE LessThan0\~32.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (3676:3676:3676) (3676:3676:3676))
-        (IOPATH dataa combout (914:914:914) (914:914:914))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
+        (PORT dataa (2663:2663:2663) (2663:2663:2663))
+        (PORT datab (3159:3159:3159) (3159:3159:3159))
         (IOPATH dataa cout0 (978:978:978) (978:978:978))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH dataa cout1 (973:973:973) (973:973:973))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add0\~30.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (2127:2127:2127) (2127:2127:2127))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
         (IOPATH datab cout0 (747:747:747) (747:747:747))
         (IOPATH cin0 cout0 (123:123:123) (123:123:123))
+        (IOPATH dataa cout1 (973:973:973) (973:973:973))
         (IOPATH datab cout1 (743:743:743) (743:743:743))
         (IOPATH cin1 cout1 (111:111:111) (111:111:111))
       )
@@ -131,41 +156,47 @@
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add0\~25.lecomb)
+    (INSTANCE LessThan0\~27.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (2100:2100:2100) (2100:2100:2100))
-        (IOPATH dataa combout (914:914:914) (914:914:914))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
+        (PORT dataa (3170:3170:3170) (3170:3170:3170))
+        (PORT datab (4633:4633:4633) (4633:4633:4633))
         (IOPATH dataa cout0 (978:978:978) (978:978:978))
+        (IOPATH datab cout0 (747:747:747) (747:747:747))
         (IOPATH cin0 cout0 (123:123:123) (123:123:123))
         (IOPATH dataa cout1 (973:973:973) (973:973:973))
+        (IOPATH datab cout1 (743:743:743) (743:743:743))
         (IOPATH cin1 cout1 (111:111:111) (111:111:111))
       )
     )
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add0\~20.lecomb)
+    (INSTANCE LessThan0\~22.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (2729:2729:2729) (2729:2729:2729))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
+        (PORT dataa (2649:2649:2649) (2649:2649:2649))
+        (PORT datab (3399:3399:3399) (3399:3399:3399))
+        (IOPATH dataa cout0 (978:978:978) (978:978:978))
+        (IOPATH datab cout0 (747:747:747) (747:747:747))
+        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
+        (IOPATH dataa cout1 (973:973:973) (973:973:973))
+        (IOPATH datab cout1 (743:743:743) (743:743:743))
+        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE LessThan0\~17.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2074:2074:2074) (2074:2074:2074))
+        (PORT datab (3301:3301:3301) (3301:3301:3301))
+        (IOPATH dataa cout (1077:1077:1077) (1077:1077:1077))
         (IOPATH datab cout (954:954:954) (954:954:954))
         (IOPATH cin0 cout (261:261:261) (261:261:261))
         (IOPATH cin1 cout (252:252:252) (252:252:252))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_io")
-    (INSTANCE T1\[7\]\~I)
-    (DELAY
-      (ABSOLUTE
-        (IOPATH padio combout (1132:1132:1132) (1132:1132:1132))
       )
     )
   )
@@ -179,6 +210,130 @@
     )
   )
   (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE Selector6\~0.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2619:2619:2619) (2619:2619:2619))
+        (PORT datab (719:719:719) (719:719:719))
+        (PORT datac (1898:1898:1898) (1898:1898:1898))
+        (PORT datad (2677:2677:2677) (2677:2677:2677))
+        (IOPATH dataa combout (914:914:914) (914:914:914))
+        (IOPATH datab combout (740:740:740) (740:740:740))
+        (IOPATH datac combout (511:511:511) (511:511:511))
+        (IOPATH datad combout (200:200:200) (200:200:200))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE Add0\~25.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1835:1835:1835) (1835:1835:1835))
+        (IOPATH datab combout (740:740:740) (740:740:740))
+        (IOPATH cin combout (975:975:975) (975:975:975))
+        (IOPATH datab cout0 (747:747:747) (747:747:747))
+        (IOPATH datab cout1 (743:743:743) (743:743:743))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE count\[5\]\~reg0.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (895:895:895) (895:895:895))
+        (PORT datab (707:707:707) (707:707:707))
+        (PORT datac (1774:1774:1774) (1774:1774:1774))
+        (PORT datad (1863:1863:1863) (1863:1863:1863))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
+        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
+        (IOPATH datad regin (591:591:591) (591:591:591))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "AND2")
+    (INSTANCE count\[5\]\~reg0.regin_datac)
+    (DELAY
+      (ABSOLUTE
+        (PORT IN2 (2578:2578:2578) (2578:2578:2578))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_lcell_register")
+    (INSTANCE count\[5\]\~reg0.lereg)
+    (DELAY
+      (ABSOLUTE
+        (PORT aclr (1372:1372:1372) (1372:1372:1372))
+        (PORT clk (2656:2656:2656) (2656:2656:2656))
+        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
+        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE Add0\~30.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (913:913:913) (913:913:913))
+        (IOPATH datab combout (740:740:740) (740:740:740))
+        (IOPATH cin combout (975:975:975) (975:975:975))
+        (IOPATH cin0 combout (815:815:815) (815:815:815))
+        (IOPATH cin1 combout (804:804:804) (804:804:804))
+        (IOPATH datab cout0 (747:747:747) (747:747:747))
+        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
+        (IOPATH datab cout1 (743:743:743) (743:743:743))
+        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE count\[6\]\~reg0.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (692:692:692) (692:692:692))
+        (PORT datab (911:911:911) (911:911:911))
+        (PORT datac (1727:1727:1727) (1727:1727:1727))
+        (PORT datad (2413:2413:2413) (2413:2413:2413))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
+        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
+        (IOPATH datad regin (591:591:591) (591:591:591))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "AND2")
+    (INSTANCE count\[6\]\~reg0.regin_datac)
+    (DELAY
+      (ABSOLUTE
+        (PORT IN2 (2531:2531:2531) (2531:2531:2531))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_lcell_register")
+    (INSTANCE count\[6\]\~reg0.lereg)
+    (DELAY
+      (ABSOLUTE
+        (PORT aclr (1372:1372:1372) (1372:1372:1372))
+        (PORT clk (2656:2656:2656) (2656:2656:2656))
+        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
+        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
+    )
+  )
+  (CELL
     (CELLTYPE "maxii_io")
     (INSTANCE T1\[5\]\~I)
     (DELAY
@@ -189,32 +344,102 @@
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add0\~15.lecomb)
+    (INSTANCE LessThan0\~12.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (2608:2608:2608) (2608:2608:2608))
-        (IOPATH dataa combout (914:914:914) (914:914:914))
-        (IOPATH cin combout (975:975:975) (975:975:975))
+        (PORT dataa (897:897:897) (897:897:897))
+        (PORT datab (3926:3926:3926) (3926:3926:3926))
         (IOPATH dataa cout0 (978:978:978) (978:978:978))
+        (IOPATH datab cout0 (747:747:747) (747:747:747))
         (IOPATH dataa cout1 (973:973:973) (973:973:973))
+        (IOPATH datab cout1 (743:743:743) (743:743:743))
       )
     )
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add0\~10.lecomb)
+    (INSTANCE LessThan0\~7.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (3295:3295:3295) (3295:3295:3295))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin combout (975:975:975) (975:975:975))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
+        (PORT dataa (2600:2600:2600) (2600:2600:2600))
+        (PORT datab (1858:1858:1858) (1858:1858:1858))
+        (IOPATH dataa cout0 (978:978:978) (978:978:978))
         (IOPATH datab cout0 (747:747:747) (747:747:747))
         (IOPATH cin0 cout0 (123:123:123) (123:123:123))
+        (IOPATH dataa cout1 (973:973:973) (973:973:973))
         (IOPATH datab cout1 (743:743:743) (743:743:743))
         (IOPATH cin1 cout1 (111:111:111) (111:111:111))
       )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE LessThan0\~0.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1864:1864:1864) (1864:1864:1864))
+        (PORT datad (3953:3953:3953) (3953:3953:3953))
+        (IOPATH datab combout (740:740:740) (740:740:740))
+        (IOPATH datad combout (200:200:200) (200:200:200))
+        (IOPATH cin combout (975:975:975) (975:975:975))
+        (IOPATH cin0 combout (815:815:815) (815:815:815))
+        (IOPATH cin1 combout (804:804:804) (804:804:804))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE Selector8\~0.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (3120:3120:3120) (3120:3120:3120))
+        (PORT datab (1394:1394:1394) (1394:1394:1394))
+        (PORT datac (2560:2560:2560) (2560:2560:2560))
+        (PORT datad (1732:1732:1732) (1732:1732:1732))
+        (IOPATH dataa combout (914:914:914) (914:914:914))
+        (IOPATH datab combout (740:740:740) (740:740:740))
+        (IOPATH datac combout (511:511:511) (511:511:511))
+        (IOPATH datad combout (200:200:200) (200:200:200))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE count\[0\]\~reg0.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2589:2589:2589) (2589:2589:2589))
+        (PORT datab (2371:2371:2371) (2371:2371:2371))
+        (PORT datac (3025:3025:3025) (3025:3025:3025))
+        (PORT datad (2402:2402:2402) (2402:2402:2402))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
+        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
+        (IOPATH datad regin (591:591:591) (591:591:591))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "AND2")
+    (INSTANCE count\[0\]\~reg0.regin_datac)
+    (DELAY
+      (ABSOLUTE
+        (PORT IN2 (3829:3829:3829) (3829:3829:3829))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_lcell_register")
+    (INSTANCE count\[0\]\~reg0.lereg)
+    (DELAY
+      (ABSOLUTE
+        (PORT aclr (1372:1372:1372) (1372:1372:1372))
+        (PORT clk (2656:2656:2656) (2656:2656:2656))
+        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
+        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
@@ -222,9 +447,8 @@
     (INSTANCE Add0\~5.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (3045:3045:3045) (3045:3045:3045))
+        (PORT datab (3232:3232:3232) (3232:3232:3232))
         (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin combout (975:975:975) (975:975:975))
         (IOPATH cin0 combout (815:815:815) (815:815:815))
         (IOPATH cin1 combout (804:804:804) (804:804:804))
         (IOPATH datab cout0 (747:747:747) (747:747:747))
@@ -236,13 +460,257 @@
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add0\~0.lecomb)
+    (INSTANCE count\[1\]\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
+        (PORT dataa (892:892:892) (892:892:892))
+        (PORT datab (2424:2424:2424) (2424:2424:2424))
+        (PORT datac (2499:2499:2499) (2499:2499:2499))
+        (PORT datad (2383:2383:2383) (2383:2383:2383))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
+        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
+        (IOPATH datad regin (591:591:591) (591:591:591))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "AND2")
+    (INSTANCE count\[1\]\~reg0.regin_datac)
+    (DELAY
+      (ABSOLUTE
+        (PORT IN2 (3303:3303:3303) (3303:3303:3303))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_lcell_register")
+    (INSTANCE count\[1\]\~reg0.lereg)
+    (DELAY
+      (ABSOLUTE
+        (PORT aclr (1372:1372:1372) (1372:1372:1372))
+        (PORT clk (2656:2656:2656) (2656:2656:2656))
+        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
+        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE Add0\~10.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2666:2666:2666) (2666:2666:2666))
+        (IOPATH dataa combout (914:914:914) (914:914:914))
+        (IOPATH cin0 combout (815:815:815) (815:815:815))
+        (IOPATH cin1 combout (804:804:804) (804:804:804))
+        (IOPATH dataa cout0 (978:978:978) (978:978:978))
+        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
+        (IOPATH dataa cout1 (973:973:973) (973:973:973))
+        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE count\[2\]\~reg0.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2854:2854:2854) (2854:2854:2854))
+        (PORT datab (910:910:910) (910:910:910))
+        (PORT datac (2504:2504:2504) (2504:2504:2504))
+        (PORT datad (2384:2384:2384) (2384:2384:2384))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
+        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
+        (IOPATH datad regin (591:591:591) (591:591:591))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "AND2")
+    (INSTANCE count\[2\]\~reg0.regin_datac)
+    (DELAY
+      (ABSOLUTE
+        (PORT IN2 (3308:3308:3308) (3308:3308:3308))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_lcell_register")
+    (INSTANCE count\[2\]\~reg0.lereg)
+    (DELAY
+      (ABSOLUTE
+        (PORT aclr (1372:1372:1372) (1372:1372:1372))
+        (PORT clk (2656:2656:2656) (2656:2656:2656))
+        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
+        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE Add0\~15.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2747:2747:2747) (2747:2747:2747))
+        (IOPATH dataa combout (914:914:914) (914:914:914))
+        (IOPATH cin0 combout (815:815:815) (815:815:815))
+        (IOPATH cin1 combout (804:804:804) (804:804:804))
+        (IOPATH dataa cout0 (978:978:978) (978:978:978))
+        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
+        (IOPATH dataa cout1 (973:973:973) (973:973:973))
+        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE count\[3\]\~reg0.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (893:893:893) (893:893:893))
+        (PORT datab (2491:2491:2491) (2491:2491:2491))
+        (PORT datac (2445:2445:2445) (2445:2445:2445))
+        (PORT datad (2376:2376:2376) (2376:2376:2376))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
+        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
+        (IOPATH datad regin (591:591:591) (591:591:591))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "AND2")
+    (INSTANCE count\[3\]\~reg0.regin_datac)
+    (DELAY
+      (ABSOLUTE
+        (PORT IN2 (3249:3249:3249) (3249:3249:3249))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_lcell_register")
+    (INSTANCE count\[3\]\~reg0.lereg)
+    (DELAY
+      (ABSOLUTE
+        (PORT aclr (1372:1372:1372) (1372:1372:1372))
+        (PORT clk (2656:2656:2656) (2656:2656:2656))
+        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
+        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE Add0\~20.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (2058:2058:2058) (2058:2058:2058))
+        (IOPATH datab combout (740:740:740) (740:740:740))
+        (IOPATH cin0 combout (815:815:815) (815:815:815))
+        (IOPATH cin1 combout (804:804:804) (804:804:804))
+        (IOPATH datab cout (954:954:954) (954:954:954))
+        (IOPATH cin0 cout (261:261:261) (261:261:261))
+        (IOPATH cin1 cout (252:252:252) (252:252:252))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE count\[4\]\~reg0.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1656:1656:1656) (1656:1656:1656))
+        (PORT datab (891:891:891) (891:891:891))
+        (PORT datac (1184:1184:1184) (1184:1184:1184))
+        (PORT datad (1850:1850:1850) (1850:1850:1850))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
+        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
+        (IOPATH datad regin (591:591:591) (591:591:591))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "AND2")
+    (INSTANCE count\[4\]\~reg0.regin_datac)
+    (DELAY
+      (ABSOLUTE
+        (PORT IN2 (1988:1988:1988) (1988:1988:1988))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_lcell_register")
+    (INSTANCE count\[4\]\~reg0.lereg)
+    (DELAY
+      (ABSOLUTE
+        (PORT aclr (1372:1372:1372) (1372:1372:1372))
+        (PORT clk (2656:2656:2656) (2656:2656:2656))
+        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
+        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE Add0\~35.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (916:916:916) (916:916:916))
+        (IOPATH datad combout (200:200:200) (200:200:200))
         (IOPATH cin combout (975:975:975) (975:975:975))
         (IOPATH cin0 combout (815:815:815) (815:815:815))
         (IOPATH cin1 combout (804:804:804) (804:804:804))
       )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE count\[7\]\~reg0.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (895:895:895) (895:895:895))
+        (PORT datab (2412:2412:2412) (2412:2412:2412))
+        (PORT datac (766:766:766) (766:766:766))
+        (PORT datad (1695:1695:1695) (1695:1695:1695))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
+        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
+        (IOPATH datad regin (591:591:591) (591:591:591))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "AND2")
+    (INSTANCE count\[7\]\~reg0.regin_datac)
+    (DELAY
+      (ABSOLUTE
+        (PORT IN2 (1570:1570:1570) (1570:1570:1570))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_lcell_register")
+    (INSTANCE count\[7\]\~reg0.lereg)
+    (DELAY
+      (ABSOLUTE
+        (PORT aclr (1372:1372:1372) (1372:1372:1372))
+        (PORT clk (2656:2656:2656) (2656:2656:2656))
+        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
+        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
     )
   )
   (CELL
@@ -292,27 +760,29 @@
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add2\~40.lecomb)
+    (INSTANCE LessThan1\~37.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (2121:2121:2121) (2121:2121:2121))
-        (IOPATH dataa combout (914:914:914) (914:914:914))
+        (PORT dataa (1996:1996:1996) (1996:1996:1996))
+        (PORT datab (2408:2408:2408) (2408:2408:2408))
         (IOPATH dataa cout0 (978:978:978) (978:978:978))
+        (IOPATH datab cout0 (747:747:747) (747:747:747))
         (IOPATH dataa cout1 (973:973:973) (973:973:973))
+        (IOPATH datab cout1 (743:743:743) (743:743:743))
       )
     )
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add2\~35.lecomb)
+    (INSTANCE LessThan1\~32.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (2146:2146:2146) (2146:2146:2146))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
+        (PORT dataa (3273:3273:3273) (3273:3273:3273))
+        (PORT datab (2154:2154:2154) (2154:2154:2154))
+        (IOPATH dataa cout0 (978:978:978) (978:978:978))
         (IOPATH datab cout0 (747:747:747) (747:747:747))
         (IOPATH cin0 cout0 (123:123:123) (123:123:123))
+        (IOPATH dataa cout1 (973:973:973) (973:973:973))
         (IOPATH datab cout1 (743:743:743) (743:743:743))
         (IOPATH cin1 cout1 (111:111:111) (111:111:111))
       )
@@ -320,15 +790,15 @@
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add2\~30.lecomb)
+    (INSTANCE LessThan1\~27.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (2140:2140:2140) (2140:2140:2140))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
+        (PORT dataa (2000:2000:2000) (2000:2000:2000))
+        (PORT datab (3474:3474:3474) (3474:3474:3474))
+        (IOPATH dataa cout0 (978:978:978) (978:978:978))
         (IOPATH datab cout0 (747:747:747) (747:747:747))
         (IOPATH cin0 cout0 (123:123:123) (123:123:123))
+        (IOPATH dataa cout1 (973:973:973) (973:973:973))
         (IOPATH datab cout1 (743:743:743) (743:743:743))
         (IOPATH cin1 cout1 (111:111:111) (111:111:111))
       )
@@ -336,15 +806,15 @@
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add2\~25.lecomb)
+    (INSTANCE LessThan1\~22.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (2712:2712:2712) (2712:2712:2712))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
+        (PORT dataa (2130:2130:2130) (2130:2130:2130))
+        (PORT datab (2622:2622:2622) (2622:2622:2622))
+        (IOPATH dataa cout0 (978:978:978) (978:978:978))
         (IOPATH datab cout0 (747:747:747) (747:747:747))
         (IOPATH cin0 cout0 (123:123:123) (123:123:123))
+        (IOPATH dataa cout1 (973:973:973) (973:973:973))
         (IOPATH datab cout1 (743:743:743) (743:743:743))
         (IOPATH cin1 cout1 (111:111:111) (111:111:111))
       )
@@ -352,25 +822,15 @@
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add2\~20.lecomb)
+    (INSTANCE LessThan1\~17.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (2742:2742:2742) (2742:2742:2742))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
+        (PORT dataa (2517:2517:2517) (2517:2517:2517))
+        (PORT datab (2081:2081:2081) (2081:2081:2081))
+        (IOPATH dataa cout (1077:1077:1077) (1077:1077:1077))
         (IOPATH datab cout (954:954:954) (954:954:954))
         (IOPATH cin0 cout (261:261:261) (261:261:261))
         (IOPATH cin1 cout (252:252:252) (252:252:252))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_io")
-    (INSTANCE T2\[7\]\~I)
-    (DELAY
-      (ABSOLUTE
-        (IOPATH padio combout (1132:1132:1132) (1132:1132:1132))
       )
     )
   )
@@ -394,589 +854,11 @@
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add2\~15.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (3703:3703:3703) (3703:3703:3703))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin combout (975:975:975) (975:975:975))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add2\~10.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (2738:2738:2738) (2738:2738:2738))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin combout (975:975:975) (975:975:975))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add2\~5.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (2141:2141:2141) (2141:2141:2141))
-        (IOPATH dataa combout (914:914:914) (914:914:914))
-        (IOPATH cin combout (975:975:975) (975:975:975))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-        (IOPATH dataa cout0 (978:978:978) (978:978:978))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH dataa cout1 (973:973:973) (973:973:973))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add2\~0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (IOPATH cin combout (975:975:975) (975:975:975))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Selector0\~0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (2396:2396:2396) (2396:2396:2396))
-        (PORT datab (1371:1371:1371) (1371:1371:1371))
-        (PORT datad (1769:1769:1769) (1769:1769:1769))
-        (IOPATH dataa combout (914:914:914) (914:914:914))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH datad combout (200:200:200) (200:200:200))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add3\~0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (2105:2105:2105) (2105:2105:2105))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT2\[0\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (960:960:960) (960:960:960))
-        (PORT datab (927:927:927) (927:927:927))
-        (PORT datac (2550:2550:2550) (2550:2550:2550))
-        (PORT datad (305:305:305) (305:305:305))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT2\[0\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (3354:3354:3354) (3354:3354:3354))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT2\[0\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add3\~5.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (2074:2074:2074) (2074:2074:2074))
-        (IOPATH dataa combout (914:914:914) (914:914:914))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-        (IOPATH dataa cout0 (978:978:978) (978:978:978))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH dataa cout1 (973:973:973) (973:973:973))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT2\[1\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (873:873:873) (873:873:873))
-        (PORT datab (783:783:783) (783:783:783))
-        (PORT datac (1862:1862:1862) (1862:1862:1862))
-        (PORT datad (985:985:985) (985:985:985))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT2\[1\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2666:2666:2666) (2666:2666:2666))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT2\[1\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add3\~10.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (2087:2087:2087) (2087:2087:2087))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT2\[2\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (971:971:971) (971:971:971))
-        (PORT datab (2349:2349:2349) (2349:2349:2349))
-        (PORT datac (830:830:830) (830:830:830))
-        (PORT datad (1355:1355:1355) (1355:1355:1355))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT2\[2\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (1634:1634:1634) (1634:1634:1634))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT2\[2\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add3\~15.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (3224:3224:3224) (3224:3224:3224))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT2\[3\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (961:961:961) (961:961:961))
-        (PORT datab (774:774:774) (774:774:774))
-        (PORT datac (3094:3094:3094) (3094:3094:3094))
-        (PORT datad (1965:1965:1965) (1965:1965:1965))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT2\[3\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (3898:3898:3898) (3898:3898:3898))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT2\[3\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add3\~20.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (2744:2744:2744) (2744:2744:2744))
-        (IOPATH dataa combout (914:914:914) (914:914:914))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-        (IOPATH dataa cout (1077:1077:1077) (1077:1077:1077))
-        (IOPATH cin0 cout (261:261:261) (261:261:261))
-        (IOPATH cin1 cout (252:252:252) (252:252:252))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT2\[4\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (2025:2025:2025) (2025:2025:2025))
-        (PORT datab (4033:4033:4033) (4033:4033:4033))
-        (PORT datac (2395:2395:2395) (2395:2395:2395))
-        (PORT datad (2350:2350:2350) (2350:2350:2350))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT2\[4\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (3199:3199:3199) (3199:3199:3199))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT2\[4\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add3\~25.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (2662:2662:2662) (2662:2662:2662))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin combout (975:975:975) (975:975:975))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT2\[5\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (904:904:904) (904:904:904))
-        (PORT datab (4034:4034:4034) (4034:4034:4034))
-        (PORT datac (2445:2445:2445) (2445:2445:2445))
-        (PORT datad (2351:2351:2351) (2351:2351:2351))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT2\[5\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (3249:3249:3249) (3249:3249:3249))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT2\[5\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add3\~30.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (913:913:913) (913:913:913))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin combout (975:975:975) (975:975:975))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT2\[6\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (3243:3243:3243) (3243:3243:3243))
-        (PORT datab (911:911:911) (911:911:911))
-        (PORT datac (757:757:757) (757:757:757))
-        (PORT datad (1894:1894:1894) (1894:1894:1894))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT2\[6\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (1561:1561:1561) (1561:1561:1561))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT2\[6\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add3\~35.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datad (916:916:916) (916:916:916))
-        (IOPATH datad combout (200:200:200) (200:200:200))
-        (IOPATH cin combout (975:975:975) (975:975:975))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT2\[7\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (895:895:895) (895:895:895))
-        (PORT datab (708:708:708) (708:708:708))
-        (PORT datac (3288:3288:3288) (3288:3288:3288))
-        (PORT datad (1895:1895:1895) (1895:1895:1895))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT2\[7\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (4092:4092:4092) (4092:4092:4092))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT2\[7\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE LessThan1\~37.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (1874:1874:1874) (1874:1874:1874))
-        (PORT datab (2412:2412:2412) (2412:2412:2412))
-        (IOPATH dataa cout0 (978:978:978) (978:978:978))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH dataa cout1 (973:973:973) (973:973:973))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE LessThan1\~32.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (1898:1898:1898) (1898:1898:1898))
-        (PORT datab (2579:2579:2579) (2579:2579:2579))
-        (IOPATH dataa cout0 (978:978:978) (978:978:978))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH dataa cout1 (973:973:973) (973:973:973))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE LessThan1\~27.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (1822:1822:1822) (1822:1822:1822))
-        (PORT datab (2522:2522:2522) (2522:2522:2522))
-        (IOPATH dataa cout0 (978:978:978) (978:978:978))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH dataa cout1 (973:973:973) (973:973:973))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE LessThan1\~22.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (1944:1944:1944) (1944:1944:1944))
-        (PORT datab (2408:2408:2408) (2408:2408:2408))
-        (IOPATH dataa cout0 (978:978:978) (978:978:978))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH dataa cout1 (973:973:973) (973:973:973))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE LessThan1\~17.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (2374:2374:2374) (2374:2374:2374))
-        (PORT datab (893:893:893) (893:893:893))
-        (IOPATH dataa cout (1077:1077:1077) (1077:1077:1077))
-        (IOPATH datab cout (954:954:954) (954:954:954))
-        (IOPATH cin0 cout (261:261:261) (261:261:261))
-        (IOPATH cin1 cout (252:252:252) (252:252:252))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
     (INSTANCE LessThan1\~12.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (906:906:906) (906:906:906))
-        (PORT datab (1816:1816:1816) (1816:1816:1816))
+        (PORT dataa (2563:2563:2563) (2563:2563:2563))
+        (PORT datab (3366:3366:3366) (3366:3366:3366))
         (IOPATH dataa cout0 (978:978:978) (978:978:978))
         (IOPATH datab cout0 (747:747:747) (747:747:747))
         (IOPATH dataa cout1 (973:973:973) (973:973:973))
@@ -989,8 +871,8 @@
     (INSTANCE LessThan1\~7.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (1933:1933:1933) (1933:1933:1933))
-        (PORT datab (3152:3152:3152) (3152:3152:3152))
+        (PORT dataa (2636:2636:2636) (2636:2636:2636))
+        (PORT datab (3443:3443:3443) (3443:3443:3443))
         (IOPATH dataa cout0 (978:978:978) (978:978:978))
         (IOPATH datab cout0 (747:747:747) (747:747:747))
         (IOPATH cin0 cout0 (123:123:123) (123:123:123))
@@ -1005,10 +887,10 @@
     (INSTANCE LessThan1\~0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (2545:2545:2545) (2545:2545:2545))
-        (PORT datad (1950:1950:1950) (1950:1950:1950))
+        (PORT dataa (2800:2800:2800) (2800:2800:2800))
+        (PORT datab (3147:3147:3147) (3147:3147:3147))
+        (IOPATH dataa combout (914:914:914) (914:914:914))
         (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH datad combout (200:200:200) (200:200:200))
         (IOPATH cin combout (975:975:975) (975:975:975))
         (IOPATH cin0 combout (815:815:815) (815:815:815))
         (IOPATH cin1 combout (804:804:804) (804:804:804))
@@ -1017,24 +899,64 @@
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Selector17\~2.lecomb)
+    (INSTANCE Selector9\~1.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (1365:1365:1365) (1365:1365:1365))
-        (PORT datac (2439:2439:2439) (2439:2439:2439))
-        (PORT datad (2407:2407:2407) (2407:2407:2407))
-        (IOPATH datab combout (740:740:740) (740:740:740))
+        (PORT datac (1006:1006:1006) (1006:1006:1006))
+        (PORT datad (2547:2547:2547) (2547:2547:2547))
         (IOPATH datac combout (511:511:511) (511:511:511))
         (IOPATH datad combout (200:200:200) (200:200:200))
       )
     )
   )
   (CELL
-    (CELLTYPE "maxii_io")
-    (INSTANCE PulseIn\~I)
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE state\.10.lecomb)
     (DELAY
       (ABSOLUTE
-        (IOPATH padio combout (1132:1132:1132) (1132:1132:1132))
+        (PORT dataa (910:910:910) (910:910:910))
+        (PORT datab (762:762:762) (762:762:762))
+        (PORT datac (1758:1758:1758) (1758:1758:1758))
+        (PORT datad (305:305:305) (305:305:305))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
+        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
+        (IOPATH datad regin (591:591:591) (591:591:591))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "AND2")
+    (INSTANCE state\.10.regin_datac)
+    (DELAY
+      (ABSOLUTE
+        (PORT IN2 (2562:2562:2562) (2562:2562:2562))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_lcell_register")
+    (INSTANCE state\.10.lereg)
+    (DELAY
+      (ABSOLUTE
+        (PORT aclr (1372:1372:1372) (1372:1372:1372))
+        (PORT clk (2656:2656:2656) (2656:2656:2656))
+        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
+        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
+    )
+  )
+  (CELL
+    (CELLTYPE "maxii_asynch_lcell")
+    (INSTANCE Selector7\~0.lecomb)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (2137:2137:2137) (2137:2137:2137))
+        (PORT datad (305:305:305) (305:305:305))
+        (IOPATH datab combout (740:740:740) (740:740:740))
+        (IOPATH datad combout (200:200:200) (200:200:200))
       )
     )
   )
@@ -1043,9 +965,11 @@
     (INSTANCE state\.00.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT datab (937:937:937) (937:937:937))
-        (PORT datac (822:822:822) (822:822:822))
-        (PORT datad (761:761:761) (761:761:761))
+        (PORT dataa (2379:2379:2379) (2379:2379:2379))
+        (PORT datab (920:920:920) (920:920:920))
+        (PORT datac (797:797:797) (797:797:797))
+        (PORT datad (1730:1730:1730) (1730:1730:1730))
+        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
         (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
         (IOPATH datad regin (591:591:591) (591:591:591))
       )
@@ -1056,7 +980,7 @@
     (INSTANCE state\.00.regin_datac)
     (DELAY
       (ABSOLUTE
-        (PORT IN2 (1626:1626:1626) (1626:1626:1626))
+        (PORT IN2 (1601:1601:1601) (1601:1601:1601))
       )
     )
   )
@@ -1080,12 +1004,10 @@
     (INSTANCE prePulseIn.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (3717:3717:3717) (3717:3717:3717))
-        (PORT datab (942:942:942) (942:942:942))
-        (PORT datac (4954:4954:4954) (4954:4954:4954))
-        (PORT datad (2498:2498:2498) (2498:2498:2498))
+        (PORT dataa (3887:3887:3887) (3887:3887:3887))
+        (PORT datac (3955:3955:3955) (3955:3955:3955))
+        (PORT datad (928:928:928) (928:928:928))
         (IOPATH dataa combout (914:914:914) (914:914:914))
-        (IOPATH datab combout (740:740:740) (740:740:740))
         (IOPATH datad combout (200:200:200) (200:200:200))
         (IOPATH qfbkin combout (595:595:595) (595:595:595))
       )
@@ -1096,7 +1018,7 @@
     (INSTANCE prePulseIn.lereg)
     (DELAY
       (ABSOLUTE
-        (PORT datain (5234:5234:5234) (5234:5234:5234))
+        (PORT datain (4235:4235:4235) (4235:4235:4235))
         (PORT aclr (1372:1372:1372) (1372:1372:1372))
         (PORT clk (2656:2656:2656) (2656:2656:2656))
         (IOPATH (posedge clk) qfbkout (376:376:376) (376:376:376))
@@ -1109,631 +1031,13 @@
   )
   (CELL
     (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE state\.10.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (1964:1964:1964) (1964:1964:1964))
-        (PORT datab (2490:2490:2490) (2490:2490:2490))
-        (PORT datac (820:820:820) (820:820:820))
-        (PORT datad (762:762:762) (762:762:762))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE state\.10.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (1624:1624:1624) (1624:1624:1624))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE state\.10.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add1\~0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (2580:2580:2580) (2580:2580:2580))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add1\~5.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (689:689:689) (689:689:689))
-        (PORT datab (1909:1909:1909) (1909:1909:1909))
-        (PORT datad (1973:1973:1973) (1973:1973:1973))
-        (IOPATH dataa combout (914:914:914) (914:914:914))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH datad combout (200:200:200) (200:200:200))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT1\[0\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (2313:2313:2313) (2313:2313:2313))
-        (PORT datab (5248:5248:5248) (5248:5248:5248))
-        (PORT datac (2067:2067:2067) (2067:2067:2067))
-        (PORT datad (3055:3055:3055) (3055:3055:3055))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT1\[0\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (2871:2871:2871) (2871:2871:2871))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT1\[0\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add1\~6.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (905:905:905) (905:905:905))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT1\[1\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (1981:1981:1981) (1981:1981:1981))
-        (PORT datab (721:721:721) (721:721:721))
-        (PORT datac (4498:4498:4498) (4498:4498:4498))
-        (PORT datad (2529:2529:2529) (2529:2529:2529))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT1\[1\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (5302:5302:5302) (5302:5302:5302))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT1\[1\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add1\~11.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (2698:2698:2698) (2698:2698:2698))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT1\[2\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (3999:3999:3999) (3999:3999:3999))
-        (PORT datab (2814:2814:2814) (2814:2814:2814))
-        (PORT datac (939:939:939) (939:939:939))
-        (PORT datad (1998:1998:1998) (1998:1998:1998))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT1\[2\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (1743:1743:1743) (1743:1743:1743))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT1\[2\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add1\~16.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (2697:2697:2697) (2697:2697:2697))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT1\[3\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (4009:4009:4009) (4009:4009:4009))
-        (PORT datab (2324:2324:2324) (2324:2324:2324))
-        (PORT datac (948:948:948) (948:948:948))
-        (PORT datad (2001:2001:2001) (2001:2001:2001))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT1\[3\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (1752:1752:1752) (1752:1752:1752))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT1\[3\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add1\~21.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (2601:2601:2601) (2601:2601:2601))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-        (IOPATH datab cout (954:954:954) (954:954:954))
-        (IOPATH cin0 cout (261:261:261) (261:261:261))
-        (IOPATH cin1 cout (252:252:252) (252:252:252))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT1\[4\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (3997:3997:3997) (3997:3997:3997))
-        (PORT datab (2809:2809:2809) (2809:2809:2809))
-        (PORT datac (949:949:949) (949:949:949))
-        (PORT datad (1996:1996:1996) (1996:1996:1996))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT1\[4\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (1753:1753:1753) (1753:1753:1753))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT1\[4\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add1\~26.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (2606:2606:2606) (2606:2606:2606))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin combout (975:975:975) (975:975:975))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT1\[5\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (4007:4007:4007) (4007:4007:4007))
-        (PORT datab (891:891:891) (891:891:891))
-        (PORT datac (2365:2365:2365) (2365:2365:2365))
-        (PORT datad (1999:1999:1999) (1999:1999:1999))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT1\[5\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (3169:3169:3169) (3169:3169:3169))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT1\[5\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add1\~31.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (2730:2730:2730) (2730:2730:2730))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH cin combout (975:975:975) (975:975:975))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT1\[6\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (3998:3998:3998) (3998:3998:3998))
-        (PORT datab (1310:1310:1310) (1310:1310:1310))
-        (PORT datac (2449:2449:2449) (2449:2449:2449))
-        (PORT datad (1997:1997:1997) (1997:1997:1997))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT1\[6\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (3253:3253:3253) (3253:3253:3253))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT1\[6\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Add1\~36.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datad (925:925:925) (925:925:925))
-        (IOPATH datad combout (200:200:200) (200:200:200))
-        (IOPATH cin combout (975:975:975) (975:975:975))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE countT1\[7\]\~reg0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (904:904:904) (904:904:904))
-        (PORT datab (4484:4484:4484) (4484:4484:4484))
-        (PORT datac (756:756:756) (756:756:756))
-        (PORT datad (2528:2528:2528) (2528:2528:2528))
-        (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
-        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
-        (IOPATH datad regin (591:591:591) (591:591:591))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "AND2")
-    (INSTANCE countT1\[7\]\~reg0.regin_datac)
-    (DELAY
-      (ABSOLUTE
-        (PORT IN2 (1560:1560:1560) (1560:1560:1560))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_lcell_register")
-    (INSTANCE countT1\[7\]\~reg0.lereg)
-    (DELAY
-      (ABSOLUTE
-        (PORT aclr (1372:1372:1372) (1372:1372:1372))
-        (PORT clk (2656:2656:2656) (2656:2656:2656))
-        (IOPATH (posedge clk) regout (376:376:376) (376:376:376))
-        (IOPATH (posedge aclr) regout (577:577:577) (577:577:577))
-      )
-    )
-    (TIMINGCHECK
-      (SETUPHOLD datain (posedge clk) (333:333:333) (221:221:221))
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE LessThan0\~37.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (1823:1823:1823) (1823:1823:1823))
-        (PORT datab (895:895:895) (895:895:895))
-        (IOPATH dataa cout0 (978:978:978) (978:978:978))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH dataa cout1 (973:973:973) (973:973:973))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE LessThan0\~32.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (2560:2560:2560) (2560:2560:2560))
-        (PORT datab (2404:2404:2404) (2404:2404:2404))
-        (IOPATH dataa cout0 (978:978:978) (978:978:978))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH dataa cout1 (973:973:973) (973:973:973))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE LessThan0\~27.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (2012:2012:2012) (2012:2012:2012))
-        (PORT datab (1828:1828:1828) (1828:1828:1828))
-        (IOPATH dataa cout0 (978:978:978) (978:978:978))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH dataa cout1 (973:973:973) (973:973:973))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE LessThan0\~22.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (2044:2044:2044) (2044:2044:2044))
-        (PORT datab (1880:1880:1880) (1880:1880:1880))
-        (IOPATH dataa cout0 (978:978:978) (978:978:978))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH dataa cout1 (973:973:973) (973:973:973))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE LessThan0\~17.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (2097:2097:2097) (2097:2097:2097))
-        (PORT datab (3006:3006:3006) (3006:3006:3006))
-        (IOPATH dataa cout (1077:1077:1077) (1077:1077:1077))
-        (IOPATH datab cout (954:954:954) (954:954:954))
-        (IOPATH cin0 cout (261:261:261) (261:261:261))
-        (IOPATH cin1 cout (252:252:252) (252:252:252))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE LessThan0\~12.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (2007:2007:2007) (2007:2007:2007))
-        (PORT datab (1985:1985:1985) (1985:1985:1985))
-        (IOPATH dataa cout0 (978:978:978) (978:978:978))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH dataa cout1 (973:973:973) (973:973:973))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE LessThan0\~7.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT dataa (1810:1810:1810) (1810:1810:1810))
-        (PORT datab (2126:2126:2126) (2126:2126:2126))
-        (IOPATH dataa cout0 (978:978:978) (978:978:978))
-        (IOPATH datab cout0 (747:747:747) (747:747:747))
-        (IOPATH cin0 cout0 (123:123:123) (123:123:123))
-        (IOPATH dataa cout1 (973:973:973) (973:973:973))
-        (IOPATH datab cout1 (743:743:743) (743:743:743))
-        (IOPATH cin1 cout1 (111:111:111) (111:111:111))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE LessThan0\~0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (3146:3146:3146) (3146:3146:3146))
-        (PORT datad (1848:1848:1848) (1848:1848:1848))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH datad combout (200:200:200) (200:200:200))
-        (IOPATH cin combout (975:975:975) (975:975:975))
-        (IOPATH cin0 combout (815:815:815) (815:815:815))
-        (IOPATH cin1 combout (804:804:804) (804:804:804))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
-    (INSTANCE Selector17\~0.lecomb)
-    (DELAY
-      (ABSOLUTE
-        (PORT datab (1963:1963:1963) (1963:1963:1963))
-        (PORT datac (3305:3305:3305) (3305:3305:3305))
-        (PORT datad (305:305:305) (305:305:305))
-        (IOPATH datab combout (740:740:740) (740:740:740))
-        (IOPATH datac combout (511:511:511) (511:511:511))
-        (IOPATH datad combout (200:200:200) (200:200:200))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_asynch_lcell")
     (INSTANCE state\.01.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (959:959:959) (959:959:959))
-        (PORT datab (2497:2497:2497) (2497:2497:2497))
-        (PORT datac (827:827:827) (827:827:827))
-        (PORT datad (305:305:305) (305:305:305))
+        (PORT dataa (936:936:936) (936:936:936))
+        (PORT datab (757:757:757) (757:757:757))
+        (PORT datac (2498:2498:2498) (2498:2498:2498))
+        (PORT datad (2573:2573:2573) (2573:2573:2573))
         (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
         (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
         (IOPATH datad regin (591:591:591) (591:591:591))
@@ -1745,7 +1049,7 @@
     (INSTANCE state\.01.regin_datac)
     (DELAY
       (ABSOLUTE
-        (PORT IN2 (1631:1631:1631) (1631:1631:1631))
+        (PORT IN2 (3302:3302:3302) (3302:3302:3302))
       )
     )
   )
@@ -1769,10 +1073,12 @@
     (INSTANCE PulseOut\~reg0.lecomb)
     (DELAY
       (ABSOLUTE
-        (PORT dataa (3970:3970:3970) (3970:3970:3970))
-        (PORT datac (1348:1348:1348) (1348:1348:1348))
-        (PORT datad (2431:2431:2431) (2431:2431:2431))
+        (PORT dataa (942:942:942) (942:942:942))
+        (PORT datab (1386:1386:1386) (1386:1386:1386))
+        (PORT datac (1758:1758:1758) (1758:1758:1758))
+        (PORT datad (2034:2034:2034) (2034:2034:2034))
         (IOPATH dataa regin (1183:1183:1183) (1183:1183:1183))
+        (IOPATH datab regin (1061:1061:1061) (1061:1061:1061))
         (IOPATH datad regin (591:591:591) (591:591:591))
       )
     )
@@ -1782,7 +1088,7 @@
     (INSTANCE PulseOut\~reg0.regin_datac)
     (DELAY
       (ABSOLUTE
-        (PORT IN2 (2152:2152:2152) (2152:2152:2152))
+        (PORT IN2 (2562:2562:2562) (2562:2562:2562))
       )
     )
   )
@@ -1806,167 +1112,87 @@
     (INSTANCE PulseOut\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (3267:3267:3267) (3267:3267:3267))
+        (PORT datain (2733:2733:2733) (2733:2733:2733))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
   )
   (CELL
     (CELLTYPE "maxii_io")
-    (INSTANCE countT1\[0\]\~I)
+    (INSTANCE count\[0\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2650:2650:2650) (2650:2650:2650))
+        (PORT datain (2766:2766:2766) (2766:2766:2766))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
   )
   (CELL
     (CELLTYPE "maxii_io")
-    (INSTANCE countT1\[1\]\~I)
+    (INSTANCE count\[1\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2597:2597:2597) (2597:2597:2597))
+        (PORT datain (2785:2785:2785) (2785:2785:2785))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
   )
   (CELL
     (CELLTYPE "maxii_io")
-    (INSTANCE countT1\[2\]\~I)
+    (INSTANCE count\[2\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (3845:3845:3845) (3845:3845:3845))
+        (PORT datain (3807:3807:3807) (3807:3807:3807))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
   )
   (CELL
     (CELLTYPE "maxii_io")
-    (INSTANCE countT1\[3\]\~I)
+    (INSTANCE count\[3\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (3286:3286:3286) (3286:3286:3286))
+        (PORT datain (3160:3160:3160) (3160:3160:3160))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
   )
   (CELL
     (CELLTYPE "maxii_io")
-    (INSTANCE countT1\[4\]\~I)
+    (INSTANCE count\[4\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (3239:3239:3239) (3239:3239:3239))
+        (PORT datain (3438:3438:3438) (3438:3438:3438))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
   )
   (CELL
     (CELLTYPE "maxii_io")
-    (INSTANCE countT1\[5\]\~I)
+    (INSTANCE count\[5\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2524:2524:2524) (2524:2524:2524))
+        (PORT datain (2602:2602:2602) (2602:2602:2602))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
   )
   (CELL
     (CELLTYPE "maxii_io")
-    (INSTANCE countT1\[6\]\~I)
+    (INSTANCE count\[6\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (3406:3406:3406) (3406:3406:3406))
+        (PORT datain (3313:3313:3313) (3313:3313:3313))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )
   )
   (CELL
     (CELLTYPE "maxii_io")
-    (INSTANCE countT1\[7\]\~I)
+    (INSTANCE count\[7\]\~I)
     (DELAY
       (ABSOLUTE
-        (PORT datain (2633:2633:2633) (2633:2633:2633))
-        (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_io")
-    (INSTANCE countT2\[0\]\~I)
-    (DELAY
-      (ABSOLUTE
-        (PORT datain (2670:2670:2670) (2670:2670:2670))
-        (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_io")
-    (INSTANCE countT2\[1\]\~I)
-    (DELAY
-      (ABSOLUTE
-        (PORT datain (2063:2063:2063) (2063:2063:2063))
-        (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_io")
-    (INSTANCE countT2\[2\]\~I)
-    (DELAY
-      (ABSOLUTE
-        (PORT datain (2687:2687:2687) (2687:2687:2687))
-        (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_io")
-    (INSTANCE countT2\[3\]\~I)
-    (DELAY
-      (ABSOLUTE
-        (PORT datain (4611:4611:4611) (4611:4611:4611))
-        (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_io")
-    (INSTANCE countT2\[4\]\~I)
-    (DELAY
-      (ABSOLUTE
-        (PORT datain (3264:3264:3264) (3264:3264:3264))
-        (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_io")
-    (INSTANCE countT2\[5\]\~I)
-    (DELAY
-      (ABSOLUTE
-        (PORT datain (3149:3149:3149) (3149:3149:3149))
-        (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_io")
-    (INSTANCE countT2\[6\]\~I)
-    (DELAY
-      (ABSOLUTE
-        (PORT datain (2783:2783:2783) (2783:2783:2783))
-        (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
-      )
-    )
-  )
-  (CELL
-    (CELLTYPE "maxii_io")
-    (INSTANCE countT2\[7\]\~I)
-    (DELAY
-      (ABSOLUTE
-        (PORT datain (2018:2018:2018) (2018:2018:2018))
+        (PORT datain (2098:2098:2098) (2098:2098:2098))
         (IOPATH datain padio (2322:2322:2322) (2322:2322:2322))
       )
     )

@@ -1,5 +1,5 @@
 Classic Timing Analyzer report for xuatxung
-Tue Dec 30 21:30:19 2025
+Tue Dec 30 21:43:46 2025
 Quartus II Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
 
 
@@ -38,17 +38,17 @@ applicable agreement for further details.
 
 
 
-+--------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Timing Analyzer Summary                                                                                                                                            ;
-+------------------------------+-------+---------------+----------------------------------+-----------------+-----------------+------------+----------+--------------+
-; Type                         ; Slack ; Required Time ; Actual Time                      ; From            ; To              ; From Clock ; To Clock ; Failed Paths ;
-+------------------------------+-------+---------------+----------------------------------+-----------------+-----------------+------------+----------+--------------+
-; Worst-case tsu               ; N/A   ; None          ; 14.115 ns                        ; T1[1]           ; countT1[0]~reg0 ; --         ; clk      ; 0            ;
-; Worst-case tco               ; N/A   ; None          ; 11.128 ns                        ; countT2[3]~reg0 ; countT2[3]      ; clk        ; --       ; 0            ;
-; Worst-case th                ; N/A   ; None          ; -2.326 ns                        ; PulseIn         ; prePulseIn      ; --         ; clk      ; 0            ;
-; Clock Setup: 'clk'           ; N/A   ; None          ; 89.60 MHz ( period = 11.161 ns ) ; countT1[1]~reg0 ; countT1[0]~reg0 ; clk        ; clk      ; 0            ;
-; Total number of failed paths ;       ;               ;                                  ;                 ;                 ;            ;          ; 0            ;
-+------------------------------+-------+---------------+----------------------------------+-----------------+-----------------+------------+----------+--------------+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                                                                                                        ;
++------------------------------+-------+---------------+----------------------------------+---------------+---------------+------------+----------+--------------+
+; Type                         ; Slack ; Required Time ; Actual Time                      ; From          ; To            ; From Clock ; To Clock ; Failed Paths ;
++------------------------------+-------+---------------+----------------------------------+---------------+---------------+------------+----------+--------------+
+; Worst-case tsu               ; N/A   ; None          ; 8.819 ns                         ; T1[2]         ; count[2]~reg0 ; --         ; clk      ; 0            ;
+; Worst-case tco               ; N/A   ; None          ; 10.324 ns                        ; count[2]~reg0 ; count[2]      ; clk        ; --       ; 0            ;
+; Worst-case th                ; N/A   ; None          ; -1.327 ns                        ; PulseIn       ; prePulseIn    ; --         ; clk      ; 0            ;
+; Clock Setup: 'clk'           ; N/A   ; None          ; 93.48 MHz ( period = 10.698 ns ) ; count[3]~reg0 ; count[2]~reg0 ; clk        ; clk      ; 0            ;
+; Total number of failed paths ;       ;               ;                                  ;               ;               ;            ;          ; 0            ;
++------------------------------+-------+---------------+----------------------------------+---------------+---------------+------------+----------+--------------+
 
 
 +-----------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -105,630 +105,548 @@ Parallel compilation was disabled, but you have multiple processors available. E
 +----------------------------+--------+
 
 
-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Clock Setup: 'clk'                                                                                                                                                                                                                            ;
-+-----------------------------------------+-----------------------------------------------------+-----------------+-----------------+------------+----------+-----------------------------+---------------------------+-------------------------+
-; Slack                                   ; Actual fmax (period)                                ; From            ; To              ; From Clock ; To Clock ; Required Setup Relationship ; Required Longest P2P Time ; Actual Longest P2P Time ;
-+-----------------------------------------+-----------------------------------------------------+-----------------+-----------------+------------+----------+-----------------------------+---------------------------+-------------------------+
-; N/A                                     ; 89.60 MHz ( period = 11.161 ns )                    ; countT1[1]~reg0 ; countT1[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 10.452 ns               ;
-; N/A                                     ; 91.94 MHz ( period = 10.877 ns )                    ; countT1[2]~reg0 ; countT1[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 10.168 ns               ;
-; N/A                                     ; 92.71 MHz ( period = 10.786 ns )                    ; countT1[3]~reg0 ; countT1[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 10.077 ns               ;
-; N/A                                     ; 93.66 MHz ( period = 10.677 ns )                    ; countT1[4]~reg0 ; countT1[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.968 ns                ;
-; N/A                                     ; 94.03 MHz ( period = 10.635 ns )                    ; countT1[1]~reg0 ; countT1[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.926 ns                ;
-; N/A                                     ; 94.04 MHz ( period = 10.634 ns )                    ; countT1[1]~reg0 ; countT1[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.925 ns                ;
-; N/A                                     ; 95.17 MHz ( period = 10.508 ns )                    ; countT2[1]~reg0 ; PulseOut~reg0   ; clk        ; clk      ; None                        ; None                      ; 9.799 ns                ;
-; N/A                                     ; 95.57 MHz ( period = 10.464 ns )                    ; countT2[0]~reg0 ; PulseOut~reg0   ; clk        ; clk      ; None                        ; None                      ; 9.755 ns                ;
-; N/A                                     ; 95.68 MHz ( period = 10.451 ns )                    ; countT1[5]~reg0 ; countT1[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.742 ns                ;
-; N/A                                     ; 95.90 MHz ( period = 10.428 ns )                    ; countT2[1]~reg0 ; countT2[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.719 ns                ;
-; N/A                                     ; 95.90 MHz ( period = 10.427 ns )                    ; countT2[1]~reg0 ; countT2[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.718 ns                ;
-; N/A                                     ; 96.02 MHz ( period = 10.414 ns )                    ; countT2[6]~reg0 ; PulseOut~reg0   ; clk        ; clk      ; None                        ; None                      ; 9.705 ns                ;
-; N/A                                     ; 96.02 MHz ( period = 10.414 ns )                    ; countT1[7]~reg0 ; countT1[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.705 ns                ;
-; N/A                                     ; 96.30 MHz ( period = 10.384 ns )                    ; countT2[0]~reg0 ; countT2[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.675 ns                ;
-; N/A                                     ; 96.31 MHz ( period = 10.383 ns )                    ; countT2[0]~reg0 ; countT2[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.674 ns                ;
-; N/A                                     ; 96.61 MHz ( period = 10.351 ns )                    ; countT1[2]~reg0 ; countT1[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.642 ns                ;
-; N/A                                     ; 96.62 MHz ( period = 10.350 ns )                    ; countT1[2]~reg0 ; countT1[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.641 ns                ;
-; N/A                                     ; 96.77 MHz ( period = 10.334 ns )                    ; countT2[6]~reg0 ; countT2[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.625 ns                ;
-; N/A                                     ; 96.78 MHz ( period = 10.333 ns )                    ; countT2[6]~reg0 ; countT2[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.624 ns                ;
-; N/A                                     ; 96.82 MHz ( period = 10.328 ns )                    ; countT2[2]~reg0 ; PulseOut~reg0   ; clk        ; clk      ; None                        ; None                      ; 9.619 ns                ;
-; N/A                                     ; 97.47 MHz ( period = 10.260 ns )                    ; countT1[3]~reg0 ; countT1[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.551 ns                ;
-; N/A                                     ; 97.48 MHz ( period = 10.259 ns )                    ; countT1[3]~reg0 ; countT1[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.550 ns                ;
-; N/A                                     ; 97.58 MHz ( period = 10.248 ns )                    ; countT2[2]~reg0 ; countT2[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.539 ns                ;
-; N/A                                     ; 97.59 MHz ( period = 10.247 ns )                    ; countT2[2]~reg0 ; countT2[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.538 ns                ;
-; N/A                                     ; 97.89 MHz ( period = 10.216 ns )                    ; countT1[6]~reg0 ; countT1[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.507 ns                ;
-; N/A                                     ; 98.51 MHz ( period = 10.151 ns )                    ; countT1[4]~reg0 ; countT1[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.442 ns                ;
-; N/A                                     ; 98.52 MHz ( period = 10.150 ns )                    ; countT1[4]~reg0 ; countT1[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.441 ns                ;
-; N/A                                     ; 98.94 MHz ( period = 10.107 ns )                    ; countT1[1]~reg0 ; countT1[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.398 ns                ;
-; N/A                                     ; 98.96 MHz ( period = 10.105 ns )                    ; countT1[1]~reg0 ; countT1[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.396 ns                ;
-; N/A                                     ; 98.97 MHz ( period = 10.104 ns )                    ; countT1[1]~reg0 ; countT1[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.395 ns                ;
-; N/A                                     ; 98.98 MHz ( period = 10.103 ns )                    ; countT1[1]~reg0 ; countT1[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.394 ns                ;
-; N/A                                     ; 98.99 MHz ( period = 10.102 ns )                    ; countT1[1]~reg0 ; countT1[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.393 ns                ;
-; N/A                                     ; 99.03 MHz ( period = 10.098 ns )                    ; countT2[1]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 9.389 ns                ;
-; N/A                                     ; 99.08 MHz ( period = 10.093 ns )                    ; countT2[1]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 9.384 ns                ;
-; N/A                                     ; 99.10 MHz ( period = 10.091 ns )                    ; countT2[3]~reg0 ; PulseOut~reg0   ; clk        ; clk      ; None                        ; None                      ; 9.382 ns                ;
-; N/A                                     ; 99.10 MHz ( period = 10.091 ns )                    ; countT2[1]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 9.382 ns                ;
-; N/A                                     ; 99.46 MHz ( period = 10.054 ns )                    ; countT2[0]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 9.345 ns                ;
-; N/A                                     ; 99.51 MHz ( period = 10.049 ns )                    ; countT2[0]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 9.340 ns                ;
-; N/A                                     ; 99.53 MHz ( period = 10.047 ns )                    ; countT2[0]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 9.338 ns                ;
-; N/A                                     ; 99.89 MHz ( period = 10.011 ns )                    ; countT2[3]~reg0 ; countT2[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.302 ns                ;
-; N/A                                     ; 99.90 MHz ( period = 10.010 ns )                    ; countT2[3]~reg0 ; countT2[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.301 ns                ;
-; N/A                                     ; 99.96 MHz ( period = 10.004 ns )                    ; countT2[6]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 9.295 ns                ;
-; N/A                                     ; 100.01 MHz ( period = 9.999 ns )                    ; countT2[6]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 9.290 ns                ;
-; N/A                                     ; 100.03 MHz ( period = 9.997 ns )                    ; countT2[6]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 9.288 ns                ;
-; N/A                                     ; 100.28 MHz ( period = 9.972 ns )                    ; countT2[1]~reg0 ; countT2[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.263 ns                ;
-; N/A                                     ; 100.29 MHz ( period = 9.971 ns )                    ; countT2[1]~reg0 ; countT2[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.262 ns                ;
-; N/A                                     ; 100.73 MHz ( period = 9.928 ns )                    ; countT2[0]~reg0 ; countT2[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.219 ns                ;
-; N/A                                     ; 100.74 MHz ( period = 9.927 ns )                    ; countT2[0]~reg0 ; countT2[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.218 ns                ;
-; N/A                                     ; 100.76 MHz ( period = 9.925 ns )                    ; countT1[5]~reg0 ; countT1[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.216 ns                ;
-; N/A                                     ; 100.77 MHz ( period = 9.924 ns )                    ; countT1[5]~reg0 ; countT1[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.215 ns                ;
-; N/A                                     ; 100.83 MHz ( period = 9.918 ns )                    ; countT2[2]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 9.209 ns                ;
-; N/A                                     ; 100.88 MHz ( period = 9.913 ns )                    ; countT2[2]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 9.204 ns                ;
-; N/A                                     ; 100.90 MHz ( period = 9.911 ns )                    ; countT2[2]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 9.202 ns                ;
-; N/A                                     ; 101.03 MHz ( period = 9.898 ns )                    ; countT1[1]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 9.189 ns                ;
-; N/A                                     ; 101.04 MHz ( period = 9.897 ns )                    ; countT1[1]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 9.188 ns                ;
-; N/A                                     ; 101.13 MHz ( period = 9.888 ns )                    ; countT1[7]~reg0 ; countT1[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.179 ns                ;
-; N/A                                     ; 101.14 MHz ( period = 9.887 ns )                    ; countT1[7]~reg0 ; countT1[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.178 ns                ;
-; N/A                                     ; 101.24 MHz ( period = 9.878 ns )                    ; countT2[6]~reg0 ; countT2[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.169 ns                ;
-; N/A                                     ; 101.25 MHz ( period = 9.877 ns )                    ; countT2[6]~reg0 ; countT2[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.168 ns                ;
-; N/A                                     ; 101.80 MHz ( period = 9.823 ns )                    ; countT1[2]~reg0 ; countT1[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.114 ns                ;
-; N/A                                     ; 101.82 MHz ( period = 9.821 ns )                    ; countT1[2]~reg0 ; countT1[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.112 ns                ;
-; N/A                                     ; 101.83 MHz ( period = 9.820 ns )                    ; countT1[2]~reg0 ; countT1[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.111 ns                ;
-; N/A                                     ; 101.84 MHz ( period = 9.819 ns )                    ; countT1[2]~reg0 ; countT1[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.110 ns                ;
-; N/A                                     ; 101.85 MHz ( period = 9.818 ns )                    ; countT1[2]~reg0 ; countT1[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.109 ns                ;
-; N/A                                     ; 102.12 MHz ( period = 9.792 ns )                    ; countT2[2]~reg0 ; countT2[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.083 ns                ;
-; N/A                                     ; 102.13 MHz ( period = 9.791 ns )                    ; countT2[2]~reg0 ; countT2[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.082 ns                ;
-; N/A                                     ; 102.30 MHz ( period = 9.775 ns )                    ; countT1[0]~reg0 ; countT1[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.066 ns                ;
-; N/A                                     ; 102.75 MHz ( period = 9.732 ns )                    ; countT1[3]~reg0 ; countT1[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.023 ns                ;
-; N/A                                     ; 102.77 MHz ( period = 9.730 ns )                    ; countT1[3]~reg0 ; countT1[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.021 ns                ;
-; N/A                                     ; 102.79 MHz ( period = 9.729 ns )                    ; countT1[3]~reg0 ; countT1[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.020 ns                ;
-; N/A                                     ; 102.80 MHz ( period = 9.728 ns )                    ; countT1[3]~reg0 ; countT1[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.019 ns                ;
-; N/A                                     ; 102.81 MHz ( period = 9.727 ns )                    ; countT1[3]~reg0 ; countT1[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.018 ns                ;
-; N/A                                     ; 103.20 MHz ( period = 9.690 ns )                    ; countT1[6]~reg0 ; countT1[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.981 ns                ;
-; N/A                                     ; 103.21 MHz ( period = 9.689 ns )                    ; countT1[6]~reg0 ; countT1[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.980 ns                ;
-; N/A                                     ; 103.30 MHz ( period = 9.681 ns )                    ; countT2[3]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 8.972 ns                ;
-; N/A                                     ; 103.35 MHz ( period = 9.676 ns )                    ; countT2[3]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 8.967 ns                ;
-; N/A                                     ; 103.37 MHz ( period = 9.674 ns )                    ; countT2[3]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 8.965 ns                ;
-; N/A                                     ; 103.92 MHz ( period = 9.623 ns )                    ; countT1[4]~reg0 ; countT1[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.914 ns                ;
-; N/A                                     ; 103.94 MHz ( period = 9.621 ns )                    ; countT1[4]~reg0 ; countT1[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.912 ns                ;
-; N/A                                     ; 103.95 MHz ( period = 9.620 ns )                    ; countT1[4]~reg0 ; countT1[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.911 ns                ;
-; N/A                                     ; 103.96 MHz ( period = 9.619 ns )                    ; countT1[4]~reg0 ; countT1[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.910 ns                ;
-; N/A                                     ; 103.97 MHz ( period = 9.618 ns )                    ; countT1[4]~reg0 ; countT1[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.909 ns                ;
-; N/A                                     ; 104.01 MHz ( period = 9.614 ns )                    ; countT1[2]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 8.905 ns                ;
-; N/A                                     ; 104.03 MHz ( period = 9.613 ns )                    ; countT1[2]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 8.904 ns                ;
-; N/A                                     ; 104.66 MHz ( period = 9.555 ns )                    ; countT2[3]~reg0 ; countT2[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.846 ns                ;
-; N/A                                     ; 104.67 MHz ( period = 9.554 ns )                    ; countT2[3]~reg0 ; countT2[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.845 ns                ;
-; N/A                                     ; 105.01 MHz ( period = 9.523 ns )                    ; countT1[3]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 8.814 ns                ;
-; N/A                                     ; 105.02 MHz ( period = 9.522 ns )                    ; countT1[3]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 8.813 ns                ;
-; N/A                                     ; 105.92 MHz ( period = 9.441 ns )                    ; countT1[1]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 8.732 ns                ;
-; N/A                                     ; 106.22 MHz ( period = 9.414 ns )                    ; countT1[4]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 8.705 ns                ;
-; N/A                                     ; 106.24 MHz ( period = 9.413 ns )                    ; countT1[4]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 8.704 ns                ;
-; N/A                                     ; 106.42 MHz ( period = 9.397 ns )                    ; countT1[5]~reg0 ; countT1[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.688 ns                ;
-; N/A                                     ; 106.44 MHz ( period = 9.395 ns )                    ; countT1[5]~reg0 ; countT1[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.686 ns                ;
-; N/A                                     ; 106.45 MHz ( period = 9.394 ns )                    ; countT1[5]~reg0 ; countT1[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.685 ns                ;
-; N/A                                     ; 106.46 MHz ( period = 9.393 ns )                    ; countT1[5]~reg0 ; countT1[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.684 ns                ;
-; N/A                                     ; 106.47 MHz ( period = 9.392 ns )                    ; countT1[5]~reg0 ; countT1[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.683 ns                ;
-; N/A                                     ; 106.84 MHz ( period = 9.360 ns )                    ; countT1[7]~reg0 ; countT1[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.651 ns                ;
-; N/A                                     ; 106.86 MHz ( period = 9.358 ns )                    ; countT1[7]~reg0 ; countT1[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.649 ns                ;
-; N/A                                     ; 106.87 MHz ( period = 9.357 ns )                    ; countT1[7]~reg0 ; countT1[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.648 ns                ;
-; N/A                                     ; 106.88 MHz ( period = 9.356 ns )                    ; countT1[7]~reg0 ; countT1[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.647 ns                ;
-; N/A                                     ; 106.89 MHz ( period = 9.355 ns )                    ; countT1[7]~reg0 ; countT1[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.646 ns                ;
-; N/A                                     ; 107.18 MHz ( period = 9.330 ns )                    ; countT2[1]~reg0 ; countT2[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.621 ns                ;
-; N/A                                     ; 107.28 MHz ( period = 9.321 ns )                    ; countT2[1]~reg0 ; countT2[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.612 ns                ;
-; N/A                                     ; 107.69 MHz ( period = 9.286 ns )                    ; countT2[0]~reg0 ; countT2[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.577 ns                ;
-; N/A                                     ; 107.79 MHz ( period = 9.277 ns )                    ; countT2[0]~reg0 ; countT2[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.568 ns                ;
-; N/A                                     ; 108.12 MHz ( period = 9.249 ns )                    ; countT1[0]~reg0 ; countT1[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.540 ns                ;
-; N/A                                     ; 108.13 MHz ( period = 9.248 ns )                    ; countT1[0]~reg0 ; countT1[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.539 ns                ;
-; N/A                                     ; 108.27 MHz ( period = 9.236 ns )                    ; countT2[6]~reg0 ; countT2[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.527 ns                ;
-; N/A                                     ; 108.38 MHz ( period = 9.227 ns )                    ; countT2[6]~reg0 ; countT2[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.518 ns                ;
-; N/A                                     ; 108.84 MHz ( period = 9.188 ns )                    ; countT1[5]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 8.479 ns                ;
-; N/A                                     ; 108.85 MHz ( period = 9.187 ns )                    ; countT1[5]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 8.478 ns                ;
-; N/A                                     ; 109.15 MHz ( period = 9.162 ns )                    ; countT1[6]~reg0 ; countT1[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.453 ns                ;
-; N/A                                     ; 109.17 MHz ( period = 9.160 ns )                    ; countT1[6]~reg0 ; countT1[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.451 ns                ;
-; N/A                                     ; 109.18 MHz ( period = 9.159 ns )                    ; countT1[6]~reg0 ; countT1[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.450 ns                ;
-; N/A                                     ; 109.19 MHz ( period = 9.158 ns )                    ; countT1[6]~reg0 ; countT1[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.449 ns                ;
-; N/A                                     ; 109.21 MHz ( period = 9.157 ns )                    ; countT1[2]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 8.448 ns                ;
-; N/A                                     ; 109.21 MHz ( period = 9.157 ns )                    ; countT1[6]~reg0 ; countT1[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.448 ns                ;
-; N/A                                     ; 109.28 MHz ( period = 9.151 ns )                    ; countT1[7]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 8.442 ns                ;
-; N/A                                     ; 109.29 MHz ( period = 9.150 ns )                    ; countT1[7]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 8.441 ns                ;
-; N/A                                     ; 109.29 MHz ( period = 9.150 ns )                    ; countT2[2]~reg0 ; countT2[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.441 ns                ;
-; N/A                                     ; 109.40 MHz ( period = 9.141 ns )                    ; countT2[2]~reg0 ; countT2[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.432 ns                ;
-; N/A                                     ; 109.65 MHz ( period = 9.120 ns )                    ; countT2[1]~reg0 ; countT2[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.411 ns                ;
-; N/A                                     ; 110.01 MHz ( period = 9.090 ns )                    ; countT1[0]~reg0 ; countT1[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.381 ns                ;
-; N/A                                     ; 110.18 MHz ( period = 9.076 ns )                    ; countT2[0]~reg0 ; countT2[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.367 ns                ;
-; N/A                                     ; 110.30 MHz ( period = 9.066 ns )                    ; countT1[3]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 8.357 ns                ;
-; N/A                                     ; 110.79 MHz ( period = 9.026 ns )                    ; countT2[6]~reg0 ; countT2[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.317 ns                ;
-; N/A                                     ; 111.30 MHz ( period = 8.985 ns )                    ; countT2[7]~reg0 ; PulseOut~reg0   ; clk        ; clk      ; None                        ; None                      ; 8.276 ns                ;
-; N/A                                     ; 111.64 MHz ( period = 8.957 ns )                    ; countT1[4]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 8.248 ns                ;
-; N/A                                     ; 111.69 MHz ( period = 8.953 ns )                    ; countT1[6]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 8.244 ns                ;
-; N/A                                     ; 111.71 MHz ( period = 8.952 ns )                    ; countT1[6]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 8.243 ns                ;
-; N/A                                     ; 111.86 MHz ( period = 8.940 ns )                    ; countT2[2]~reg0 ; countT2[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.231 ns                ;
-; N/A                                     ; 112.20 MHz ( period = 8.913 ns )                    ; countT2[3]~reg0 ; countT2[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.204 ns                ;
-; N/A                                     ; 112.30 MHz ( period = 8.905 ns )                    ; countT2[7]~reg0 ; countT2[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.196 ns                ;
-; N/A                                     ; 112.31 MHz ( period = 8.904 ns )                    ; countT2[3]~reg0 ; countT2[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.195 ns                ;
-; N/A                                     ; 112.31 MHz ( period = 8.904 ns )                    ; countT2[7]~reg0 ; countT2[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.195 ns                ;
-; N/A                                     ; 112.44 MHz ( period = 8.894 ns )                    ; countT1[0]~reg0 ; countT1[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.185 ns                ;
-; N/A                                     ; 113.01 MHz ( period = 8.849 ns )                    ; countT1[0]~reg0 ; countT1[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.140 ns                ;
-; N/A                                     ; 113.51 MHz ( period = 8.810 ns )                    ; countT1[0]~reg0 ; countT1[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.101 ns                ;
-; N/A                                     ; 114.23 MHz ( period = 8.754 ns )                    ; countT2[4]~reg0 ; countT2[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.045 ns                ;
-; N/A                                     ; 114.53 MHz ( period = 8.731 ns )                    ; countT1[5]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 8.022 ns                ;
-; N/A                                     ; 114.67 MHz ( period = 8.721 ns )                    ; countT1[0]~reg0 ; countT1[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.012 ns                ;
-; N/A                                     ; 114.90 MHz ( period = 8.703 ns )                    ; countT2[3]~reg0 ; countT2[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.994 ns                ;
-; N/A                                     ; 115.02 MHz ( period = 8.694 ns )                    ; countT1[7]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 7.985 ns                ;
-; N/A                                     ; 116.60 MHz ( period = 8.576 ns )                    ; state.01        ; state.10        ; clk        ; clk      ; None                        ; None                      ; 7.867 ns                ;
-; N/A                                     ; 116.62 MHz ( period = 8.575 ns )                    ; countT2[7]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 7.866 ns                ;
-; N/A                                     ; 116.62 MHz ( period = 8.575 ns )                    ; state.01        ; state.00        ; clk        ; clk      ; None                        ; None                      ; 7.866 ns                ;
-; N/A                                     ; 116.69 MHz ( period = 8.570 ns )                    ; countT2[7]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 7.861 ns                ;
-; N/A                                     ; 116.71 MHz ( period = 8.568 ns )                    ; countT2[7]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 7.859 ns                ;
-; N/A                                     ; 117.34 MHz ( period = 8.522 ns )                    ; countT2[4]~reg0 ; PulseOut~reg0   ; clk        ; clk      ; None                        ; None                      ; 7.813 ns                ;
-; N/A                                     ; 117.34 MHz ( period = 8.522 ns )                    ; countT2[5]~reg0 ; PulseOut~reg0   ; clk        ; clk      ; None                        ; None                      ; 7.813 ns                ;
-; N/A                                     ; 117.48 MHz ( period = 8.512 ns )                    ; countT1[0]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 7.803 ns                ;
-; N/A                                     ; 117.50 MHz ( period = 8.511 ns )                    ; countT1[0]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 7.802 ns                ;
-; N/A                                     ; 117.70 MHz ( period = 8.496 ns )                    ; countT1[6]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 7.787 ns                ;
-; N/A                                     ; 118.36 MHz ( period = 8.449 ns )                    ; countT2[7]~reg0 ; countT2[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.740 ns                ;
-; N/A                                     ; 118.37 MHz ( period = 8.448 ns )                    ; countT2[7]~reg0 ; countT2[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.739 ns                ;
-; N/A                                     ; 118.46 MHz ( period = 8.442 ns )                    ; countT2[5]~reg0 ; countT2[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.733 ns                ;
-; N/A                                     ; 118.47 MHz ( period = 8.441 ns )                    ; countT2[4]~reg0 ; countT2[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.732 ns                ;
-; N/A                                     ; 118.47 MHz ( period = 8.441 ns )                    ; countT2[5]~reg0 ; countT2[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.732 ns                ;
-; N/A                                     ; 119.30 MHz ( period = 8.382 ns )                    ; countT2[1]~reg0 ; countT2[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.673 ns                ;
-; N/A                                     ; 119.93 MHz ( period = 8.338 ns )                    ; countT2[0]~reg0 ; countT2[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.629 ns                ;
-; N/A                                     ; 120.66 MHz ( period = 8.288 ns )                    ; countT2[6]~reg0 ; countT2[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.579 ns                ;
-; N/A                                     ; 121.92 MHz ( period = 8.202 ns )                    ; countT2[2]~reg0 ; countT2[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.493 ns                ;
-; N/A                                     ; 123.17 MHz ( period = 8.119 ns )                    ; state.01        ; state.01        ; clk        ; clk      ; None                        ; None                      ; 7.410 ns                ;
-; N/A                                     ; 123.27 MHz ( period = 8.112 ns )                    ; countT2[4]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 7.403 ns                ;
-; N/A                                     ; 123.27 MHz ( period = 8.112 ns )                    ; countT2[5]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 7.403 ns                ;
-; N/A                                     ; 123.35 MHz ( period = 8.107 ns )                    ; countT2[4]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 7.398 ns                ;
-; N/A                                     ; 123.35 MHz ( period = 8.107 ns )                    ; countT2[5]~reg0 ; state.00        ; clk        ; clk      ; None                        ; None                      ; 7.398 ns                ;
-; N/A                                     ; 123.38 MHz ( period = 8.105 ns )                    ; countT2[4]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 7.396 ns                ;
-; N/A                                     ; 123.38 MHz ( period = 8.105 ns )                    ; countT2[5]~reg0 ; state.10        ; clk        ; clk      ; None                        ; None                      ; 7.396 ns                ;
-; N/A                                     ; 124.15 MHz ( period = 8.055 ns )                    ; countT1[0]~reg0 ; state.01        ; clk        ; clk      ; None                        ; None                      ; 7.346 ns                ;
-; N/A                                     ; 125.22 MHz ( period = 7.986 ns )                    ; countT2[4]~reg0 ; countT2[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.277 ns                ;
-; N/A                                     ; 125.22 MHz ( period = 7.986 ns )                    ; countT2[5]~reg0 ; countT2[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.277 ns                ;
-; N/A                                     ; 125.23 MHz ( period = 7.985 ns )                    ; countT2[4]~reg0 ; countT2[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.276 ns                ;
-; N/A                                     ; 125.23 MHz ( period = 7.985 ns )                    ; countT2[5]~reg0 ; countT2[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.276 ns                ;
-; N/A                                     ; 125.55 MHz ( period = 7.965 ns )                    ; countT2[3]~reg0 ; countT2[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.256 ns                ;
-; N/A                                     ; 128.09 MHz ( period = 7.807 ns )                    ; countT2[7]~reg0 ; countT2[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.098 ns                ;
-; N/A                                     ; 128.24 MHz ( period = 7.798 ns )                    ; countT2[7]~reg0 ; countT2[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.089 ns                ;
-; N/A                                     ; 131.63 MHz ( period = 7.597 ns )                    ; countT2[7]~reg0 ; countT2[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.888 ns                ;
-; N/A                                     ; 136.17 MHz ( period = 7.344 ns )                    ; countT2[4]~reg0 ; countT2[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.635 ns                ;
-; N/A                                     ; 136.17 MHz ( period = 7.344 ns )                    ; countT2[5]~reg0 ; countT2[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.635 ns                ;
-; N/A                                     ; 136.33 MHz ( period = 7.335 ns )                    ; countT2[4]~reg0 ; countT2[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.626 ns                ;
-; N/A                                     ; 136.33 MHz ( period = 7.335 ns )                    ; countT2[5]~reg0 ; countT2[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.626 ns                ;
-; N/A                                     ; 140.17 MHz ( period = 7.134 ns )                    ; countT2[4]~reg0 ; countT2[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.425 ns                ;
-; N/A                                     ; 140.17 MHz ( period = 7.134 ns )                    ; countT2[5]~reg0 ; countT2[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.425 ns                ;
-; N/A                                     ; 142.49 MHz ( period = 7.018 ns )                    ; state.10        ; countT1[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.309 ns                ;
-; N/A                                     ; 142.78 MHz ( period = 7.004 ns )                    ; state.01        ; countT1[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.295 ns                ;
-; N/A                                     ; 145.79 MHz ( period = 6.859 ns )                    ; countT2[7]~reg0 ; countT2[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.150 ns                ;
-; N/A                                     ; 154.37 MHz ( period = 6.478 ns )                    ; state.01        ; countT1[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.769 ns                ;
-; N/A                                     ; 154.39 MHz ( period = 6.477 ns )                    ; state.01        ; countT1[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.768 ns                ;
-; N/A                                     ; 156.35 MHz ( period = 6.396 ns )                    ; countT2[4]~reg0 ; countT2[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.687 ns                ;
-; N/A                                     ; 156.35 MHz ( period = 6.396 ns )                    ; countT2[5]~reg0 ; countT2[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.687 ns                ;
-; N/A                                     ; 159.90 MHz ( period = 6.254 ns )                    ; state.10        ; countT1[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.545 ns                ;
-; N/A                                     ; 166.36 MHz ( period = 6.011 ns )                    ; state.10        ; countT1[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.302 ns                ;
-; N/A                                     ; 168.07 MHz ( period = 5.950 ns )                    ; state.01        ; countT1[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.241 ns                ;
-; N/A                                     ; 168.12 MHz ( period = 5.948 ns )                    ; state.01        ; countT1[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.239 ns                ;
-; N/A                                     ; 168.15 MHz ( period = 5.947 ns )                    ; state.01        ; countT1[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.238 ns                ;
-; N/A                                     ; 168.18 MHz ( period = 5.946 ns )                    ; state.01        ; countT1[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.237 ns                ;
-; N/A                                     ; 168.21 MHz ( period = 5.945 ns )                    ; state.01        ; countT1[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.236 ns                ;
-; N/A                                     ; 169.46 MHz ( period = 5.901 ns )                    ; state.10        ; countT1[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.192 ns                ;
-; N/A                                     ; 169.52 MHz ( period = 5.899 ns )                    ; state.10        ; countT1[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.190 ns                ;
-; Timing analysis restricted to 200 rows. ; To change the limit use Settings (Assignments menu) ;                 ;                 ;            ;          ;                             ;                           ;                         ;
-+-----------------------------------------+-----------------------------------------------------+-----------------+-----------------+------------+----------+-----------------------------+---------------------------+-------------------------+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clock Setup: 'clk'                                                                                                                                                                                 ;
++-------+------------------------------------------------+---------------+---------------+------------+----------+-----------------------------+---------------------------+-------------------------+
+; Slack ; Actual fmax (period)                           ; From          ; To            ; From Clock ; To Clock ; Required Setup Relationship ; Required Longest P2P Time ; Actual Longest P2P Time ;
++-------+------------------------------------------------+---------------+---------------+------------+----------+-----------------------------+---------------------------+-------------------------+
+; N/A   ; 93.48 MHz ( period = 10.698 ns )               ; count[3]~reg0 ; count[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.989 ns                ;
+; N/A   ; 93.48 MHz ( period = 10.697 ns )               ; count[3]~reg0 ; count[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.988 ns                ;
+; N/A   ; 93.55 MHz ( period = 10.690 ns )               ; count[3]~reg0 ; count[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.981 ns                ;
+; N/A   ; 93.70 MHz ( period = 10.672 ns )               ; count[0]~reg0 ; count[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.963 ns                ;
+; N/A   ; 93.71 MHz ( period = 10.671 ns )               ; count[0]~reg0 ; count[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.962 ns                ;
+; N/A   ; 93.77 MHz ( period = 10.664 ns )               ; count[0]~reg0 ; count[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.955 ns                ;
+; N/A   ; 93.90 MHz ( period = 10.650 ns )               ; count[2]~reg0 ; count[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.941 ns                ;
+; N/A   ; 93.91 MHz ( period = 10.649 ns )               ; count[2]~reg0 ; count[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.940 ns                ;
+; N/A   ; 93.97 MHz ( period = 10.642 ns )               ; count[2]~reg0 ; count[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.933 ns                ;
+; N/A   ; 94.59 MHz ( period = 10.572 ns )               ; count[5]~reg0 ; count[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.863 ns                ;
+; N/A   ; 94.60 MHz ( period = 10.571 ns )               ; count[5]~reg0 ; count[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.862 ns                ;
+; N/A   ; 94.66 MHz ( period = 10.564 ns )               ; count[2]~reg0 ; state.00      ; clk        ; clk      ; None                        ; None                      ; 9.855 ns                ;
+; N/A   ; 94.66 MHz ( period = 10.564 ns )               ; count[5]~reg0 ; count[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.855 ns                ;
+; N/A   ; 95.04 MHz ( period = 10.522 ns )               ; count[6]~reg0 ; count[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.813 ns                ;
+; N/A   ; 95.05 MHz ( period = 10.521 ns )               ; count[6]~reg0 ; count[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.812 ns                ;
+; N/A   ; 95.11 MHz ( period = 10.514 ns )               ; count[6]~reg0 ; count[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.805 ns                ;
+; N/A   ; 95.46 MHz ( period = 10.476 ns )               ; count[1]~reg0 ; count[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.767 ns                ;
+; N/A   ; 95.47 MHz ( period = 10.475 ns )               ; count[1]~reg0 ; count[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.766 ns                ;
+; N/A   ; 95.53 MHz ( period = 10.468 ns )               ; count[1]~reg0 ; count[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.759 ns                ;
+; N/A   ; 96.90 MHz ( period = 10.320 ns )               ; count[0]~reg0 ; count[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.611 ns                ;
+; N/A   ; 97.52 MHz ( period = 10.254 ns )               ; count[3]~reg0 ; count[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.545 ns                ;
+; N/A   ; 97.67 MHz ( period = 10.239 ns )               ; count[3]~reg0 ; count[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.530 ns                ;
+; N/A   ; 97.77 MHz ( period = 10.228 ns )               ; count[0]~reg0 ; count[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.519 ns                ;
+; N/A   ; 97.98 MHz ( period = 10.206 ns )               ; count[2]~reg0 ; count[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.497 ns                ;
+; N/A   ; 98.23 MHz ( period = 10.180 ns )               ; count[1]~reg0 ; state.00      ; clk        ; clk      ; None                        ; None                      ; 9.471 ns                ;
+; N/A   ; 98.74 MHz ( period = 10.128 ns )               ; count[5]~reg0 ; count[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.419 ns                ;
+; N/A   ; 98.88 MHz ( period = 10.113 ns )               ; count[5]~reg0 ; count[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.404 ns                ;
+; N/A   ; 98.98 MHz ( period = 10.103 ns )               ; count[4]~reg0 ; count[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.394 ns                ;
+; N/A   ; 98.99 MHz ( period = 10.102 ns )               ; count[4]~reg0 ; count[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.393 ns                ;
+; N/A   ; 99.06 MHz ( period = 10.095 ns )               ; count[4]~reg0 ; count[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.386 ns                ;
+; N/A   ; 99.23 MHz ( period = 10.078 ns )               ; count[6]~reg0 ; count[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.369 ns                ;
+; N/A   ; 99.37 MHz ( period = 10.063 ns )               ; count[6]~reg0 ; count[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.354 ns                ;
+; N/A   ; 99.55 MHz ( period = 10.045 ns )               ; count[2]~reg0 ; count[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.336 ns                ;
+; N/A   ; 99.68 MHz ( period = 10.032 ns )               ; count[1]~reg0 ; count[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.323 ns                ;
+; N/A   ; 99.74 MHz ( period = 10.026 ns )               ; count[0]~reg0 ; state.00      ; clk        ; clk      ; None                        ; None                      ; 9.317 ns                ;
+; N/A   ; 99.83 MHz ( period = 10.017 ns )               ; count[1]~reg0 ; count[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.308 ns                ;
+; N/A   ; 99.91 MHz ( period = 10.009 ns )               ; count[3]~reg0 ; count[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.300 ns                ;
+; N/A   ; 100.17 MHz ( period = 9.983 ns )               ; count[0]~reg0 ; count[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.274 ns                ;
+; N/A   ; 100.20 MHz ( period = 9.980 ns )               ; count[7]~reg0 ; count[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.271 ns                ;
+; N/A   ; 100.21 MHz ( period = 9.979 ns )               ; count[7]~reg0 ; count[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.270 ns                ;
+; N/A   ; 100.28 MHz ( period = 9.972 ns )               ; count[7]~reg0 ; count[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.263 ns                ;
+; N/A   ; 100.39 MHz ( period = 9.961 ns )               ; count[2]~reg0 ; count[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.252 ns                ;
+; N/A   ; 100.81 MHz ( period = 9.920 ns )               ; count[3]~reg0 ; state.00      ; clk        ; clk      ; None                        ; None                      ; 9.211 ns                ;
+; N/A   ; 101.18 MHz ( period = 9.883 ns )               ; count[5]~reg0 ; count[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.174 ns                ;
+; N/A   ; 101.43 MHz ( period = 9.859 ns )               ; count[2]~reg0 ; state.10      ; clk        ; clk      ; None                        ; None                      ; 9.150 ns                ;
+; N/A   ; 101.70 MHz ( period = 9.833 ns )               ; count[6]~reg0 ; count[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.124 ns                ;
+; N/A   ; 102.18 MHz ( period = 9.787 ns )               ; count[1]~reg0 ; count[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.078 ns                ;
+; N/A   ; 102.98 MHz ( period = 9.711 ns )               ; count[3]~reg0 ; count[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 9.002 ns                ;
+; N/A   ; 103.25 MHz ( period = 9.685 ns )               ; count[0]~reg0 ; count[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.976 ns                ;
+; N/A   ; 103.49 MHz ( period = 9.663 ns )               ; count[2]~reg0 ; count[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.954 ns                ;
+; N/A   ; 103.53 MHz ( period = 9.659 ns )               ; count[4]~reg0 ; count[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.950 ns                ;
+; N/A   ; 103.69 MHz ( period = 9.644 ns )               ; count[4]~reg0 ; count[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.935 ns                ;
+; N/A   ; 104.33 MHz ( period = 9.585 ns )               ; count[5]~reg0 ; count[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.876 ns                ;
+; N/A   ; 104.87 MHz ( period = 9.536 ns )               ; count[7]~reg0 ; count[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.827 ns                ;
+; N/A   ; 104.88 MHz ( period = 9.535 ns )               ; count[6]~reg0 ; count[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.826 ns                ;
+; N/A   ; 105.03 MHz ( period = 9.521 ns )               ; count[7]~reg0 ; count[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.812 ns                ;
+; N/A   ; 105.36 MHz ( period = 9.491 ns )               ; count[3]~reg0 ; count[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.782 ns                ;
+; N/A   ; 105.39 MHz ( period = 9.489 ns )               ; count[1]~reg0 ; count[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.780 ns                ;
+; N/A   ; 105.54 MHz ( period = 9.475 ns )               ; count[1]~reg0 ; state.10      ; clk        ; clk      ; None                        ; None                      ; 8.766 ns                ;
+; N/A   ; 105.65 MHz ( period = 9.465 ns )               ; count[0]~reg0 ; count[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.756 ns                ;
+; N/A   ; 105.90 MHz ( period = 9.443 ns )               ; count[2]~reg0 ; count[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.734 ns                ;
+; N/A   ; 106.22 MHz ( period = 9.414 ns )               ; count[4]~reg0 ; count[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.705 ns                ;
+; N/A   ; 106.61 MHz ( period = 9.380 ns )               ; count[2]~reg0 ; state.01      ; clk        ; clk      ; None                        ; None                      ; 8.671 ns                ;
+; N/A   ; 106.78 MHz ( period = 9.365 ns )               ; count[5]~reg0 ; count[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.656 ns                ;
+; N/A   ; 107.28 MHz ( period = 9.321 ns )               ; count[0]~reg0 ; state.10      ; clk        ; clk      ; None                        ; None                      ; 8.612 ns                ;
+; N/A   ; 107.35 MHz ( period = 9.315 ns )               ; count[6]~reg0 ; count[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.606 ns                ;
+; N/A   ; 107.63 MHz ( period = 9.291 ns )               ; count[7]~reg0 ; count[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.582 ns                ;
+; N/A   ; 107.89 MHz ( period = 9.269 ns )               ; count[1]~reg0 ; count[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.560 ns                ;
+; N/A   ; 108.05 MHz ( period = 9.255 ns )               ; count[5]~reg0 ; state.00      ; clk        ; clk      ; None                        ; None                      ; 8.546 ns                ;
+; N/A   ; 108.52 MHz ( period = 9.215 ns )               ; count[3]~reg0 ; state.10      ; clk        ; clk      ; None                        ; None                      ; 8.506 ns                ;
+; N/A   ; 108.64 MHz ( period = 9.205 ns )               ; count[6]~reg0 ; state.00      ; clk        ; clk      ; None                        ; None                      ; 8.496 ns                ;
+; N/A   ; 108.90 MHz ( period = 9.183 ns )               ; count[4]~reg0 ; state.00      ; clk        ; clk      ; None                        ; None                      ; 8.474 ns                ;
+; N/A   ; 109.64 MHz ( period = 9.121 ns )               ; count[3]~reg0 ; state.01      ; clk        ; clk      ; None                        ; None                      ; 8.412 ns                ;
+; N/A   ; 109.70 MHz ( period = 9.116 ns )               ; count[4]~reg0 ; count[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.407 ns                ;
+; N/A   ; 109.95 MHz ( period = 9.095 ns )               ; count[0]~reg0 ; state.01      ; clk        ; clk      ; None                        ; None                      ; 8.386 ns                ;
+; N/A   ; 111.16 MHz ( period = 8.996 ns )               ; count[1]~reg0 ; state.01      ; clk        ; clk      ; None                        ; None                      ; 8.287 ns                ;
+; N/A   ; 111.17 MHz ( period = 8.995 ns )               ; count[5]~reg0 ; state.01      ; clk        ; clk      ; None                        ; None                      ; 8.286 ns                ;
+; N/A   ; 111.20 MHz ( period = 8.993 ns )               ; count[7]~reg0 ; count[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.284 ns                ;
+; N/A   ; 111.79 MHz ( period = 8.945 ns )               ; count[6]~reg0 ; state.01      ; clk        ; clk      ; None                        ; None                      ; 8.236 ns                ;
+; N/A   ; 112.41 MHz ( period = 8.896 ns )               ; count[4]~reg0 ; count[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.187 ns                ;
+; N/A   ; 113.99 MHz ( period = 8.773 ns )               ; count[7]~reg0 ; count[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 8.064 ns                ;
+; N/A   ; 115.43 MHz ( period = 8.663 ns )               ; count[7]~reg0 ; state.00      ; clk        ; clk      ; None                        ; None                      ; 7.954 ns                ;
+; N/A   ; 117.29 MHz ( period = 8.526 ns )               ; count[4]~reg0 ; state.01      ; clk        ; clk      ; None                        ; None                      ; 7.817 ns                ;
+; N/A   ; 117.95 MHz ( period = 8.478 ns )               ; count[4]~reg0 ; state.10      ; clk        ; clk      ; None                        ; None                      ; 7.769 ns                ;
+; N/A   ; 119.01 MHz ( period = 8.403 ns )               ; count[7]~reg0 ; state.01      ; clk        ; clk      ; None                        ; None                      ; 7.694 ns                ;
+; N/A   ; 126.97 MHz ( period = 7.876 ns )               ; count[3]~reg0 ; PulseOut~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.167 ns                ;
+; N/A   ; 127.39 MHz ( period = 7.850 ns )               ; count[0]~reg0 ; PulseOut~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.141 ns                ;
+; N/A   ; 128.67 MHz ( period = 7.772 ns )               ; count[6]~reg0 ; state.10      ; clk        ; clk      ; None                        ; None                      ; 7.063 ns                ;
+; N/A   ; 129.03 MHz ( period = 7.750 ns )               ; count[5]~reg0 ; PulseOut~reg0 ; clk        ; clk      ; None                        ; None                      ; 7.041 ns                ;
+; N/A   ; 129.03 MHz ( period = 7.750 ns )               ; count[5]~reg0 ; state.10      ; clk        ; clk      ; None                        ; None                      ; 7.041 ns                ;
+; N/A   ; 129.87 MHz ( period = 7.700 ns )               ; count[6]~reg0 ; PulseOut~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.991 ns                ;
+; N/A   ; 130.65 MHz ( period = 7.654 ns )               ; count[1]~reg0 ; PulseOut~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.945 ns                ;
+; N/A   ; 131.44 MHz ( period = 7.608 ns )               ; count[2]~reg0 ; PulseOut~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.899 ns                ;
+; N/A   ; 137.34 MHz ( period = 7.281 ns )               ; count[4]~reg0 ; PulseOut~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.572 ns                ;
+; N/A   ; 138.56 MHz ( period = 7.217 ns )               ; state.01      ; count[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.508 ns                ;
+; N/A   ; 138.58 MHz ( period = 7.216 ns )               ; state.01      ; count[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.507 ns                ;
+; N/A   ; 138.72 MHz ( period = 7.209 ns )               ; state.01      ; count[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.500 ns                ;
+; N/A   ; 139.70 MHz ( period = 7.158 ns )               ; count[7]~reg0 ; PulseOut~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.449 ns                ;
+; N/A   ; 139.70 MHz ( period = 7.158 ns )               ; count[7]~reg0 ; state.10      ; clk        ; clk      ; None                        ; None                      ; 6.449 ns                ;
+; N/A   ; 139.90 MHz ( period = 7.148 ns )               ; state.10      ; state.00      ; clk        ; clk      ; None                        ; None                      ; 6.439 ns                ;
+; N/A   ; 141.66 MHz ( period = 7.059 ns )               ; state.10      ; count[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.350 ns                ;
+; N/A   ; 145.05 MHz ( period = 6.894 ns )               ; state.10      ; count[2]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.185 ns                ;
+; N/A   ; 145.16 MHz ( period = 6.889 ns )               ; state.10      ; count[1]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.180 ns                ;
+; N/A   ; 145.18 MHz ( period = 6.888 ns )               ; state.10      ; state.01      ; clk        ; clk      ; None                        ; None                      ; 6.179 ns                ;
+; N/A   ; 146.31 MHz ( period = 6.835 ns )               ; state.10      ; count[3]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.126 ns                ;
+; N/A   ; 147.65 MHz ( period = 6.773 ns )               ; state.01      ; count[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 6.064 ns                ;
+; N/A   ; 151.75 MHz ( period = 6.590 ns )               ; state.10      ; count[6]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.881 ns                ;
+; N/A   ; 153.19 MHz ( period = 6.528 ns )               ; state.01      ; count[7]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.819 ns                ;
+; N/A   ; 160.51 MHz ( period = 6.230 ns )               ; state.01      ; count[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.521 ns                ;
+; N/A   ; 165.56 MHz ( period = 6.040 ns )               ; state.10      ; count[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.331 ns                ;
+; N/A   ; 165.92 MHz ( period = 6.027 ns )               ; state.10      ; count[4]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.318 ns                ;
+; N/A   ; 166.39 MHz ( period = 6.010 ns )               ; state.01      ; count[5]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.301 ns                ;
+; N/A   ; 171.35 MHz ( period = 5.836 ns )               ; state.10      ; count[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 5.127 ns                ;
+; N/A   ; 223.16 MHz ( period = 4.481 ns )               ; state.01      ; count[0]~reg0 ; clk        ; clk      ; None                        ; None                      ; 3.772 ns                ;
+; N/A   ; 240.50 MHz ( period = 4.158 ns )               ; state.00      ; state.00      ; clk        ; clk      ; None                        ; None                      ; 3.449 ns                ;
+; N/A   ; 261.30 MHz ( period = 3.827 ns )               ; state.01      ; state.00      ; clk        ; clk      ; None                        ; None                      ; 3.118 ns                ;
+; N/A   ; 273.22 MHz ( period = 3.660 ns )               ; state.00      ; state.10      ; clk        ; clk      ; None                        ; None                      ; 2.951 ns                ;
+; N/A   ; 273.60 MHz ( period = 3.655 ns )               ; state.00      ; state.01      ; clk        ; clk      ; None                        ; None                      ; 2.946 ns                ;
+; N/A   ; 275.86 MHz ( period = 3.625 ns )               ; prePulseIn    ; state.00      ; clk        ; clk      ; None                        ; None                      ; 2.916 ns                ;
+; N/A   ; 299.94 MHz ( period = 3.334 ns )               ; PulseOut~reg0 ; PulseOut~reg0 ; clk        ; clk      ; None                        ; None                      ; 2.625 ns                ;
+; N/A   ; Restricted to 304.04 MHz ( period = 3.289 ns ) ; state.10      ; PulseOut~reg0 ; clk        ; clk      ; None                        ; None                      ; 2.447 ns                ;
+; N/A   ; Restricted to 304.04 MHz ( period = 3.289 ns ) ; prePulseIn    ; state.10      ; clk        ; clk      ; None                        ; None                      ; 2.418 ns                ;
+; N/A   ; Restricted to 304.04 MHz ( period = 3.289 ns ) ; state.01      ; state.10      ; clk        ; clk      ; None                        ; None                      ; 2.413 ns                ;
+; N/A   ; Restricted to 304.04 MHz ( period = 3.289 ns ) ; prePulseIn    ; state.01      ; clk        ; clk      ; None                        ; None                      ; 2.413 ns                ;
+; N/A   ; Restricted to 304.04 MHz ( period = 3.289 ns ) ; state.01      ; PulseOut~reg0 ; clk        ; clk      ; None                        ; None                      ; 2.125 ns                ;
+; N/A   ; Restricted to 304.04 MHz ( period = 3.289 ns ) ; state.01      ; state.01      ; clk        ; clk      ; None                        ; None                      ; 2.119 ns                ;
+; N/A   ; Restricted to 304.04 MHz ( period = 3.289 ns ) ; state.10      ; state.10      ; clk        ; clk      ; None                        ; None                      ; 2.093 ns                ;
++-------+------------------------------------------------+---------------+---------------+------------+----------+-----------------------------+---------------------------+-------------------------+
 
 
-+--------------------------------------------------------------------------+
-; tsu                                                                      ;
-+-------+--------------+------------+---------+-----------------+----------+
-; Slack ; Required tsu ; Actual tsu ; From    ; To              ; To Clock ;
-+-------+--------------+------------+---------+-----------------+----------+
-; N/A   ; None         ; 14.115 ns  ; T1[1]   ; countT1[0]~reg0 ; clk      ;
-; N/A   ; None         ; 13.618 ns  ; T1[0]   ; countT1[0]~reg0 ; clk      ;
-; N/A   ; None         ; 13.589 ns  ; T1[1]   ; countT1[1]~reg0 ; clk      ;
-; N/A   ; None         ; 13.588 ns  ; T1[1]   ; countT1[7]~reg0 ; clk      ;
-; N/A   ; None         ; 13.092 ns  ; T1[0]   ; countT1[1]~reg0 ; clk      ;
-; N/A   ; None         ; 13.091 ns  ; T1[0]   ; countT1[7]~reg0 ; clk      ;
-; N/A   ; None         ; 13.061 ns  ; T1[1]   ; countT1[3]~reg0 ; clk      ;
-; N/A   ; None         ; 13.059 ns  ; T1[1]   ; countT1[5]~reg0 ; clk      ;
-; N/A   ; None         ; 13.058 ns  ; T1[1]   ; countT1[2]~reg0 ; clk      ;
-; N/A   ; None         ; 13.057 ns  ; T1[1]   ; countT1[6]~reg0 ; clk      ;
-; N/A   ; None         ; 13.056 ns  ; T1[1]   ; countT1[4]~reg0 ; clk      ;
-; N/A   ; None         ; 12.852 ns  ; T1[1]   ; state.10        ; clk      ;
-; N/A   ; None         ; 12.851 ns  ; T1[1]   ; state.00        ; clk      ;
-; N/A   ; None         ; 12.564 ns  ; T1[0]   ; countT1[3]~reg0 ; clk      ;
-; N/A   ; None         ; 12.562 ns  ; T1[0]   ; countT1[5]~reg0 ; clk      ;
-; N/A   ; None         ; 12.561 ns  ; T1[0]   ; countT1[2]~reg0 ; clk      ;
-; N/A   ; None         ; 12.560 ns  ; T1[0]   ; countT1[6]~reg0 ; clk      ;
-; N/A   ; None         ; 12.559 ns  ; T1[0]   ; countT1[4]~reg0 ; clk      ;
-; N/A   ; None         ; 12.395 ns  ; T1[1]   ; state.01        ; clk      ;
-; N/A   ; None         ; 12.355 ns  ; T1[0]   ; state.10        ; clk      ;
-; N/A   ; None         ; 12.354 ns  ; T1[0]   ; state.00        ; clk      ;
-; N/A   ; None         ; 12.293 ns  ; T1[3]   ; countT1[0]~reg0 ; clk      ;
-; N/A   ; None         ; 12.212 ns  ; T1[2]   ; countT1[0]~reg0 ; clk      ;
-; N/A   ; None         ; 11.898 ns  ; T1[0]   ; state.01        ; clk      ;
-; N/A   ; None         ; 11.869 ns  ; T1[4]   ; countT1[0]~reg0 ; clk      ;
-; N/A   ; None         ; 11.767 ns  ; T1[3]   ; countT1[1]~reg0 ; clk      ;
-; N/A   ; None         ; 11.766 ns  ; T1[3]   ; countT1[7]~reg0 ; clk      ;
-; N/A   ; None         ; 11.686 ns  ; T1[2]   ; countT1[1]~reg0 ; clk      ;
-; N/A   ; None         ; 11.685 ns  ; T1[2]   ; countT1[7]~reg0 ; clk      ;
-; N/A   ; None         ; 11.628 ns  ; T2[5]   ; PulseOut~reg0   ; clk      ;
-; N/A   ; None         ; 11.548 ns  ; T2[5]   ; countT2[5]~reg0 ; clk      ;
-; N/A   ; None         ; 11.547 ns  ; T2[5]   ; countT2[4]~reg0 ; clk      ;
-; N/A   ; None         ; 11.469 ns  ; T1[5]   ; countT1[0]~reg0 ; clk      ;
-; N/A   ; None         ; 11.346 ns  ; T2[0]   ; PulseOut~reg0   ; clk      ;
-; N/A   ; None         ; 11.343 ns  ; T1[4]   ; countT1[1]~reg0 ; clk      ;
-; N/A   ; None         ; 11.342 ns  ; T1[4]   ; countT1[7]~reg0 ; clk      ;
-; N/A   ; None         ; 11.337 ns  ; T2[3]   ; PulseOut~reg0   ; clk      ;
-; N/A   ; None         ; 11.266 ns  ; T2[0]   ; countT2[5]~reg0 ; clk      ;
-; N/A   ; None         ; 11.265 ns  ; T2[0]   ; countT2[4]~reg0 ; clk      ;
-; N/A   ; None         ; 11.257 ns  ; T2[3]   ; countT2[5]~reg0 ; clk      ;
-; N/A   ; None         ; 11.256 ns  ; T2[3]   ; countT2[4]~reg0 ; clk      ;
-; N/A   ; None         ; 11.239 ns  ; T1[3]   ; countT1[3]~reg0 ; clk      ;
-; N/A   ; None         ; 11.237 ns  ; T1[3]   ; countT1[5]~reg0 ; clk      ;
-; N/A   ; None         ; 11.236 ns  ; T1[3]   ; countT1[2]~reg0 ; clk      ;
-; N/A   ; None         ; 11.235 ns  ; T1[3]   ; countT1[6]~reg0 ; clk      ;
-; N/A   ; None         ; 11.234 ns  ; T1[3]   ; countT1[4]~reg0 ; clk      ;
-; N/A   ; None         ; 11.218 ns  ; T2[5]   ; state.01        ; clk      ;
-; N/A   ; None         ; 11.213 ns  ; T2[5]   ; state.00        ; clk      ;
-; N/A   ; None         ; 11.211 ns  ; T2[5]   ; state.10        ; clk      ;
-; N/A   ; None         ; 11.158 ns  ; T1[2]   ; countT1[3]~reg0 ; clk      ;
-; N/A   ; None         ; 11.156 ns  ; T1[2]   ; countT1[5]~reg0 ; clk      ;
-; N/A   ; None         ; 11.155 ns  ; T1[2]   ; countT1[2]~reg0 ; clk      ;
-; N/A   ; None         ; 11.154 ns  ; T1[2]   ; countT1[6]~reg0 ; clk      ;
-; N/A   ; None         ; 11.153 ns  ; T1[2]   ; countT1[4]~reg0 ; clk      ;
-; N/A   ; None         ; 11.103 ns  ; T1[6]   ; countT1[0]~reg0 ; clk      ;
-; N/A   ; None         ; 11.092 ns  ; T2[5]   ; countT2[7]~reg0 ; clk      ;
-; N/A   ; None         ; 11.091 ns  ; T2[5]   ; countT2[6]~reg0 ; clk      ;
-; N/A   ; None         ; 11.034 ns  ; T2[4]   ; PulseOut~reg0   ; clk      ;
-; N/A   ; None         ; 11.030 ns  ; T1[3]   ; state.10        ; clk      ;
-; N/A   ; None         ; 11.029 ns  ; T1[3]   ; state.00        ; clk      ;
-; N/A   ; None         ; 11.017 ns  ; T2[1]   ; PulseOut~reg0   ; clk      ;
-; N/A   ; None         ; 10.954 ns  ; T2[4]   ; countT2[5]~reg0 ; clk      ;
-; N/A   ; None         ; 10.953 ns  ; T2[4]   ; countT2[4]~reg0 ; clk      ;
-; N/A   ; None         ; 10.949 ns  ; T1[2]   ; state.10        ; clk      ;
-; N/A   ; None         ; 10.948 ns  ; T1[2]   ; state.00        ; clk      ;
-; N/A   ; None         ; 10.943 ns  ; T1[5]   ; countT1[1]~reg0 ; clk      ;
-; N/A   ; None         ; 10.942 ns  ; T1[5]   ; countT1[7]~reg0 ; clk      ;
-; N/A   ; None         ; 10.937 ns  ; T2[1]   ; countT2[5]~reg0 ; clk      ;
-; N/A   ; None         ; 10.936 ns  ; T2[0]   ; state.01        ; clk      ;
-; N/A   ; None         ; 10.936 ns  ; T2[1]   ; countT2[4]~reg0 ; clk      ;
-; N/A   ; None         ; 10.931 ns  ; T2[0]   ; state.00        ; clk      ;
-; N/A   ; None         ; 10.929 ns  ; T2[0]   ; state.10        ; clk      ;
-; N/A   ; None         ; 10.927 ns  ; T2[3]   ; state.01        ; clk      ;
-; N/A   ; None         ; 10.922 ns  ; T2[3]   ; state.00        ; clk      ;
-; N/A   ; None         ; 10.920 ns  ; T2[3]   ; state.10        ; clk      ;
-; N/A   ; None         ; 10.888 ns  ; T2[2]   ; PulseOut~reg0   ; clk      ;
-; N/A   ; None         ; 10.815 ns  ; T1[4]   ; countT1[3]~reg0 ; clk      ;
-; N/A   ; None         ; 10.813 ns  ; T1[4]   ; countT1[5]~reg0 ; clk      ;
-; N/A   ; None         ; 10.812 ns  ; T1[4]   ; countT1[2]~reg0 ; clk      ;
-; N/A   ; None         ; 10.811 ns  ; T1[4]   ; countT1[6]~reg0 ; clk      ;
-; N/A   ; None         ; 10.810 ns  ; T2[0]   ; countT2[7]~reg0 ; clk      ;
-; N/A   ; None         ; 10.810 ns  ; T1[4]   ; countT1[4]~reg0 ; clk      ;
-; N/A   ; None         ; 10.809 ns  ; T2[0]   ; countT2[6]~reg0 ; clk      ;
-; N/A   ; None         ; 10.808 ns  ; T2[2]   ; countT2[5]~reg0 ; clk      ;
-; N/A   ; None         ; 10.807 ns  ; T2[2]   ; countT2[4]~reg0 ; clk      ;
-; N/A   ; None         ; 10.801 ns  ; T2[3]   ; countT2[7]~reg0 ; clk      ;
-; N/A   ; None         ; 10.800 ns  ; T2[3]   ; countT2[6]~reg0 ; clk      ;
-; N/A   ; None         ; 10.624 ns  ; T2[4]   ; state.01        ; clk      ;
-; N/A   ; None         ; 10.619 ns  ; T2[4]   ; state.00        ; clk      ;
-; N/A   ; None         ; 10.617 ns  ; T2[4]   ; state.10        ; clk      ;
-; N/A   ; None         ; 10.607 ns  ; T2[1]   ; state.01        ; clk      ;
-; N/A   ; None         ; 10.606 ns  ; T1[4]   ; state.10        ; clk      ;
-; N/A   ; None         ; 10.605 ns  ; T1[4]   ; state.00        ; clk      ;
-; N/A   ; None         ; 10.602 ns  ; T2[1]   ; state.00        ; clk      ;
-; N/A   ; None         ; 10.600 ns  ; T2[1]   ; state.10        ; clk      ;
-; N/A   ; None         ; 10.577 ns  ; T1[6]   ; countT1[1]~reg0 ; clk      ;
-; N/A   ; None         ; 10.576 ns  ; T1[6]   ; countT1[7]~reg0 ; clk      ;
-; N/A   ; None         ; 10.573 ns  ; T1[3]   ; state.01        ; clk      ;
-; N/A   ; None         ; 10.498 ns  ; T2[4]   ; countT2[7]~reg0 ; clk      ;
-; N/A   ; None         ; 10.497 ns  ; T2[4]   ; countT2[6]~reg0 ; clk      ;
-; N/A   ; None         ; 10.492 ns  ; T1[2]   ; state.01        ; clk      ;
-; N/A   ; None         ; 10.481 ns  ; T2[1]   ; countT2[7]~reg0 ; clk      ;
-; N/A   ; None         ; 10.480 ns  ; T2[1]   ; countT2[6]~reg0 ; clk      ;
-; N/A   ; None         ; 10.478 ns  ; T2[2]   ; state.01        ; clk      ;
-; N/A   ; None         ; 10.473 ns  ; T2[2]   ; state.00        ; clk      ;
-; N/A   ; None         ; 10.471 ns  ; T2[2]   ; state.10        ; clk      ;
-; N/A   ; None         ; 10.450 ns  ; T2[5]   ; countT2[1]~reg0 ; clk      ;
-; N/A   ; None         ; 10.441 ns  ; T2[5]   ; countT2[3]~reg0 ; clk      ;
-; N/A   ; None         ; 10.415 ns  ; T1[5]   ; countT1[3]~reg0 ; clk      ;
-; N/A   ; None         ; 10.413 ns  ; T1[5]   ; countT1[5]~reg0 ; clk      ;
-; N/A   ; None         ; 10.412 ns  ; T1[5]   ; countT1[2]~reg0 ; clk      ;
-; N/A   ; None         ; 10.411 ns  ; T1[5]   ; countT1[6]~reg0 ; clk      ;
-; N/A   ; None         ; 10.410 ns  ; T1[5]   ; countT1[4]~reg0 ; clk      ;
-; N/A   ; None         ; 10.352 ns  ; T2[2]   ; countT2[7]~reg0 ; clk      ;
-; N/A   ; None         ; 10.351 ns  ; T2[2]   ; countT2[6]~reg0 ; clk      ;
-; N/A   ; None         ; 10.240 ns  ; T2[5]   ; countT2[2]~reg0 ; clk      ;
-; N/A   ; None         ; 10.206 ns  ; T1[5]   ; state.10        ; clk      ;
-; N/A   ; None         ; 10.205 ns  ; T1[5]   ; state.00        ; clk      ;
-; N/A   ; None         ; 10.168 ns  ; T2[0]   ; countT2[1]~reg0 ; clk      ;
-; N/A   ; None         ; 10.159 ns  ; T2[0]   ; countT2[3]~reg0 ; clk      ;
-; N/A   ; None         ; 10.159 ns  ; T2[3]   ; countT2[1]~reg0 ; clk      ;
-; N/A   ; None         ; 10.150 ns  ; T2[3]   ; countT2[3]~reg0 ; clk      ;
-; N/A   ; None         ; 10.149 ns  ; T1[4]   ; state.01        ; clk      ;
-; N/A   ; None         ; 10.049 ns  ; T1[6]   ; countT1[3]~reg0 ; clk      ;
-; N/A   ; None         ; 10.047 ns  ; T1[6]   ; countT1[5]~reg0 ; clk      ;
-; N/A   ; None         ; 10.046 ns  ; T1[6]   ; countT1[2]~reg0 ; clk      ;
-; N/A   ; None         ; 10.045 ns  ; T1[6]   ; countT1[6]~reg0 ; clk      ;
-; N/A   ; None         ; 10.044 ns  ; T1[6]   ; countT1[4]~reg0 ; clk      ;
-; N/A   ; None         ; 9.958 ns   ; T2[0]   ; countT2[2]~reg0 ; clk      ;
-; N/A   ; None         ; 9.949 ns   ; T2[3]   ; countT2[2]~reg0 ; clk      ;
-; N/A   ; None         ; 9.856 ns   ; T2[4]   ; countT2[1]~reg0 ; clk      ;
-; N/A   ; None         ; 9.847 ns   ; T2[4]   ; countT2[3]~reg0 ; clk      ;
-; N/A   ; None         ; 9.841 ns   ; T2[6]   ; PulseOut~reg0   ; clk      ;
-; N/A   ; None         ; 9.840 ns   ; T1[6]   ; state.10        ; clk      ;
-; N/A   ; None         ; 9.839 ns   ; T2[1]   ; countT2[1]~reg0 ; clk      ;
-; N/A   ; None         ; 9.839 ns   ; T1[6]   ; state.00        ; clk      ;
-; N/A   ; None         ; 9.830 ns   ; T2[1]   ; countT2[3]~reg0 ; clk      ;
-; N/A   ; None         ; 9.761 ns   ; T2[6]   ; countT2[5]~reg0 ; clk      ;
-; N/A   ; None         ; 9.760 ns   ; T2[6]   ; countT2[4]~reg0 ; clk      ;
-; N/A   ; None         ; 9.749 ns   ; T1[5]   ; state.01        ; clk      ;
-; N/A   ; None         ; 9.710 ns   ; T2[2]   ; countT2[1]~reg0 ; clk      ;
-; N/A   ; None         ; 9.701 ns   ; T2[2]   ; countT2[3]~reg0 ; clk      ;
-; N/A   ; None         ; 9.646 ns   ; T2[4]   ; countT2[2]~reg0 ; clk      ;
-; N/A   ; None         ; 9.629 ns   ; T2[1]   ; countT2[2]~reg0 ; clk      ;
-; N/A   ; None         ; 9.502 ns   ; T2[5]   ; countT2[0]~reg0 ; clk      ;
-; N/A   ; None         ; 9.500 ns   ; T2[2]   ; countT2[2]~reg0 ; clk      ;
-; N/A   ; None         ; 9.431 ns   ; T2[6]   ; state.01        ; clk      ;
-; N/A   ; None         ; 9.426 ns   ; T2[6]   ; state.00        ; clk      ;
-; N/A   ; None         ; 9.424 ns   ; T2[6]   ; state.10        ; clk      ;
-; N/A   ; None         ; 9.383 ns   ; T1[6]   ; state.01        ; clk      ;
-; N/A   ; None         ; 9.305 ns   ; T2[6]   ; countT2[7]~reg0 ; clk      ;
-; N/A   ; None         ; 9.304 ns   ; T2[6]   ; countT2[6]~reg0 ; clk      ;
-; N/A   ; None         ; 9.298 ns   ; T1[7]   ; countT1[0]~reg0 ; clk      ;
-; N/A   ; None         ; 9.220 ns   ; T2[0]   ; countT2[0]~reg0 ; clk      ;
-; N/A   ; None         ; 9.211 ns   ; T2[3]   ; countT2[0]~reg0 ; clk      ;
-; N/A   ; None         ; 9.007 ns   ; T1[7]   ; state.10        ; clk      ;
-; N/A   ; None         ; 9.006 ns   ; T1[7]   ; state.00        ; clk      ;
-; N/A   ; None         ; 8.908 ns   ; T2[4]   ; countT2[0]~reg0 ; clk      ;
-; N/A   ; None         ; 8.891 ns   ; T2[1]   ; countT2[0]~reg0 ; clk      ;
-; N/A   ; None         ; 8.772 ns   ; T1[7]   ; countT1[1]~reg0 ; clk      ;
-; N/A   ; None         ; 8.771 ns   ; T1[7]   ; countT1[7]~reg0 ; clk      ;
-; N/A   ; None         ; 8.762 ns   ; T2[2]   ; countT2[0]~reg0 ; clk      ;
-; N/A   ; None         ; 8.663 ns   ; T2[6]   ; countT2[1]~reg0 ; clk      ;
-; N/A   ; None         ; 8.654 ns   ; T2[6]   ; countT2[3]~reg0 ; clk      ;
-; N/A   ; None         ; 8.550 ns   ; T1[7]   ; state.01        ; clk      ;
-; N/A   ; None         ; 8.453 ns   ; T2[6]   ; countT2[2]~reg0 ; clk      ;
-; N/A   ; None         ; 8.244 ns   ; T1[7]   ; countT1[3]~reg0 ; clk      ;
-; N/A   ; None         ; 8.242 ns   ; T1[7]   ; countT1[5]~reg0 ; clk      ;
-; N/A   ; None         ; 8.241 ns   ; T1[7]   ; countT1[2]~reg0 ; clk      ;
-; N/A   ; None         ; 8.240 ns   ; T1[7]   ; countT1[6]~reg0 ; clk      ;
-; N/A   ; None         ; 8.239 ns   ; T1[7]   ; countT1[4]~reg0 ; clk      ;
-; N/A   ; None         ; 7.912 ns   ; T2[7]   ; PulseOut~reg0   ; clk      ;
-; N/A   ; None         ; 7.832 ns   ; T2[7]   ; countT2[5]~reg0 ; clk      ;
-; N/A   ; None         ; 7.831 ns   ; T2[7]   ; countT2[4]~reg0 ; clk      ;
-; N/A   ; None         ; 7.715 ns   ; T2[6]   ; countT2[0]~reg0 ; clk      ;
-; N/A   ; None         ; 7.432 ns   ; T2[7]   ; state.01        ; clk      ;
-; N/A   ; None         ; 7.427 ns   ; T2[7]   ; state.00        ; clk      ;
-; N/A   ; None         ; 7.425 ns   ; T2[7]   ; state.10        ; clk      ;
-; N/A   ; None         ; 7.376 ns   ; T2[7]   ; countT2[7]~reg0 ; clk      ;
-; N/A   ; None         ; 7.375 ns   ; T2[7]   ; countT2[6]~reg0 ; clk      ;
-; N/A   ; None         ; 6.734 ns   ; T2[7]   ; countT2[1]~reg0 ; clk      ;
-; N/A   ; None         ; 6.725 ns   ; T2[7]   ; countT2[3]~reg0 ; clk      ;
-; N/A   ; None         ; 6.524 ns   ; T2[7]   ; countT2[2]~reg0 ; clk      ;
-; N/A   ; None         ; 5.786 ns   ; T2[7]   ; countT2[0]~reg0 ; clk      ;
-; N/A   ; None         ; 3.630 ns   ; PulseIn ; state.10        ; clk      ;
-; N/A   ; None         ; 3.629 ns   ; PulseIn ; state.00        ; clk      ;
-; N/A   ; None         ; 3.173 ns   ; PulseIn ; state.01        ; clk      ;
-; N/A   ; None         ; 2.880 ns   ; PulseIn ; prePulseIn      ; clk      ;
-+-------+--------------+------------+---------+-----------------+----------+
++------------------------------------------------------------------------+
+; tsu                                                                    ;
++-------+--------------+------------+---------+---------------+----------+
+; Slack ; Required tsu ; Actual tsu ; From    ; To            ; To Clock ;
++-------+--------------+------------+---------+---------------+----------+
+; N/A   ; None         ; 8.819 ns   ; T1[2]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 8.818 ns   ; T1[2]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 8.811 ns   ; T1[2]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 8.763 ns   ; T2[1]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 8.762 ns   ; T2[1]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 8.755 ns   ; T2[1]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 8.733 ns   ; T1[2]   ; state.00      ; clk      ;
+; N/A   ; None         ; 8.610 ns   ; T2[2]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 8.609 ns   ; T2[2]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 8.602 ns   ; T2[2]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 8.375 ns   ; T1[2]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 8.319 ns   ; T2[1]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 8.304 ns   ; T2[1]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 8.214 ns   ; T1[2]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 8.166 ns   ; T2[2]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 8.151 ns   ; T2[2]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 8.130 ns   ; T1[2]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 8.081 ns   ; T2[5]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 8.080 ns   ; T2[5]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 8.074 ns   ; T2[1]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 8.073 ns   ; T2[5]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 8.035 ns   ; T2[6]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 8.034 ns   ; T2[6]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 8.028 ns   ; T1[2]   ; state.10      ; clk      ;
+; N/A   ; None         ; 8.027 ns   ; T2[6]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 7.921 ns   ; T2[2]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 7.832 ns   ; T1[2]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 7.790 ns   ; T2[0]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 7.789 ns   ; T2[0]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 7.782 ns   ; T2[0]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 7.776 ns   ; T2[1]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 7.691 ns   ; T1[5]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 7.690 ns   ; T1[5]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 7.683 ns   ; T1[5]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 7.637 ns   ; T2[5]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 7.623 ns   ; T2[2]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 7.622 ns   ; T2[5]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 7.612 ns   ; T1[2]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 7.605 ns   ; T1[5]   ; state.00      ; clk      ;
+; N/A   ; None         ; 7.599 ns   ; T2[4]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 7.598 ns   ; T2[4]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 7.591 ns   ; T2[4]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 7.591 ns   ; T2[6]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 7.576 ns   ; T2[6]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 7.556 ns   ; T2[1]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 7.549 ns   ; T1[2]   ; state.01      ; clk      ;
+; N/A   ; None         ; 7.468 ns   ; T1[1]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 7.467 ns   ; T1[1]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 7.462 ns   ; T1[3]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 7.461 ns   ; T1[3]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 7.460 ns   ; T1[1]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 7.454 ns   ; T1[3]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 7.446 ns   ; T2[1]   ; state.00      ; clk      ;
+; N/A   ; None         ; 7.403 ns   ; T2[2]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 7.402 ns   ; T1[0]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 7.401 ns   ; T1[0]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 7.394 ns   ; T1[0]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 7.392 ns   ; T2[5]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 7.382 ns   ; T1[1]   ; state.00      ; clk      ;
+; N/A   ; None         ; 7.376 ns   ; T1[3]   ; state.00      ; clk      ;
+; N/A   ; None         ; 7.374 ns   ; T2[3]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 7.373 ns   ; T2[3]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 7.366 ns   ; T2[3]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 7.346 ns   ; T2[0]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 7.346 ns   ; T2[6]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 7.331 ns   ; T2[0]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 7.316 ns   ; T1[0]   ; state.00      ; clk      ;
+; N/A   ; None         ; 7.310 ns   ; T1[4]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 7.309 ns   ; T1[4]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 7.302 ns   ; T1[4]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 7.293 ns   ; T2[2]   ; state.00      ; clk      ;
+; N/A   ; None         ; 7.247 ns   ; T1[5]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 7.224 ns   ; T1[4]   ; state.00      ; clk      ;
+; N/A   ; None         ; 7.186 ns   ; T2[1]   ; state.01      ; clk      ;
+; N/A   ; None         ; 7.155 ns   ; T2[4]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 7.140 ns   ; T2[4]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 7.101 ns   ; T2[0]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 7.094 ns   ; T2[5]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 7.086 ns   ; T1[5]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 7.048 ns   ; T2[6]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 7.033 ns   ; T2[2]   ; state.01      ; clk      ;
+; N/A   ; None         ; 7.024 ns   ; T1[1]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 7.018 ns   ; T1[3]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 7.002 ns   ; T1[5]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 6.958 ns   ; T1[0]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 6.930 ns   ; T2[3]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 6.915 ns   ; T2[3]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 6.910 ns   ; T2[4]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 6.900 ns   ; T1[5]   ; state.10      ; clk      ;
+; N/A   ; None         ; 6.874 ns   ; T2[5]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 6.866 ns   ; T1[4]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 6.863 ns   ; T1[1]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 6.857 ns   ; T1[3]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 6.828 ns   ; T2[6]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 6.803 ns   ; T2[0]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 6.797 ns   ; T1[0]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 6.779 ns   ; T1[1]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 6.773 ns   ; T1[3]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 6.764 ns   ; T2[5]   ; state.00      ; clk      ;
+; N/A   ; None         ; 6.744 ns   ; T2[7]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 6.743 ns   ; T2[7]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 6.736 ns   ; T2[7]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 6.718 ns   ; T2[6]   ; state.00      ; clk      ;
+; N/A   ; None         ; 6.713 ns   ; T1[0]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 6.705 ns   ; T1[4]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 6.704 ns   ; T1[5]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 6.685 ns   ; T2[3]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 6.677 ns   ; T1[1]   ; state.10      ; clk      ;
+; N/A   ; None         ; 6.671 ns   ; T1[3]   ; state.10      ; clk      ;
+; N/A   ; None         ; 6.621 ns   ; T1[4]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 6.612 ns   ; T2[4]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 6.611 ns   ; T1[0]   ; state.10      ; clk      ;
+; N/A   ; None         ; 6.583 ns   ; T2[0]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 6.519 ns   ; T1[4]   ; state.10      ; clk      ;
+; N/A   ; None         ; 6.504 ns   ; T2[5]   ; state.01      ; clk      ;
+; N/A   ; None         ; 6.484 ns   ; T1[5]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 6.481 ns   ; T1[1]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 6.475 ns   ; T1[3]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 6.473 ns   ; T2[0]   ; state.00      ; clk      ;
+; N/A   ; None         ; 6.473 ns   ; T1[6]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 6.472 ns   ; T1[6]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 6.465 ns   ; T1[6]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 6.458 ns   ; T2[6]   ; state.01      ; clk      ;
+; N/A   ; None         ; 6.421 ns   ; T1[5]   ; state.01      ; clk      ;
+; N/A   ; None         ; 6.415 ns   ; T1[0]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 6.392 ns   ; T2[4]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 6.387 ns   ; T2[3]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 6.387 ns   ; T1[6]   ; state.00      ; clk      ;
+; N/A   ; None         ; 6.323 ns   ; T1[4]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 6.300 ns   ; T2[7]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 6.285 ns   ; T2[7]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 6.282 ns   ; T2[4]   ; state.00      ; clk      ;
+; N/A   ; None         ; 6.261 ns   ; T1[1]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 6.255 ns   ; T1[3]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 6.233 ns   ; T1[7]   ; count[2]~reg0 ; clk      ;
+; N/A   ; None         ; 6.232 ns   ; T1[7]   ; count[1]~reg0 ; clk      ;
+; N/A   ; None         ; 6.225 ns   ; T1[7]   ; count[3]~reg0 ; clk      ;
+; N/A   ; None         ; 6.213 ns   ; T2[0]   ; state.01      ; clk      ;
+; N/A   ; None         ; 6.198 ns   ; T1[1]   ; state.01      ; clk      ;
+; N/A   ; None         ; 6.195 ns   ; T1[0]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 6.192 ns   ; T1[3]   ; state.01      ; clk      ;
+; N/A   ; None         ; 6.167 ns   ; T2[3]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 6.147 ns   ; T1[7]   ; state.00      ; clk      ;
+; N/A   ; None         ; 6.132 ns   ; T1[0]   ; state.01      ; clk      ;
+; N/A   ; None         ; 6.103 ns   ; T1[4]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 6.057 ns   ; T2[3]   ; state.00      ; clk      ;
+; N/A   ; None         ; 6.055 ns   ; T2[7]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 6.040 ns   ; T1[4]   ; state.01      ; clk      ;
+; N/A   ; None         ; 6.029 ns   ; T1[6]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 6.022 ns   ; T2[4]   ; state.01      ; clk      ;
+; N/A   ; None         ; 5.941 ns   ; T2[1]   ; PulseOut~reg0 ; clk      ;
+; N/A   ; None         ; 5.941 ns   ; T2[1]   ; state.10      ; clk      ;
+; N/A   ; None         ; 5.868 ns   ; T1[6]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 5.797 ns   ; T2[3]   ; state.01      ; clk      ;
+; N/A   ; None         ; 5.789 ns   ; T1[7]   ; count[6]~reg0 ; clk      ;
+; N/A   ; None         ; 5.788 ns   ; T2[2]   ; PulseOut~reg0 ; clk      ;
+; N/A   ; None         ; 5.788 ns   ; T2[2]   ; state.10      ; clk      ;
+; N/A   ; None         ; 5.784 ns   ; T1[6]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 5.757 ns   ; T2[7]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 5.682 ns   ; T1[6]   ; state.10      ; clk      ;
+; N/A   ; None         ; 5.628 ns   ; T1[7]   ; count[0]~reg0 ; clk      ;
+; N/A   ; None         ; 5.544 ns   ; T1[7]   ; count[7]~reg0 ; clk      ;
+; N/A   ; None         ; 5.537 ns   ; T2[7]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 5.486 ns   ; T1[6]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 5.442 ns   ; T1[7]   ; state.10      ; clk      ;
+; N/A   ; None         ; 5.427 ns   ; T2[7]   ; state.00      ; clk      ;
+; N/A   ; None         ; 5.266 ns   ; T1[6]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 5.259 ns   ; T2[5]   ; PulseOut~reg0 ; clk      ;
+; N/A   ; None         ; 5.259 ns   ; T2[5]   ; state.10      ; clk      ;
+; N/A   ; None         ; 5.246 ns   ; T1[7]   ; count[4]~reg0 ; clk      ;
+; N/A   ; None         ; 5.213 ns   ; T2[6]   ; PulseOut~reg0 ; clk      ;
+; N/A   ; None         ; 5.213 ns   ; T2[6]   ; state.10      ; clk      ;
+; N/A   ; None         ; 5.203 ns   ; T1[6]   ; state.01      ; clk      ;
+; N/A   ; None         ; 5.167 ns   ; T2[7]   ; state.01      ; clk      ;
+; N/A   ; None         ; 5.026 ns   ; T1[7]   ; count[5]~reg0 ; clk      ;
+; N/A   ; None         ; 4.968 ns   ; T2[0]   ; PulseOut~reg0 ; clk      ;
+; N/A   ; None         ; 4.968 ns   ; T2[0]   ; state.10      ; clk      ;
+; N/A   ; None         ; 4.963 ns   ; T1[7]   ; state.01      ; clk      ;
+; N/A   ; None         ; 4.777 ns   ; T2[4]   ; PulseOut~reg0 ; clk      ;
+; N/A   ; None         ; 4.777 ns   ; T2[4]   ; state.10      ; clk      ;
+; N/A   ; None         ; 4.768 ns   ; PulseIn ; state.00      ; clk      ;
+; N/A   ; None         ; 4.552 ns   ; T2[3]   ; PulseOut~reg0 ; clk      ;
+; N/A   ; None         ; 4.552 ns   ; T2[3]   ; state.10      ; clk      ;
+; N/A   ; None         ; 4.270 ns   ; PulseIn ; state.10      ; clk      ;
+; N/A   ; None         ; 4.265 ns   ; PulseIn ; state.01      ; clk      ;
+; N/A   ; None         ; 3.922 ns   ; T2[7]   ; PulseOut~reg0 ; clk      ;
+; N/A   ; None         ; 3.922 ns   ; T2[7]   ; state.10      ; clk      ;
+; N/A   ; None         ; 1.881 ns   ; PulseIn ; prePulseIn    ; clk      ;
++-------+--------------+------------+---------+---------------+----------+
 
 
-+-------------------------------------------------------------------------------+
-; tco                                                                           ;
-+-------+--------------+------------+-----------------+------------+------------+
-; Slack ; Required tco ; Actual tco ; From            ; To         ; From Clock ;
-+-------+--------------+------------+-----------------+------------+------------+
-; N/A   ; None         ; 11.128 ns  ; countT2[3]~reg0 ; countT2[3] ; clk        ;
-; N/A   ; None         ; 10.362 ns  ; countT1[2]~reg0 ; countT1[2] ; clk        ;
-; N/A   ; None         ; 9.923 ns   ; countT1[6]~reg0 ; countT1[6] ; clk        ;
-; N/A   ; None         ; 9.803 ns   ; countT1[3]~reg0 ; countT1[3] ; clk        ;
-; N/A   ; None         ; 9.784 ns   ; PulseOut~reg0   ; PulseOut   ; clk        ;
-; N/A   ; None         ; 9.781 ns   ; countT2[4]~reg0 ; countT2[4] ; clk        ;
-; N/A   ; None         ; 9.756 ns   ; countT1[4]~reg0 ; countT1[4] ; clk        ;
-; N/A   ; None         ; 9.666 ns   ; countT2[5]~reg0 ; countT2[5] ; clk        ;
-; N/A   ; None         ; 9.300 ns   ; countT2[6]~reg0 ; countT2[6] ; clk        ;
-; N/A   ; None         ; 9.204 ns   ; countT2[2]~reg0 ; countT2[2] ; clk        ;
-; N/A   ; None         ; 9.187 ns   ; countT2[0]~reg0 ; countT2[0] ; clk        ;
-; N/A   ; None         ; 9.167 ns   ; countT1[0]~reg0 ; countT1[0] ; clk        ;
-; N/A   ; None         ; 9.150 ns   ; countT1[7]~reg0 ; countT1[7] ; clk        ;
-; N/A   ; None         ; 9.114 ns   ; countT1[1]~reg0 ; countT1[1] ; clk        ;
-; N/A   ; None         ; 9.041 ns   ; countT1[5]~reg0 ; countT1[5] ; clk        ;
-; N/A   ; None         ; 8.580 ns   ; countT2[1]~reg0 ; countT2[1] ; clk        ;
-; N/A   ; None         ; 8.535 ns   ; countT2[7]~reg0 ; countT2[7] ; clk        ;
-+-------+--------------+------------+-----------------+------------+------------+
++---------------------------------------------------------------------------+
+; tco                                                                       ;
++-------+--------------+------------+---------------+----------+------------+
+; Slack ; Required tco ; Actual tco ; From          ; To       ; From Clock ;
++-------+--------------+------------+---------------+----------+------------+
+; N/A   ; None         ; 10.324 ns  ; count[2]~reg0 ; count[2] ; clk        ;
+; N/A   ; None         ; 9.955 ns   ; count[4]~reg0 ; count[4] ; clk        ;
+; N/A   ; None         ; 9.830 ns   ; count[6]~reg0 ; count[6] ; clk        ;
+; N/A   ; None         ; 9.677 ns   ; count[3]~reg0 ; count[3] ; clk        ;
+; N/A   ; None         ; 9.302 ns   ; count[1]~reg0 ; count[1] ; clk        ;
+; N/A   ; None         ; 9.283 ns   ; count[0]~reg0 ; count[0] ; clk        ;
+; N/A   ; None         ; 9.250 ns   ; PulseOut~reg0 ; PulseOut ; clk        ;
+; N/A   ; None         ; 9.119 ns   ; count[5]~reg0 ; count[5] ; clk        ;
+; N/A   ; None         ; 8.615 ns   ; count[7]~reg0 ; count[7] ; clk        ;
++-------+--------------+------------+---------------+----------+------------+
 
 
-+--------------------------------------------------------------------------------+
-; th                                                                             ;
-+---------------+-------------+-----------+---------+-----------------+----------+
-; Minimum Slack ; Required th ; Actual th ; From    ; To              ; To Clock ;
-+---------------+-------------+-----------+---------+-----------------+----------+
-; N/A           ; None        ; -2.326 ns ; PulseIn ; prePulseIn      ; clk      ;
-; N/A           ; None        ; -2.619 ns ; PulseIn ; state.01        ; clk      ;
-; N/A           ; None        ; -3.075 ns ; PulseIn ; state.00        ; clk      ;
-; N/A           ; None        ; -3.076 ns ; PulseIn ; state.10        ; clk      ;
-; N/A           ; None        ; -5.162 ns ; T2[7]   ; countT2[0]~reg0 ; clk      ;
-; N/A           ; None        ; -5.241 ns ; T2[7]   ; state.10        ; clk      ;
-; N/A           ; None        ; -5.243 ns ; T2[7]   ; state.00        ; clk      ;
-; N/A           ; None        ; -5.248 ns ; T2[7]   ; state.01        ; clk      ;
-; N/A           ; None        ; -5.490 ns ; T1[2]   ; countT1[4]~reg0 ; clk      ;
-; N/A           ; None        ; -5.491 ns ; T1[2]   ; countT1[6]~reg0 ; clk      ;
-; N/A           ; None        ; -5.492 ns ; T1[2]   ; countT1[2]~reg0 ; clk      ;
-; N/A           ; None        ; -5.493 ns ; T1[2]   ; countT1[5]~reg0 ; clk      ;
-; N/A           ; None        ; -5.495 ns ; T1[2]   ; countT1[3]~reg0 ; clk      ;
-; N/A           ; None        ; -5.519 ns ; T2[2]   ; countT2[0]~reg0 ; clk      ;
-; N/A           ; None        ; -5.544 ns ; T2[2]   ; state.10        ; clk      ;
-; N/A           ; None        ; -5.546 ns ; T2[2]   ; state.00        ; clk      ;
-; N/A           ; None        ; -5.551 ns ; T2[2]   ; state.01        ; clk      ;
-; N/A           ; None        ; -5.582 ns ; T1[3]   ; countT1[4]~reg0 ; clk      ;
-; N/A           ; None        ; -5.583 ns ; T1[3]   ; countT1[6]~reg0 ; clk      ;
-; N/A           ; None        ; -5.584 ns ; T1[3]   ; countT1[2]~reg0 ; clk      ;
-; N/A           ; None        ; -5.585 ns ; T1[3]   ; countT1[5]~reg0 ; clk      ;
-; N/A           ; None        ; -5.587 ns ; T1[3]   ; countT1[3]~reg0 ; clk      ;
-; N/A           ; None        ; -5.636 ns ; T2[1]   ; countT2[0]~reg0 ; clk      ;
-; N/A           ; None        ; -5.661 ns ; T2[1]   ; state.10        ; clk      ;
-; N/A           ; None        ; -5.663 ns ; T2[1]   ; state.00        ; clk      ;
-; N/A           ; None        ; -5.668 ns ; T2[1]   ; state.01        ; clk      ;
-; N/A           ; None        ; -5.694 ns ; T2[6]   ; countT2[0]~reg0 ; clk      ;
-; N/A           ; None        ; -5.719 ns ; T2[6]   ; state.10        ; clk      ;
-; N/A           ; None        ; -5.721 ns ; T2[6]   ; state.00        ; clk      ;
-; N/A           ; None        ; -5.726 ns ; T2[6]   ; state.01        ; clk      ;
-; N/A           ; None        ; -5.874 ns ; T1[7]   ; countT1[4]~reg0 ; clk      ;
-; N/A           ; None        ; -5.875 ns ; T1[7]   ; countT1[6]~reg0 ; clk      ;
-; N/A           ; None        ; -5.876 ns ; T1[7]   ; countT1[2]~reg0 ; clk      ;
-; N/A           ; None        ; -5.877 ns ; T1[7]   ; countT1[5]~reg0 ; clk      ;
-; N/A           ; None        ; -5.879 ns ; T1[7]   ; countT1[3]~reg0 ; clk      ;
-; N/A           ; None        ; -5.889 ns ; T1[5]   ; countT1[4]~reg0 ; clk      ;
-; N/A           ; None        ; -5.890 ns ; T1[5]   ; countT1[6]~reg0 ; clk      ;
-; N/A           ; None        ; -5.891 ns ; T1[5]   ; countT1[2]~reg0 ; clk      ;
-; N/A           ; None        ; -5.892 ns ; T1[5]   ; countT1[5]~reg0 ; clk      ;
-; N/A           ; None        ; -5.894 ns ; T1[5]   ; countT1[3]~reg0 ; clk      ;
-; N/A           ; None        ; -5.900 ns ; T2[7]   ; countT2[2]~reg0 ; clk      ;
-; N/A           ; None        ; -5.940 ns ; T1[4]   ; countT1[4]~reg0 ; clk      ;
-; N/A           ; None        ; -5.941 ns ; T1[4]   ; countT1[6]~reg0 ; clk      ;
-; N/A           ; None        ; -5.942 ns ; T1[4]   ; countT1[2]~reg0 ; clk      ;
-; N/A           ; None        ; -5.943 ns ; T1[4]   ; countT1[5]~reg0 ; clk      ;
-; N/A           ; None        ; -5.945 ns ; T1[4]   ; countT1[3]~reg0 ; clk      ;
-; N/A           ; None        ; -5.952 ns ; T2[0]   ; countT2[0]~reg0 ; clk      ;
-; N/A           ; None        ; -5.969 ns ; T2[4]   ; countT2[0]~reg0 ; clk      ;
-; N/A           ; None        ; -5.977 ns ; T2[0]   ; state.10        ; clk      ;
-; N/A           ; None        ; -5.979 ns ; T2[0]   ; state.00        ; clk      ;
-; N/A           ; None        ; -5.980 ns ; T2[3]   ; countT2[0]~reg0 ; clk      ;
-; N/A           ; None        ; -5.984 ns ; T2[0]   ; state.01        ; clk      ;
-; N/A           ; None        ; -5.994 ns ; T2[4]   ; state.10        ; clk      ;
-; N/A           ; None        ; -5.996 ns ; T2[4]   ; state.00        ; clk      ;
-; N/A           ; None        ; -6.001 ns ; T2[4]   ; state.01        ; clk      ;
-; N/A           ; None        ; -6.005 ns ; T2[3]   ; state.10        ; clk      ;
-; N/A           ; None        ; -6.007 ns ; T2[3]   ; state.00        ; clk      ;
-; N/A           ; None        ; -6.012 ns ; T2[3]   ; state.01        ; clk      ;
-; N/A           ; None        ; -6.022 ns ; T1[2]   ; countT1[7]~reg0 ; clk      ;
-; N/A           ; None        ; -6.023 ns ; T1[2]   ; countT1[1]~reg0 ; clk      ;
-; N/A           ; None        ; -6.101 ns ; T2[7]   ; countT2[3]~reg0 ; clk      ;
-; N/A           ; None        ; -6.110 ns ; T2[7]   ; countT2[1]~reg0 ; clk      ;
-; N/A           ; None        ; -6.114 ns ; T1[3]   ; countT1[7]~reg0 ; clk      ;
-; N/A           ; None        ; -6.115 ns ; T1[3]   ; countT1[1]~reg0 ; clk      ;
-; N/A           ; None        ; -6.235 ns ; T1[6]   ; countT1[4]~reg0 ; clk      ;
-; N/A           ; None        ; -6.236 ns ; T1[6]   ; countT1[6]~reg0 ; clk      ;
-; N/A           ; None        ; -6.237 ns ; T1[6]   ; countT1[2]~reg0 ; clk      ;
-; N/A           ; None        ; -6.238 ns ; T1[6]   ; countT1[5]~reg0 ; clk      ;
-; N/A           ; None        ; -6.240 ns ; T1[6]   ; countT1[3]~reg0 ; clk      ;
-; N/A           ; None        ; -6.257 ns ; T2[2]   ; countT2[2]~reg0 ; clk      ;
-; N/A           ; None        ; -6.374 ns ; T2[1]   ; countT2[2]~reg0 ; clk      ;
-; N/A           ; None        ; -6.406 ns ; T1[7]   ; countT1[7]~reg0 ; clk      ;
-; N/A           ; None        ; -6.407 ns ; T1[7]   ; countT1[1]~reg0 ; clk      ;
-; N/A           ; None        ; -6.421 ns ; T1[5]   ; countT1[7]~reg0 ; clk      ;
-; N/A           ; None        ; -6.422 ns ; T1[5]   ; countT1[1]~reg0 ; clk      ;
-; N/A           ; None        ; -6.432 ns ; T2[6]   ; countT2[2]~reg0 ; clk      ;
-; N/A           ; None        ; -6.458 ns ; T2[2]   ; countT2[3]~reg0 ; clk      ;
-; N/A           ; None        ; -6.467 ns ; T2[2]   ; countT2[1]~reg0 ; clk      ;
-; N/A           ; None        ; -6.472 ns ; T1[4]   ; countT1[7]~reg0 ; clk      ;
-; N/A           ; None        ; -6.473 ns ; T1[4]   ; countT1[1]~reg0 ; clk      ;
-; N/A           ; None        ; -6.549 ns ; T1[2]   ; countT1[0]~reg0 ; clk      ;
-; N/A           ; None        ; -6.575 ns ; T2[1]   ; countT2[3]~reg0 ; clk      ;
-; N/A           ; None        ; -6.584 ns ; T2[1]   ; countT2[1]~reg0 ; clk      ;
-; N/A           ; None        ; -6.633 ns ; T2[6]   ; countT2[3]~reg0 ; clk      ;
-; N/A           ; None        ; -6.641 ns ; T1[3]   ; countT1[0]~reg0 ; clk      ;
-; N/A           ; None        ; -6.642 ns ; T2[6]   ; countT2[1]~reg0 ; clk      ;
-; N/A           ; None        ; -6.690 ns ; T2[0]   ; countT2[2]~reg0 ; clk      ;
-; N/A           ; None        ; -6.707 ns ; T2[4]   ; countT2[2]~reg0 ; clk      ;
-; N/A           ; None        ; -6.718 ns ; T2[3]   ; countT2[2]~reg0 ; clk      ;
-; N/A           ; None        ; -6.751 ns ; T2[7]   ; countT2[6]~reg0 ; clk      ;
-; N/A           ; None        ; -6.752 ns ; T2[7]   ; countT2[7]~reg0 ; clk      ;
-; N/A           ; None        ; -6.767 ns ; T1[6]   ; countT1[7]~reg0 ; clk      ;
-; N/A           ; None        ; -6.768 ns ; T1[6]   ; countT1[1]~reg0 ; clk      ;
-; N/A           ; None        ; -6.770 ns ; T2[5]   ; countT2[0]~reg0 ; clk      ;
-; N/A           ; None        ; -6.795 ns ; T2[5]   ; state.10        ; clk      ;
-; N/A           ; None        ; -6.797 ns ; T2[5]   ; state.00        ; clk      ;
-; N/A           ; None        ; -6.802 ns ; T2[5]   ; state.01        ; clk      ;
-; N/A           ; None        ; -6.872 ns ; T1[0]   ; countT1[4]~reg0 ; clk      ;
-; N/A           ; None        ; -6.873 ns ; T1[0]   ; countT1[6]~reg0 ; clk      ;
-; N/A           ; None        ; -6.874 ns ; T1[0]   ; countT1[2]~reg0 ; clk      ;
-; N/A           ; None        ; -6.875 ns ; T1[0]   ; countT1[5]~reg0 ; clk      ;
-; N/A           ; None        ; -6.877 ns ; T1[0]   ; countT1[3]~reg0 ; clk      ;
-; N/A           ; None        ; -6.891 ns ; T2[0]   ; countT2[3]~reg0 ; clk      ;
-; N/A           ; None        ; -6.900 ns ; T2[0]   ; countT2[1]~reg0 ; clk      ;
-; N/A           ; None        ; -6.908 ns ; T2[4]   ; countT2[3]~reg0 ; clk      ;
-; N/A           ; None        ; -6.917 ns ; T2[4]   ; countT2[1]~reg0 ; clk      ;
-; N/A           ; None        ; -6.919 ns ; T2[3]   ; countT2[3]~reg0 ; clk      ;
-; N/A           ; None        ; -6.928 ns ; T2[3]   ; countT2[1]~reg0 ; clk      ;
-; N/A           ; None        ; -6.933 ns ; T1[7]   ; countT1[0]~reg0 ; clk      ;
-; N/A           ; None        ; -6.948 ns ; T1[5]   ; countT1[0]~reg0 ; clk      ;
-; N/A           ; None        ; -6.981 ns ; T1[7]   ; state.10        ; clk      ;
-; N/A           ; None        ; -6.988 ns ; T1[7]   ; state.01        ; clk      ;
-; N/A           ; None        ; -6.999 ns ; T1[4]   ; countT1[0]~reg0 ; clk      ;
-; N/A           ; None        ; -7.108 ns ; T2[2]   ; countT2[6]~reg0 ; clk      ;
-; N/A           ; None        ; -7.109 ns ; T2[2]   ; countT2[7]~reg0 ; clk      ;
-; N/A           ; None        ; -7.207 ns ; T2[7]   ; countT2[4]~reg0 ; clk      ;
-; N/A           ; None        ; -7.208 ns ; T2[7]   ; countT2[5]~reg0 ; clk      ;
-; N/A           ; None        ; -7.225 ns ; T2[1]   ; countT2[6]~reg0 ; clk      ;
-; N/A           ; None        ; -7.226 ns ; T2[1]   ; countT2[7]~reg0 ; clk      ;
-; N/A           ; None        ; -7.283 ns ; T2[6]   ; countT2[6]~reg0 ; clk      ;
-; N/A           ; None        ; -7.284 ns ; T2[6]   ; countT2[7]~reg0 ; clk      ;
-; N/A           ; None        ; -7.288 ns ; T2[7]   ; PulseOut~reg0   ; clk      ;
-; N/A           ; None        ; -7.294 ns ; T1[6]   ; countT1[0]~reg0 ; clk      ;
-; N/A           ; None        ; -7.380 ns ; T1[1]   ; countT1[4]~reg0 ; clk      ;
-; N/A           ; None        ; -7.381 ns ; T1[1]   ; countT1[6]~reg0 ; clk      ;
-; N/A           ; None        ; -7.382 ns ; T1[1]   ; countT1[2]~reg0 ; clk      ;
-; N/A           ; None        ; -7.383 ns ; T1[1]   ; countT1[5]~reg0 ; clk      ;
-; N/A           ; None        ; -7.385 ns ; T1[1]   ; countT1[3]~reg0 ; clk      ;
-; N/A           ; None        ; -7.404 ns ; T1[0]   ; countT1[7]~reg0 ; clk      ;
-; N/A           ; None        ; -7.404 ns ; T1[2]   ; state.10        ; clk      ;
-; N/A           ; None        ; -7.405 ns ; T1[0]   ; countT1[1]~reg0 ; clk      ;
-; N/A           ; None        ; -7.411 ns ; T1[2]   ; state.01        ; clk      ;
-; N/A           ; None        ; -7.480 ns ; T1[7]   ; state.00        ; clk      ;
-; N/A           ; None        ; -7.496 ns ; T1[3]   ; state.10        ; clk      ;
-; N/A           ; None        ; -7.503 ns ; T1[3]   ; state.01        ; clk      ;
-; N/A           ; None        ; -7.508 ns ; T2[5]   ; countT2[2]~reg0 ; clk      ;
-; N/A           ; None        ; -7.541 ns ; T2[0]   ; countT2[6]~reg0 ; clk      ;
-; N/A           ; None        ; -7.542 ns ; T2[0]   ; countT2[7]~reg0 ; clk      ;
-; N/A           ; None        ; -7.558 ns ; T2[4]   ; countT2[6]~reg0 ; clk      ;
-; N/A           ; None        ; -7.559 ns ; T2[4]   ; countT2[7]~reg0 ; clk      ;
-; N/A           ; None        ; -7.564 ns ; T2[2]   ; countT2[4]~reg0 ; clk      ;
-; N/A           ; None        ; -7.565 ns ; T2[2]   ; countT2[5]~reg0 ; clk      ;
-; N/A           ; None        ; -7.569 ns ; T2[3]   ; countT2[6]~reg0 ; clk      ;
-; N/A           ; None        ; -7.570 ns ; T2[3]   ; countT2[7]~reg0 ; clk      ;
-; N/A           ; None        ; -7.645 ns ; T2[2]   ; PulseOut~reg0   ; clk      ;
-; N/A           ; None        ; -7.681 ns ; T2[1]   ; countT2[4]~reg0 ; clk      ;
-; N/A           ; None        ; -7.682 ns ; T2[1]   ; countT2[5]~reg0 ; clk      ;
-; N/A           ; None        ; -7.692 ns ; T1[5]   ; state.10        ; clk      ;
-; N/A           ; None        ; -7.699 ns ; T1[5]   ; state.01        ; clk      ;
-; N/A           ; None        ; -7.709 ns ; T2[5]   ; countT2[3]~reg0 ; clk      ;
-; N/A           ; None        ; -7.718 ns ; T2[5]   ; countT2[1]~reg0 ; clk      ;
-; N/A           ; None        ; -7.739 ns ; T2[6]   ; countT2[4]~reg0 ; clk      ;
-; N/A           ; None        ; -7.740 ns ; T2[6]   ; countT2[5]~reg0 ; clk      ;
-; N/A           ; None        ; -7.762 ns ; T2[1]   ; PulseOut~reg0   ; clk      ;
-; N/A           ; None        ; -7.820 ns ; T2[6]   ; PulseOut~reg0   ; clk      ;
-; N/A           ; None        ; -7.854 ns ; T1[4]   ; state.10        ; clk      ;
-; N/A           ; None        ; -7.861 ns ; T1[4]   ; state.01        ; clk      ;
-; N/A           ; None        ; -7.903 ns ; T1[2]   ; state.00        ; clk      ;
-; N/A           ; None        ; -7.912 ns ; T1[1]   ; countT1[7]~reg0 ; clk      ;
-; N/A           ; None        ; -7.913 ns ; T1[1]   ; countT1[1]~reg0 ; clk      ;
-; N/A           ; None        ; -7.931 ns ; T1[0]   ; countT1[0]~reg0 ; clk      ;
-; N/A           ; None        ; -7.995 ns ; T1[3]   ; state.00        ; clk      ;
-; N/A           ; None        ; -7.997 ns ; T2[0]   ; countT2[4]~reg0 ; clk      ;
-; N/A           ; None        ; -7.998 ns ; T2[0]   ; countT2[5]~reg0 ; clk      ;
-; N/A           ; None        ; -8.014 ns ; T2[4]   ; countT2[4]~reg0 ; clk      ;
-; N/A           ; None        ; -8.015 ns ; T2[4]   ; countT2[5]~reg0 ; clk      ;
-; N/A           ; None        ; -8.025 ns ; T2[3]   ; countT2[4]~reg0 ; clk      ;
-; N/A           ; None        ; -8.026 ns ; T2[3]   ; countT2[5]~reg0 ; clk      ;
-; N/A           ; None        ; -8.038 ns ; T1[6]   ; state.10        ; clk      ;
-; N/A           ; None        ; -8.045 ns ; T1[6]   ; state.01        ; clk      ;
-; N/A           ; None        ; -8.078 ns ; T2[0]   ; PulseOut~reg0   ; clk      ;
-; N/A           ; None        ; -8.095 ns ; T2[4]   ; PulseOut~reg0   ; clk      ;
-; N/A           ; None        ; -8.106 ns ; T2[3]   ; PulseOut~reg0   ; clk      ;
-; N/A           ; None        ; -8.191 ns ; T1[5]   ; state.00        ; clk      ;
-; N/A           ; None        ; -8.353 ns ; T1[4]   ; state.00        ; clk      ;
-; N/A           ; None        ; -8.359 ns ; T2[5]   ; countT2[6]~reg0 ; clk      ;
-; N/A           ; None        ; -8.360 ns ; T2[5]   ; countT2[7]~reg0 ; clk      ;
-; N/A           ; None        ; -8.439 ns ; T1[1]   ; countT1[0]~reg0 ; clk      ;
-; N/A           ; None        ; -8.537 ns ; T1[6]   ; state.00        ; clk      ;
-; N/A           ; None        ; -8.786 ns ; T1[0]   ; state.10        ; clk      ;
-; N/A           ; None        ; -8.793 ns ; T1[0]   ; state.01        ; clk      ;
-; N/A           ; None        ; -8.815 ns ; T2[5]   ; countT2[4]~reg0 ; clk      ;
-; N/A           ; None        ; -8.816 ns ; T2[5]   ; countT2[5]~reg0 ; clk      ;
-; N/A           ; None        ; -8.896 ns ; T2[5]   ; PulseOut~reg0   ; clk      ;
-; N/A           ; None        ; -9.285 ns ; T1[0]   ; state.00        ; clk      ;
-; N/A           ; None        ; -9.294 ns ; T1[1]   ; state.10        ; clk      ;
-; N/A           ; None        ; -9.301 ns ; T1[1]   ; state.01        ; clk      ;
-; N/A           ; None        ; -9.793 ns ; T1[1]   ; state.00        ; clk      ;
-+---------------+-------------+-----------+---------+-----------------+----------+
++------------------------------------------------------------------------------+
+; th                                                                           ;
++---------------+-------------+-----------+---------+---------------+----------+
+; Minimum Slack ; Required th ; Actual th ; From    ; To            ; To Clock ;
++---------------+-------------+-----------+---------+---------------+----------+
+; N/A           ; None        ; -1.327 ns ; PulseIn ; prePulseIn    ; clk      ;
+; N/A           ; None        ; -3.368 ns ; T2[7]   ; PulseOut~reg0 ; clk      ;
+; N/A           ; None        ; -3.368 ns ; T2[7]   ; state.10      ; clk      ;
+; N/A           ; None        ; -3.711 ns ; PulseIn ; state.01      ; clk      ;
+; N/A           ; None        ; -3.716 ns ; PulseIn ; state.10      ; clk      ;
+; N/A           ; None        ; -3.752 ns ; T2[7]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -3.765 ns ; T2[7]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -3.984 ns ; T2[3]   ; PulseOut~reg0 ; clk      ;
+; N/A           ; None        ; -3.984 ns ; T2[3]   ; state.10      ; clk      ;
+; N/A           ; None        ; -4.214 ns ; PulseIn ; state.00      ; clk      ;
+; N/A           ; None        ; -4.223 ns ; T2[4]   ; PulseOut~reg0 ; clk      ;
+; N/A           ; None        ; -4.223 ns ; T2[4]   ; state.10      ; clk      ;
+; N/A           ; None        ; -4.315 ns ; T2[7]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -4.365 ns ; T2[0]   ; PulseOut~reg0 ; clk      ;
+; N/A           ; None        ; -4.365 ns ; T2[0]   ; state.10      ; clk      ;
+; N/A           ; None        ; -4.368 ns ; T2[3]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -4.381 ns ; T2[3]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -4.409 ns ; T1[7]   ; state.01      ; clk      ;
+; N/A           ; None        ; -4.472 ns ; T1[7]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -4.560 ns ; T2[7]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -4.607 ns ; T2[4]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -4.613 ns ; T2[7]   ; state.01      ; clk      ;
+; N/A           ; None        ; -4.614 ns ; T2[7]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -4.619 ns ; T2[7]   ; count[2]~reg0 ; clk      ;
+; N/A           ; None        ; -4.620 ns ; T2[4]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -4.633 ns ; T1[6]   ; state.01      ; clk      ;
+; N/A           ; None        ; -4.644 ns ; T2[6]   ; PulseOut~reg0 ; clk      ;
+; N/A           ; None        ; -4.644 ns ; T2[6]   ; state.10      ; clk      ;
+; N/A           ; None        ; -4.678 ns ; T2[5]   ; PulseOut~reg0 ; clk      ;
+; N/A           ; None        ; -4.678 ns ; T2[5]   ; state.10      ; clk      ;
+; N/A           ; None        ; -4.692 ns ; T1[7]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -4.696 ns ; T1[6]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -4.749 ns ; T2[0]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -4.762 ns ; T2[0]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -4.784 ns ; T2[7]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -4.873 ns ; T2[7]   ; state.00      ; clk      ;
+; N/A           ; None        ; -4.888 ns ; T1[7]   ; state.10      ; clk      ;
+; N/A           ; None        ; -4.916 ns ; T1[6]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -4.931 ns ; T2[3]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -4.990 ns ; T1[7]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -5.028 ns ; T2[6]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -5.041 ns ; T2[6]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -5.062 ns ; T2[5]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -5.074 ns ; T1[7]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -5.075 ns ; T2[5]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -5.112 ns ; T1[6]   ; state.10      ; clk      ;
+; N/A           ; None        ; -5.170 ns ; T2[4]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -5.176 ns ; T2[3]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -5.209 ns ; T2[2]   ; PulseOut~reg0 ; clk      ;
+; N/A           ; None        ; -5.209 ns ; T2[2]   ; state.10      ; clk      ;
+; N/A           ; None        ; -5.214 ns ; T1[6]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -5.229 ns ; T2[3]   ; state.01      ; clk      ;
+; N/A           ; None        ; -5.230 ns ; T2[3]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -5.235 ns ; T2[3]   ; count[2]~reg0 ; clk      ;
+; N/A           ; None        ; -5.235 ns ; T1[7]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -5.298 ns ; T1[6]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -5.312 ns ; T2[0]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -5.349 ns ; T2[1]   ; PulseOut~reg0 ; clk      ;
+; N/A           ; None        ; -5.349 ns ; T2[1]   ; state.10      ; clk      ;
+; N/A           ; None        ; -5.400 ns ; T2[3]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -5.415 ns ; T2[4]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -5.459 ns ; T1[6]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -5.468 ns ; T2[4]   ; state.01      ; clk      ;
+; N/A           ; None        ; -5.469 ns ; T2[4]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -5.474 ns ; T2[4]   ; count[2]~reg0 ; clk      ;
+; N/A           ; None        ; -5.486 ns ; T1[4]   ; state.01      ; clk      ;
+; N/A           ; None        ; -5.489 ns ; T2[3]   ; state.00      ; clk      ;
+; N/A           ; None        ; -5.528 ns ; T1[0]   ; state.01      ; clk      ;
+; N/A           ; None        ; -5.549 ns ; T1[4]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -5.557 ns ; T2[0]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -5.591 ns ; T1[0]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -5.591 ns ; T2[6]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -5.593 ns ; T2[2]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -5.593 ns ; T1[7]   ; state.00      ; clk      ;
+; N/A           ; None        ; -5.606 ns ; T2[2]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -5.607 ns ; T1[1]   ; state.01      ; clk      ;
+; N/A           ; None        ; -5.610 ns ; T2[0]   ; state.01      ; clk      ;
+; N/A           ; None        ; -5.611 ns ; T2[0]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -5.616 ns ; T2[0]   ; count[2]~reg0 ; clk      ;
+; N/A           ; None        ; -5.625 ns ; T1[3]   ; state.01      ; clk      ;
+; N/A           ; None        ; -5.625 ns ; T2[5]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -5.639 ns ; T2[4]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -5.670 ns ; T1[1]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -5.671 ns ; T1[7]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -5.678 ns ; T1[7]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -5.679 ns ; T1[7]   ; count[2]~reg0 ; clk      ;
+; N/A           ; None        ; -5.688 ns ; T1[3]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -5.728 ns ; T2[4]   ; state.00      ; clk      ;
+; N/A           ; None        ; -5.731 ns ; T2[7]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -5.733 ns ; T2[1]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -5.746 ns ; T2[1]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -5.769 ns ; T1[4]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -5.781 ns ; T2[0]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -5.811 ns ; T1[0]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -5.817 ns ; T1[6]   ; state.00      ; clk      ;
+; N/A           ; None        ; -5.836 ns ; T2[6]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -5.840 ns ; T1[5]   ; state.01      ; clk      ;
+; N/A           ; None        ; -5.870 ns ; T2[0]   ; state.00      ; clk      ;
+; N/A           ; None        ; -5.870 ns ; T2[5]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -5.889 ns ; T2[6]   ; state.01      ; clk      ;
+; N/A           ; None        ; -5.890 ns ; T1[1]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -5.890 ns ; T2[6]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -5.895 ns ; T1[6]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -5.895 ns ; T2[6]   ; count[2]~reg0 ; clk      ;
+; N/A           ; None        ; -5.902 ns ; T1[6]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -5.903 ns ; T1[5]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -5.903 ns ; T1[6]   ; count[2]~reg0 ; clk      ;
+; N/A           ; None        ; -5.908 ns ; T1[3]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -5.923 ns ; T2[5]   ; state.01      ; clk      ;
+; N/A           ; None        ; -5.924 ns ; T2[5]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -5.929 ns ; T2[5]   ; count[2]~reg0 ; clk      ;
+; N/A           ; None        ; -5.965 ns ; T1[4]   ; state.10      ; clk      ;
+; N/A           ; None        ; -6.007 ns ; T1[0]   ; state.10      ; clk      ;
+; N/A           ; None        ; -6.060 ns ; T2[6]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -6.067 ns ; T1[4]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -6.086 ns ; T1[1]   ; state.10      ; clk      ;
+; N/A           ; None        ; -6.094 ns ; T2[5]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -6.104 ns ; T1[3]   ; state.10      ; clk      ;
+; N/A           ; None        ; -6.109 ns ; T1[0]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -6.123 ns ; T1[5]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -6.149 ns ; T2[6]   ; state.00      ; clk      ;
+; N/A           ; None        ; -6.151 ns ; T1[4]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -6.156 ns ; T2[2]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -6.183 ns ; T2[5]   ; state.00      ; clk      ;
+; N/A           ; None        ; -6.188 ns ; T1[1]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -6.193 ns ; T1[0]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -6.206 ns ; T1[3]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -6.272 ns ; T1[1]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -6.290 ns ; T1[3]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -6.296 ns ; T2[1]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -6.312 ns ; T1[4]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -6.319 ns ; T1[5]   ; state.10      ; clk      ;
+; N/A           ; None        ; -6.347 ns ; T2[3]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -6.354 ns ; T1[0]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -6.401 ns ; T2[2]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -6.421 ns ; T1[5]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -6.433 ns ; T1[1]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -6.451 ns ; T1[3]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -6.454 ns ; T2[2]   ; state.01      ; clk      ;
+; N/A           ; None        ; -6.455 ns ; T2[2]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -6.460 ns ; T2[2]   ; count[2]~reg0 ; clk      ;
+; N/A           ; None        ; -6.505 ns ; T1[5]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -6.541 ns ; T2[1]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -6.586 ns ; T2[4]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -6.594 ns ; T2[1]   ; state.01      ; clk      ;
+; N/A           ; None        ; -6.595 ns ; T2[1]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -6.600 ns ; T2[1]   ; count[2]~reg0 ; clk      ;
+; N/A           ; None        ; -6.625 ns ; T2[2]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -6.666 ns ; T1[5]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -6.670 ns ; T1[4]   ; state.00      ; clk      ;
+; N/A           ; None        ; -6.712 ns ; T1[0]   ; state.00      ; clk      ;
+; N/A           ; None        ; -6.714 ns ; T2[2]   ; state.00      ; clk      ;
+; N/A           ; None        ; -6.728 ns ; T2[0]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -6.748 ns ; T1[4]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -6.755 ns ; T1[4]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -6.756 ns ; T1[4]   ; count[2]~reg0 ; clk      ;
+; N/A           ; None        ; -6.765 ns ; T2[1]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -6.790 ns ; T1[0]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -6.791 ns ; T1[1]   ; state.00      ; clk      ;
+; N/A           ; None        ; -6.797 ns ; T1[0]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -6.798 ns ; T1[0]   ; count[2]~reg0 ; clk      ;
+; N/A           ; None        ; -6.809 ns ; T1[3]   ; state.00      ; clk      ;
+; N/A           ; None        ; -6.854 ns ; T2[1]   ; state.00      ; clk      ;
+; N/A           ; None        ; -6.869 ns ; T1[1]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -6.876 ns ; T1[1]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -6.877 ns ; T1[1]   ; count[2]~reg0 ; clk      ;
+; N/A           ; None        ; -6.887 ns ; T1[3]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -6.894 ns ; T1[3]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -6.895 ns ; T1[3]   ; count[2]~reg0 ; clk      ;
+; N/A           ; None        ; -6.970 ns ; T1[2]   ; state.01      ; clk      ;
+; N/A           ; None        ; -7.007 ns ; T2[6]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -7.024 ns ; T1[5]   ; state.00      ; clk      ;
+; N/A           ; None        ; -7.033 ns ; T1[2]   ; count[5]~reg0 ; clk      ;
+; N/A           ; None        ; -7.041 ns ; T2[5]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -7.102 ns ; T1[5]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -7.109 ns ; T1[5]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -7.110 ns ; T1[5]   ; count[2]~reg0 ; clk      ;
+; N/A           ; None        ; -7.253 ns ; T1[2]   ; count[4]~reg0 ; clk      ;
+; N/A           ; None        ; -7.449 ns ; T1[2]   ; state.10      ; clk      ;
+; N/A           ; None        ; -7.551 ns ; T1[2]   ; count[7]~reg0 ; clk      ;
+; N/A           ; None        ; -7.572 ns ; T2[2]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -7.635 ns ; T1[2]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -7.712 ns ; T2[1]   ; count[0]~reg0 ; clk      ;
+; N/A           ; None        ; -7.796 ns ; T1[2]   ; count[6]~reg0 ; clk      ;
+; N/A           ; None        ; -8.154 ns ; T1[2]   ; state.00      ; clk      ;
+; N/A           ; None        ; -8.232 ns ; T1[2]   ; count[3]~reg0 ; clk      ;
+; N/A           ; None        ; -8.239 ns ; T1[2]   ; count[1]~reg0 ; clk      ;
+; N/A           ; None        ; -8.240 ns ; T1[2]   ; count[2]~reg0 ; clk      ;
++---------------+-------------+-----------+---------+---------------+----------+
 
 
 +--------------------------+
@@ -737,84 +655,80 @@ Parallel compilation was disabled, but you have multiple processors available. E
 Info: *******************************************************************
 Info: Running Quartus II Classic Timing Analyzer
     Info: Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
-    Info: Processing started: Tue Dec 30 21:30:19 2025
+    Info: Processing started: Tue Dec 30 21:43:45 2025
 Info: Command: quartus_tan --read_settings_files=off --write_settings_files=off xuatxung -c xuatxung
 Info: Started post-fitting delay annotation
 Info: Delay annotation completed successfully
 Warning: Found pins functioning as undefined clocks and/or memory enables
     Info: Assuming node "clk" is an undefined clock
-Info: Clock "clk" has Internal fmax of 89.6 MHz between source register "countT1[1]~reg0" and destination register "countT1[0]~reg0" (period= 11.161 ns)
-    Info: + Longest register to register delay is 10.452 ns
-        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LC_X3_Y6_N9; Fanout = 7; REG Node = 'countT1[1]~reg0'
-        Info: 2: + IC(2.404 ns) + CELL(0.747 ns) = 3.151 ns; Loc. = LC_X8_Y6_N1; Fanout = 1; COMB Node = 'LessThan0~32'
-        Info: 3: + IC(0.000 ns) + CELL(0.123 ns) = 3.274 ns; Loc. = LC_X8_Y6_N2; Fanout = 1; COMB Node = 'LessThan0~27'
-        Info: 4: + IC(0.000 ns) + CELL(0.123 ns) = 3.397 ns; Loc. = LC_X8_Y6_N3; Fanout = 1; COMB Node = 'LessThan0~22'
-        Info: 5: + IC(0.000 ns) + CELL(0.261 ns) = 3.658 ns; Loc. = LC_X8_Y6_N4; Fanout = 1; COMB Node = 'LessThan0~17'
-        Info: 6: + IC(0.000 ns) + CELL(0.975 ns) = 4.633 ns; Loc. = LC_X8_Y6_N7; Fanout = 2; COMB Node = 'LessThan0~0'
-        Info: 7: + IC(1.973 ns) + CELL(0.200 ns) = 6.806 ns; Loc. = LC_X8_Y8_N9; Fanout = 8; COMB Node = 'Add1~5'
-        Info: 8: + IC(3.055 ns) + CELL(0.591 ns) = 10.452 ns; Loc. = LC_X8_Y6_N9; Fanout = 7; REG Node = 'countT1[0]~reg0'
-        Info: Total cell delay = 3.020 ns ( 28.89 % )
-        Info: Total interconnect delay = 7.432 ns ( 71.11 % )
+Info: Clock "clk" has Internal fmax of 93.48 MHz between source register "count[3]~reg0" and destination register "count[2]~reg0" (period= 10.698 ns)
+    Info: + Longest register to register delay is 9.989 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LC_X5_Y4_N8; Fanout = 9; REG Node = 'count[3]~reg0'
+        Info: 2: + IC(2.622 ns) + CELL(0.747 ns) = 3.369 ns; Loc. = LC_X4_Y5_N3; Fanout = 1; COMB Node = 'LessThan1~22'
+        Info: 3: + IC(0.000 ns) + CELL(0.261 ns) = 3.630 ns; Loc. = LC_X4_Y5_N4; Fanout = 1; COMB Node = 'LessThan1~17'
+        Info: 4: + IC(0.000 ns) + CELL(0.975 ns) = 4.605 ns; Loc. = LC_X4_Y5_N7; Fanout = 5; COMB Node = 'LessThan1~0'
+        Info: 5: + IC(1.898 ns) + CELL(0.511 ns) = 7.014 ns; Loc. = LC_X3_Y6_N9; Fanout = 7; COMB Node = 'Selector6~0'
+        Info: 6: + IC(2.384 ns) + CELL(0.591 ns) = 9.989 ns; Loc. = LC_X5_Y4_N1; Fanout = 9; REG Node = 'count[2]~reg0'
+        Info: Total cell delay = 3.085 ns ( 30.88 % )
+        Info: Total interconnect delay = 6.904 ns ( 69.12 % )
     Info: - Smallest clock skew is 0.000 ns
         Info: + Shortest clock path from clock "clk" to destination register is 3.819 ns
-            Info: 1: + IC(0.000 ns) + CELL(1.163 ns) = 1.163 ns; Loc. = PIN_18; Fanout = 21; CLK Node = 'clk'
-            Info: 2: + IC(1.738 ns) + CELL(0.918 ns) = 3.819 ns; Loc. = LC_X8_Y6_N9; Fanout = 7; REG Node = 'countT1[0]~reg0'
+            Info: 1: + IC(0.000 ns) + CELL(1.163 ns) = 1.163 ns; Loc. = PIN_18; Fanout = 13; CLK Node = 'clk'
+            Info: 2: + IC(1.738 ns) + CELL(0.918 ns) = 3.819 ns; Loc. = LC_X5_Y4_N1; Fanout = 9; REG Node = 'count[2]~reg0'
             Info: Total cell delay = 2.081 ns ( 54.49 % )
             Info: Total interconnect delay = 1.738 ns ( 45.51 % )
         Info: - Longest clock path from clock "clk" to source register is 3.819 ns
-            Info: 1: + IC(0.000 ns) + CELL(1.163 ns) = 1.163 ns; Loc. = PIN_18; Fanout = 21; CLK Node = 'clk'
-            Info: 2: + IC(1.738 ns) + CELL(0.918 ns) = 3.819 ns; Loc. = LC_X3_Y6_N9; Fanout = 7; REG Node = 'countT1[1]~reg0'
+            Info: 1: + IC(0.000 ns) + CELL(1.163 ns) = 1.163 ns; Loc. = PIN_18; Fanout = 13; CLK Node = 'clk'
+            Info: 2: + IC(1.738 ns) + CELL(0.918 ns) = 3.819 ns; Loc. = LC_X5_Y4_N8; Fanout = 9; REG Node = 'count[3]~reg0'
             Info: Total cell delay = 2.081 ns ( 54.49 % )
             Info: Total interconnect delay = 1.738 ns ( 45.51 % )
     Info: + Micro clock to output delay of source is 0.376 ns
     Info: + Micro setup delay of destination is 0.333 ns
-Info: tsu for register "countT1[0]~reg0" (data pin = "T1[1]", clock pin = "clk") is 14.115 ns
-    Info: + Longest pin to register delay is 17.601 ns
-        Info: 1: + IC(0.000 ns) + CELL(1.132 ns) = 1.132 ns; Loc. = PIN_107; Fanout = 3; PIN Node = 'T1[1]'
-        Info: 2: + IC(3.676 ns) + CELL(0.978 ns) = 5.786 ns; Loc. = LC_X8_Y8_N1; Fanout = 2; COMB Node = 'Add0~37'
-        Info: 3: + IC(0.000 ns) + CELL(0.123 ns) = 5.909 ns; Loc. = LC_X8_Y8_N2; Fanout = 2; COMB Node = 'Add0~32'
-        Info: 4: + IC(0.000 ns) + CELL(0.123 ns) = 6.032 ns; Loc. = LC_X8_Y8_N3; Fanout = 2; COMB Node = 'Add0~27'
-        Info: 5: + IC(0.000 ns) + CELL(0.815 ns) = 6.847 ns; Loc. = LC_X8_Y8_N4; Fanout = 1; COMB Node = 'Add0~20'
-        Info: 6: + IC(3.006 ns) + CELL(0.954 ns) = 10.807 ns; Loc. = LC_X8_Y6_N4; Fanout = 1; COMB Node = 'LessThan0~17'
-        Info: 7: + IC(0.000 ns) + CELL(0.975 ns) = 11.782 ns; Loc. = LC_X8_Y6_N7; Fanout = 2; COMB Node = 'LessThan0~0'
-        Info: 8: + IC(1.973 ns) + CELL(0.200 ns) = 13.955 ns; Loc. = LC_X8_Y8_N9; Fanout = 8; COMB Node = 'Add1~5'
-        Info: 9: + IC(3.055 ns) + CELL(0.591 ns) = 17.601 ns; Loc. = LC_X8_Y6_N9; Fanout = 7; REG Node = 'countT1[0]~reg0'
-        Info: Total cell delay = 5.891 ns ( 33.47 % )
-        Info: Total interconnect delay = 11.710 ns ( 66.53 % )
+Info: tsu for register "count[2]~reg0" (data pin = "T1[2]", clock pin = "clk") is 8.819 ns
+    Info: + Longest pin to register delay is 12.305 ns
+        Info: 1: + IC(0.000 ns) + CELL(1.132 ns) = 1.132 ns; Loc. = PIN_111; Fanout = 2; PIN Node = 'T1[2]'
+        Info: 2: + IC(4.633 ns) + CELL(0.747 ns) = 6.512 ns; Loc. = LC_X3_Y6_N2; Fanout = 1; COMB Node = 'LessThan0~27'
+        Info: 3: + IC(0.000 ns) + CELL(0.123 ns) = 6.635 ns; Loc. = LC_X3_Y6_N3; Fanout = 1; COMB Node = 'LessThan0~22'
+        Info: 4: + IC(0.000 ns) + CELL(0.261 ns) = 6.896 ns; Loc. = LC_X3_Y6_N4; Fanout = 1; COMB Node = 'LessThan0~17'
+        Info: 5: + IC(0.000 ns) + CELL(0.975 ns) = 7.871 ns; Loc. = LC_X3_Y6_N7; Fanout = 4; COMB Node = 'LessThan0~0'
+        Info: 6: + IC(0.719 ns) + CELL(0.740 ns) = 9.330 ns; Loc. = LC_X3_Y6_N9; Fanout = 7; COMB Node = 'Selector6~0'
+        Info: 7: + IC(2.384 ns) + CELL(0.591 ns) = 12.305 ns; Loc. = LC_X5_Y4_N1; Fanout = 9; REG Node = 'count[2]~reg0'
+        Info: Total cell delay = 4.569 ns ( 37.13 % )
+        Info: Total interconnect delay = 7.736 ns ( 62.87 % )
     Info: + Micro setup delay of destination is 0.333 ns
     Info: - Shortest clock path from clock "clk" to destination register is 3.819 ns
-        Info: 1: + IC(0.000 ns) + CELL(1.163 ns) = 1.163 ns; Loc. = PIN_18; Fanout = 21; CLK Node = 'clk'
-        Info: 2: + IC(1.738 ns) + CELL(0.918 ns) = 3.819 ns; Loc. = LC_X8_Y6_N9; Fanout = 7; REG Node = 'countT1[0]~reg0'
+        Info: 1: + IC(0.000 ns) + CELL(1.163 ns) = 1.163 ns; Loc. = PIN_18; Fanout = 13; CLK Node = 'clk'
+        Info: 2: + IC(1.738 ns) + CELL(0.918 ns) = 3.819 ns; Loc. = LC_X5_Y4_N1; Fanout = 9; REG Node = 'count[2]~reg0'
         Info: Total cell delay = 2.081 ns ( 54.49 % )
         Info: Total interconnect delay = 1.738 ns ( 45.51 % )
-Info: tco from clock "clk" to destination pin "countT2[3]" through register "countT2[3]~reg0" is 11.128 ns
+Info: tco from clock "clk" to destination pin "count[2]" through register "count[2]~reg0" is 10.324 ns
     Info: + Longest clock path from clock "clk" to source register is 3.819 ns
-        Info: 1: + IC(0.000 ns) + CELL(1.163 ns) = 1.163 ns; Loc. = PIN_18; Fanout = 21; CLK Node = 'clk'
-        Info: 2: + IC(1.738 ns) + CELL(0.918 ns) = 3.819 ns; Loc. = LC_X4_Y8_N4; Fanout = 7; REG Node = 'countT2[3]~reg0'
+        Info: 1: + IC(0.000 ns) + CELL(1.163 ns) = 1.163 ns; Loc. = PIN_18; Fanout = 13; CLK Node = 'clk'
+        Info: 2: + IC(1.738 ns) + CELL(0.918 ns) = 3.819 ns; Loc. = LC_X5_Y4_N1; Fanout = 9; REG Node = 'count[2]~reg0'
         Info: Total cell delay = 2.081 ns ( 54.49 % )
         Info: Total interconnect delay = 1.738 ns ( 45.51 % )
     Info: + Micro clock to output delay of source is 0.376 ns
-    Info: + Longest register to pin delay is 6.933 ns
-        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LC_X4_Y8_N4; Fanout = 7; REG Node = 'countT2[3]~reg0'
-        Info: 2: + IC(4.611 ns) + CELL(2.322 ns) = 6.933 ns; Loc. = PIN_80; Fanout = 0; PIN Node = 'countT2[3]'
-        Info: Total cell delay = 2.322 ns ( 33.49 % )
-        Info: Total interconnect delay = 4.611 ns ( 66.51 % )
-Info: th for register "prePulseIn" (data pin = "PulseIn", clock pin = "clk") is -2.326 ns
+    Info: + Longest register to pin delay is 6.129 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LC_X5_Y4_N1; Fanout = 9; REG Node = 'count[2]~reg0'
+        Info: 2: + IC(3.807 ns) + CELL(2.322 ns) = 6.129 ns; Loc. = PIN_91; Fanout = 0; PIN Node = 'count[2]'
+        Info: Total cell delay = 2.322 ns ( 37.89 % )
+        Info: Total interconnect delay = 3.807 ns ( 62.11 % )
+Info: th for register "prePulseIn" (data pin = "PulseIn", clock pin = "clk") is -1.327 ns
     Info: + Longest clock path from clock "clk" to destination register is 3.819 ns
-        Info: 1: + IC(0.000 ns) + CELL(1.163 ns) = 1.163 ns; Loc. = PIN_18; Fanout = 21; CLK Node = 'clk'
-        Info: 2: + IC(1.738 ns) + CELL(0.918 ns) = 3.819 ns; Loc. = LC_X4_Y8_N2; Fanout = 1; REG Node = 'prePulseIn'
+        Info: 1: + IC(0.000 ns) + CELL(1.163 ns) = 1.163 ns; Loc. = PIN_18; Fanout = 13; CLK Node = 'clk'
+        Info: 2: + IC(1.738 ns) + CELL(0.918 ns) = 3.819 ns; Loc. = LC_X5_Y4_N0; Fanout = 1; REG Node = 'prePulseIn'
         Info: Total cell delay = 2.081 ns ( 54.49 % )
         Info: Total interconnect delay = 1.738 ns ( 45.51 % )
     Info: + Micro hold delay of destination is 0.221 ns
-    Info: - Shortest pin to register delay is 6.366 ns
-        Info: 1: + IC(0.000 ns) + CELL(1.132 ns) = 1.132 ns; Loc. = PIN_140; Fanout = 2; PIN Node = 'PulseIn'
-        Info: 2: + IC(4.954 ns) + CELL(0.280 ns) = 6.366 ns; Loc. = LC_X4_Y8_N2; Fanout = 1; REG Node = 'prePulseIn'
-        Info: Total cell delay = 1.412 ns ( 22.18 % )
-        Info: Total interconnect delay = 4.954 ns ( 77.82 % )
+    Info: - Shortest pin to register delay is 5.367 ns
+        Info: 1: + IC(0.000 ns) + CELL(1.132 ns) = 1.132 ns; Loc. = PIN_129; Fanout = 2; PIN Node = 'PulseIn'
+        Info: 2: + IC(3.955 ns) + CELL(0.280 ns) = 5.367 ns; Loc. = LC_X5_Y4_N0; Fanout = 1; REG Node = 'prePulseIn'
+        Info: Total cell delay = 1.412 ns ( 26.31 % )
+        Info: Total interconnect delay = 3.955 ns ( 73.69 % )
 Info: Quartus II Classic Timing Analyzer was successful. 0 errors, 1 warning
     Info: Peak virtual memory: 186 megabytes
-    Info: Processing ended: Tue Dec 30 21:30:19 2025
-    Info: Elapsed time: 00:00:00
+    Info: Processing ended: Tue Dec 30 21:43:46 2025
+    Info: Elapsed time: 00:00:01
     Info: Total CPU time (on all processors): 00:00:01
 
 
