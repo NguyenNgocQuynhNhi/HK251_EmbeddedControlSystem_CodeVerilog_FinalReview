@@ -23,10 +23,10 @@ applicable agreement for further details.
 VECTOR("C:/Users/SigmaWolf/Documents/HCMUT/HK251/HthongDkhienNhung/FinalExamRevise/CodeVerilog/HK242/db/xuatxung.sim.cvwf")
 {
 	ZOOM{
-		ZBEGIN = 0;
-		ZEND = 488256;
-		NUMERATOR = 829;
-		DENOMINATOR = 488256;
+		ZBEGIN = 22541;
+		ZEND = 322893;
+		NUMERATOR = 1020;
+		DENOMINATOR = 300352;
 		TOP_INDEX = 0;
 	}
 	CLOCK{
